@@ -18417,12 +18417,20 @@
             "source": "anoboy"
           },
           {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzfrT8PFo0O6NeBxLZJDIOoRsaG8LbPQdIzi39WzpX7EIiIxF-SRCL9mmGNKZdMHjx_jdlpXu4_IO112IZSXEnqhvztwvt7pi82lNjJ3iWp0_-HXx3xcWcVnmdezo6u5HKeE88",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Abyss",
             "url": "https://player.abyssplayer.com/xDx1l3Xky",
             "default": false,
             "source": "oploverz",
-            "no": 6
+            "no": 7
           }
         ]
       }
@@ -18469,12 +18477,20 @@
         "source": "anoboy"
       },
       {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzfrT8PFo0O6NeBxLZJDIOoRsaG8LbPQdIzi39WzpX7EIiIxF-SRCL9mmGNKZdMHjx_jdlpXu4_IO112IZSXEnqhvztwvt7pi82lNjJ3iWp0_-HXx3xcWcVnmdezo6u5HKeE88",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
         "url": "https://player.abyssplayer.com/xDx1l3Xky",
         "default": false,
         "source": "oploverz",
-        "no": 6
+        "no": 7
       }
     ],
     "id": 39,
@@ -22112,7 +22128,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Marronnier%20Oukoku%20no%20Shichinin%20no%20Kishi.jpg",
     "rating": "6.4",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "25 Menit",
     "episodes_count": 9,
     "genre": [
       "Comedy",
@@ -22543,8 +22559,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Vertex%20Force.jpg",
     "rating": "5.9",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Action",
       "Sci-Fi"
@@ -22830,6 +22846,63 @@
             "server": "anoboy",
             "label": "Anoboy PC 720",
             "url": "https://www.blogger.com/video.g?token=AD6v5dxUM8jas7-7CFf7dPfOzn6wXvcMaHYCmLFk-ACule_lQitLfpFT6W5L44AMWlXiCuh71OYMEAQs2T6PAIUWfa7ep75v4NDjoUyjr6GWpWN1-t1dvnzTItsEgqZ4boKOx895EA",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 9,
+        "title": "Vertex Force Episode 9",
+        "slug": "vertex-force-episode-9",
+        "source": "https://anoboy.at/2026/11/vertex-force-episode-9/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzVOxaSrppI5_vFE2yr_Zpzr2uPRpLwz4GA2lwUygnE5q260HBEzwI5zTab8URjtP2FmICaZP81b20BPc1BRv4UonyaljSiWsm4noy-CfZK78xgJAp8Mp8xwm5IKgDXqVz2dGg",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw7MYDGIyCpf-3HLB7M722RjpVps_j-N4KO-OskVJiU5ORFE-x_eb1F7qJP-CjbiQ6vvoe3gQS25NN-oLZujFtQZ-QS5f7KhamUMlPWUC0s_2nmSt1ruoSHfJLN2bYaLPkTSRFt",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/X8kv8sBFPh7P",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/I00V5B2FEIUa",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/5iR8Qht6Qp3g",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/7rYy1GxuwFVC",
             "default": false,
             "source": "anoboy"
           }
@@ -23707,7 +23780,7 @@
     "thumbnail": "https://anoboy.at/",
     "rating": "7.3",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "23 Menit",
     "episodes_count": 9,
     "genre": [
       "Action",
