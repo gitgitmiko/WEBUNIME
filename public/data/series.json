@@ -225340,8 +225340,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/09/film-d-dorm-2026-lk21.jpg",
     "rating": "9.5",
-    "durasi": "10 eps · S.1",
-    "episodes_count": 10,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Comedy"
@@ -225650,6 +225650,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "The D Dorm - Season 1 Episode 11 (2026)",
+        "slug": "d-dorm-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/d-dorm-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Sor6bgBpA83cRgXdShUG6g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/_Eg47Pawsx_8GszU9ss2EA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/d2b5q9QXS_24amf1OR5anw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -225657,21 +225687,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/vj23a_onVImb_5p8JZAKMQ",
+        "url": "https://videonode.de/iframe3/p2p/Sor6bgBpA83cRgXdShUG6g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/YCH5ncCbWzIcGhsAPT6Qpw",
+        "url": "https://videonode.de/iframe3/cast/_Eg47Pawsx_8GszU9ss2EA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Wt2GeVy_rf19HER9OdE6jw",
+        "url": "https://videonode.de/iframe3/hydrax/d2b5q9QXS_24amf1OR5anw",
         "default": false
       }
     ],
