@@ -1,5 +1,45 @@
 [
   {
+    "nama": "The Hunchback, Soul of Paris",
+    "judul": "The Hunchback, Soul of Paris (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-hunchback-soul-paris-2026-lk21.jpg",
+    "rating": "6",
+    "quality": "HD",
+    "durasi": "1j 46m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Saat wabah kolera mengancam akan melanda Kota Paris pada tahun 1830, seorang pria bungkuk yang menjadi sasaran eksperimen medis terjebak di tengah gejolak politik dan cinta yang mustahil.\n\nSubtitle: workkeerr\n\nSutradara: Jean-Francois Richet\n\nBintang Film: Rudgy Pajany, Jerome Pouly, David Mora, Alexandre Poole, Julie Nicola\n\nNegara: France\n\nVotes: 567\n\nRelease: 27 Nov 2026\n\nUpdated: 28 Nov 2026 18:13:03",
+    "slug": "hunchback-soul-paris-2026",
+    "source": "https://tv13.lk21official.cc/hunchback-soul-paris-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/X2gq1CyernjQo3wMA0noGA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/-3I9gWil-FD_vDL1nHaAdA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/lwL0pYgHpRULjPovKRudEQ",
+        "default": false
+      }
+    ],
+    "id": 543,
+    "is_new": true
+  },
+  {
     "nama": "Mickey's Home Alone",
     "judul": "Mickey's Home Alone (2026)",
     "tahun": "2026",
@@ -37,8 +77,7 @@
         "default": false
       }
     ],
-    "id": 540,
-    "is_new": true
+    "id": 540
   },
   {
     "nama": "Tyson Fury",
@@ -79,8 +118,7 @@
         "default": false
       }
     ],
-    "id": 541,
-    "is_new": true
+    "id": 541
   },
   {
     "nama": "Home Stories",
@@ -119,8 +157,7 @@
         "default": false
       }
     ],
-    "id": 542,
-    "is_new": true
+    "id": 542
   },
   {
     "nama": "The Ghost and the Gun",

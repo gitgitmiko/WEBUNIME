@@ -630918,8 +630918,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2020/04/88336.jpg",
     "rating": "7.17",
     "votes": 196673,
-    "durasi": "178 eps",
-    "episodes_count": 178,
+    "durasi": "179 eps",
+    "episodes_count": 179,
     "genre": [
       "Action",
       "Comedy",
@@ -636476,32 +636476,50 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 179,
+        "title": "Black Clover Episode 179",
+        "slug": "black-clover-episode-179",
+        "source": "https://oploverz.diy/series/black-clover/episode/179",
+        "date": "",
+        "released_at": "2026-11-28T18:12:30.915Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/uk284fY70",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/qCZ6ATf2h",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/lmJF2UTeG",
+        "url": "https://player.abyssplayer.com/uk284fY70",
         "default": true,
         "source": "oploverz",
         "no": 1
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/KGeLRLvyCo",
+        "label": "Oploverz Abyss 480p",
+        "url": "https://player.abyssplayer.com/qCZ6ATf2h",
         "default": false,
         "source": "oploverz",
         "no": 2
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/gXA3mLJo1",
-        "default": false,
-        "source": "oploverz",
-        "no": 3
       }
     ],
     "id": 404,
