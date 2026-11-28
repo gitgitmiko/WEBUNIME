@@ -21142,7 +21142,7 @@
     "rating": "6.9",
     "votes": "",
     "durasi": "23 Menit",
-    "episodes_count": 9,
+    "episodes_count": 10,
     "genre": [
       "Adventure",
       "Comedy",
@@ -21601,17 +21601,102 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Magical★Explorer Episode 10",
+        "slug": "magical%e2%98%85explorer-episode-10",
+        "source": "https://v2.samehadaku.how/magical%e2%98%85explorer-episode-10/",
+        "date": "",
+        "released_at": "2026-11-28T19:00:26.419Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/pBn2kcxnE5",
+            "default": true,
+            "post": "55628",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/ldh2DRZR#jNM9PyuDLXkw7qudx_glYPbo2kHl0teD-SWPClWam6c",
+            "default": false,
+            "post": "55628",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyvSIIatXdeqZTp4RP8TDrCKwlKerZqrL_mRvUGr2A0fl4yS97QanvMxhCHgcY1J0JGu1B9Yq-Pkv-bPHm6Pql_V4ohqUGQaRLkyDuyw40nHxKz3X5Vc0r99RwxtgdWhmRFe4Q",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwhAeWCr3HszcuC_DYVMCm4iv8cWN2OeAQgwHviv9f1mOuJQmf9TkcpRMjM4T1pohK3JIeF0Hb-Z7wHuiJaSWOvGdv9c5TRkMe8WH82KWxcKmAcNc4Y8aP41H-l-28XPcu224Cf",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/Op04y7YljDTF",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/btVA78ucMcWG",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 7,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/3Nf2iIGdoXB5",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 8,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/K77I63ThD55Y",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
+        "server": "vip-streaming",
+        "label": "VIP STREAMING",
+        "url": "https://filedon.co/embed/pBn2kcxnE5",
+        "default": true,
+        "post": "55628",
+        "nume": "1"
+      },
+      {
+        "no": 2,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/VcYFEKRS#SbuLDO8ldCOCRnwwQZXi11Fhn84H7WXPPIhIHXPyJLk",
-        "default": true,
-        "post": "55478",
-        "nume": "1"
+        "url": "https://mega.nz/embed/ldh2DRZR#jNM9PyuDLXkw7qudx_glYPbo2kHl0teD-SWPClWam6c",
+        "default": false,
+        "post": "55628",
+        "nume": "2"
       }
     ],
     "id": 46,
@@ -23038,8 +23123,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Kashita%20Maryoku%20wa%20Revo%20Barai%20de%20Kyousei%20Choushuu.jpg",
     "rating": "6.2",
     "votes": "",
-    "durasi": "22 Menit",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Action",
       "Fantasy"
@@ -23439,6 +23524,63 @@
             "default": false,
             "source": "oploverz",
             "no": 7
+          }
+        ]
+      },
+      {
+        "episode": 9,
+        "title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 9",
+        "slug": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-episode-9",
+        "source": "https://anoboy.at/2026/11/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-episode-9/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzJ0U5-PNkzx9TvE_5nMqXs320INUwdktoTpFEZpnALOu5fT2EjG0ybHGDTrADRa3Ma3HK2dFvcaV8lNutRJqY2wF9hPS1G17dRDmNwy5sC6q1hEhbIKEu8H51UNGXI5E2m5y8",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwId3HcVh5gnzSBZ2gzenyhL8c7YZvyFiM1GNJ006OG4MiaDUrT1LaREn99OL4CH620BWBR_YfcgltSPvKnBBfpOhLdODE26qgDjcLKtTzgst57eklA6_S6n_8AL4xO3lZA9hc3",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/lQY134GRhDLP",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/3F652J4l4DMY",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/xK1BK737870J",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/lYVsir66725w",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
