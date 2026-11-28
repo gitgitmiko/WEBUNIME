@@ -6276,6 +6276,46 @@
             "default": true,
             "post": "55503",
             "nume": "5"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxctV-ScHWg8dgrUakJ_dcx8JC4OUKrEwy_kI_sSiKnUM9ORbaVETYbGMstp4YdmT0GVai5-5lU7shNDfGHV4-y_E2aY3HZPVuo5UWdqe8N0xrIbpMCDXx4MdM0lJYmeY5kOeZS",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/46X6XI2vvSX6",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/6HYk24snXNYL",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/5d8n4bdDQ846",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/biC151bhM7go",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -6304,7 +6344,7 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-Episode-2-300x169.jpg",
     "rating": "6.7",
     "votes": null,
-    "durasi": "8 eps",
+    "durasi": "23 Menit",
     "episodes_count": 8,
     "genre": [
       "Adventure",
