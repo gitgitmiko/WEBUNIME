@@ -433410,8 +433410,8 @@
     "tahun": "2026",
     "thumbnail": "https://cover.showcdnx.com/wp-content/uploads/2026/07/film-family-register-2026-lk21.jpg",
     "rating": "8.4",
-    "durasi": "84 eps · S.1",
-    "episodes_count": 84,
+    "durasi": "85 eps · S.1",
+    "episodes_count": 85,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -435920,6 +435920,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 85,
+        "title": "Family Register - Season 1 Episode 85 (2026)",
+        "slug": "family-register-season-1-episode-85-2026",
+        "source": "https://tv1.nontondrama.vip/family-register-season-1-episode-85-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Vw-7t5WRTn-kKr18VvNtUA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/D3sA-9JNBW2igYbLSr0YgA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/uFMK0QxrLdvXs5gZvpH1hA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -435927,21 +435957,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/xYRk49FTiVBzg5NwF5qbIw",
+        "url": "https://videonode.de/iframe3/p2p/Vw-7t5WRTn-kKr18VvNtUA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/yJQV8kadMpt3wV0v0diDmA",
+        "url": "https://videonode.de/iframe3/cast/D3sA-9JNBW2igYbLSr0YgA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/9eCdP2GyBNsVCbi_O10tfw",
+        "url": "https://videonode.de/iframe3/hydrax/uFMK0QxrLdvXs5gZvpH1hA",
         "default": false
       }
     ],
