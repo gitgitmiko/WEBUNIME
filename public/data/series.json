@@ -6,8 +6,8 @@
     "tahun": "2019",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/04/film-the-chosen-2019-lk21-d21.jpg",
     "rating": "9.3",
-    "durasi": "1 eps · S.6",
-    "episodes_count": 41,
+    "durasi": "43 eps · S.6",
+    "episodes_count": 43,
     "seasons_count": 6,
     "genre": [
       "Drama",
@@ -1135,6 +1135,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 6,
+        "episode": 2,
+        "title": "The Chosen - Season 6 Episode 2 (2019)",
+        "slug": "chosen-season-6-episode-2-2019",
+        "source": "https://tv1.nontondrama.vip/chosen-season-6-episode-2-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/CbSDQ9tEm7K4erKsZ7kGoQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ZOGWP_jWZZgw5uDeskuIow",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/xfZEf8plCnyJ6k6aF5lFdA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 6,
+        "episode": 3,
+        "title": "The Chosen - Season 6 Episode 3 (2019)",
+        "slug": "chosen-season-6-episode-3-2019",
+        "source": "https://tv1.nontondrama.vip/chosen-season-6-episode-3-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/B4-1uqKF3OAIP17SwwpbUw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/KSt1RtkG0acTEYFs5T58HA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/4761ZdRetGOs5sSKsiFftw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1142,26 +1202,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/MAyxObXIW9zH5T2vY84aNA",
+        "url": "https://videonode.de/iframe3/p2p/B4-1uqKF3OAIP17SwwpbUw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/YSrZnLjOgJXX7oPLlY8d1w",
+        "url": "https://videonode.de/iframe3/cast/KSt1RtkG0acTEYFs5T58HA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/DrBLXXufaUgh2YK8UQnxOw",
+        "url": "https://videonode.de/iframe3/hydrax/4761ZdRetGOs5sSKsiFftw",
         "default": false
       }
     ],
-    "id": 750,
-    "is_new": true
+    "id": 750
   },
   {
     "type": "series",
