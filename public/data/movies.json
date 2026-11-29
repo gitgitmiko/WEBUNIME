@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Dao",
+    "judul": "Dao (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-dao-2026-lk21.jpg",
+    "rating": "6.2",
+    "quality": "HD",
+    "durasi": "3j 4m",
+    "genre": [
+      "Drama",
+      "Family"
+    ],
+    "sinopsis": "Dao - Sebuah keluarga merajut benang warisan budaya yang bergerak melintasi dua dunia, memadukan suka dan duka, ingatan, serta pewarisan nilai. Sebuah pernikahan di Prancis dan upacara peringatan di Guinea-Bissau—dua perayaan yang saling terjalin secara organik melalui raga dan waktu—menuntun pada sebuah kelahiran kembali.\nAwards: 1 wins & 3 nominations\nWorldwide Gross: USD 142,061\n\nSubtitle: workkeerr\n\nSutradara: Alain Gomis\n\nBintang Film: Katy Correa, D'Johe Kouadio, Samir Guesmi, Mike Etienne, Nicolas Gomis\n\nNegara: France\n\nVotes: 188\n\nRelease: 29 Apr 2026\n\nUpdated: 29 Nov 2026 15:03:03",
+    "slug": "dao-2026",
+    "source": "https://tv13.lk21official.cc/dao-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/JxkgRWR_k-wqm-wuun-gQA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/C1iq4lCmQu6sB5sAKia12g",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/VyLgwh5CsCVOVXMh1XN89A",
+        "default": false
+      }
+    ],
+    "id": 546,
+    "is_new": true
+  },
+  {
     "nama": "The Last Song You Left Behind",
     "judul": "The Last Song You Left Behind (2026)",
     "tahun": "2026",
@@ -36,8 +77,7 @@
         "default": false
       }
     ],
-    "id": 545,
-    "is_new": true
+    "id": 545
   },
   {
     "nama": "The Scout",
