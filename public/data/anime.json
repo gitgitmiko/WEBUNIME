@@ -8322,8 +8322,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Ao-no-Hako-Season-2-Episode-2.jpg",
     "rating": "8.2",
     "votes": null,
-    "durasi": "23 Menit",
-    "episodes_count": 7,
+    "durasi": "8 eps",
+    "episodes_count": 8,
     "genre": [
       "Romance",
       "Sports",
@@ -8803,62 +8803,72 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 8,
+        "title": "Ao no Hako Season 2 Episode 8",
+        "slug": "ao-no-hako-season-2-episode-8",
+        "source": "https://v2.samehadaku.how/ao-no-hako-season-2-episode-8/",
+        "date": "",
+        "released_at": "2026-11-29T09:30:22.564Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxXM7uV-8oEH0770Y4HKkOf6hksqFF616b0s1I5YJnTnCyU33-NPPZLxd5RE43RFGKN7Iz006oBgGM_nXvp1Jdu30lSQGTDsv_lRbbzQRJH3fD9t4vUn1h0mW7KG5k74vjvBNCR",
+            "default": true,
+            "post": "55644",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/gjZ1kTaY#oqCaiAodNcKGbrCwV0uy-5iQ53O2qn4uvHV03J_3XnM",
+            "default": false,
+            "post": "55644",
+            "nume": "3"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/VroySSTQ#KEk5Uh-QqCTXh97f7IYOP_0Z1N6Trz4zgHPmx94Jf6s",
+            "default": false,
+            "post": "55644",
+            "nume": "4"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 2,
+        "no": 1,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzN0rqi5AmpFJ8kyu7mjEwXjleuvStNo9WPW_Z4Vj5W1eA-G7sssgJ2XKKbCjlVT3jPFdmvXi06jtiPnv_1jd7moB08zpNpJt8ZFAYPvIzZGb2pRmTU3J0uasHFd8uGUDqVmvig",
-        "default": false,
-        "post": "55489",
-        "nume": "3"
-      },
-      {
-        "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://icefile.web.id/embed/a288d8b85b1b6c1caf6b0bee4bfe3e29",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxXM7uV-8oEH0770Y4HKkOf6hksqFF616b0s1I5YJnTnCyU33-NPPZLxd5RE43RFGKN7Iz006oBgGM_nXvp1Jdu30lSQGTDsv_lRbbzQRJH3fD9t4vUn1h0mW7KG5k74vjvBNCR",
         "default": true,
-        "post": "55489",
+        "post": "55644",
         "nume": "1"
       },
       {
-        "no": 3,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/pl2r5VgjcJ",
-        "default": false,
-        "post": "55489",
-        "nume": "4"
-      },
-      {
-        "no": 4,
+        "no": 2,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/FnIkSBDa#Qj4cF9CdkQa_OWEJi_MymWpTZt9dzGOfoD0OL7e5qxs",
+        "url": "https://mega.nz/embed/gjZ1kTaY#oqCaiAodNcKGbrCwV0uy-5iQ53O2qn4uvHV03J_3XnM",
         "default": false,
-        "post": "55489",
-        "nume": "5"
+        "post": "55644",
+        "nume": "3"
       },
       {
-        "no": 5,
+        "no": 3,
         "server": "mega",
         "label": "Mega 720p",
-        "url": "https://mega.nz/embed/k3ZzBALT#sVl-3gU5F4FlN2nRwiyiGVIPpBpf3uo-Dn8FRD6kYJs",
+        "url": "https://mega.nz/embed/VroySSTQ#KEk5Uh-QqCTXh97f7IYOP_0Z1N6Trz4zgHPmx94Jf6s",
         "default": false,
-        "post": "55489",
-        "nume": "6"
-      },
-      {
-        "no": 6,
-        "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/YjZAXYpL#GsF_arQJqwDMA4r3-eGevO703WhoSdkKe9iGbD0iAR4",
-        "default": false,
-        "post": "55489",
-        "nume": "7"
+        "post": "55644",
+        "nume": "4"
       }
     ],
     "id": 17,
@@ -1220054,8 +1220064,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/1523aab1-5d08-44b6-b4b8-8a74a9786257.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "7 eps",
-    "episodes_count": 7,
+    "durasi": "8 eps",
+    "episodes_count": 8,
     "genre": [
       "Drama",
       "School",
@@ -1220323,13 +1220333,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 8,
+        "title": "Blue Box S2 Episode 8",
+        "slug": "blue-box-s2-episode-8",
+        "source": "https://oploverz.diy/series/blue-box-s2/episode/8",
+        "date": "",
+        "released_at": "2026-11-29T09:19:21.485Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/pnBwi3dkW",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/B6I_WzoIc",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/Jm9VugBDM",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/VOMw67TeI",
+        "url": "https://player.abyssplayer.com/pnBwi3dkW",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1220337,7 +1220381,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/ET6HEXHXo",
+        "url": "https://player.abyssplayer.com/B6I_WzoIc",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -1220345,7 +1220389,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/PYLooA_2H",
+        "url": "https://player.abyssplayer.com/Jm9VugBDM",
         "default": false,
         "source": "oploverz",
         "no": 3
