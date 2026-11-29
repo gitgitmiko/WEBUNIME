@@ -38778,8 +38778,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-blossom-darkness-2026-lk21.jpg",
     "rating": "8.9",
-    "durasi": "24 eps · S.1",
-    "episodes_count": 24,
+    "durasi": "25 eps · S.1",
+    "episodes_count": 25,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -39508,6 +39508,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 25,
+        "title": "Blossom in Darkness - Season 1 Episode 25 (2026)",
+        "slug": "blossom-darkness-season-1-episode-25-2026",
+        "source": "https://tv1.nontondrama.vip/blossom-darkness-season-1-episode-25-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/-9Udo9N9esCD4VarGlOycQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/av3ID-NaLzW4ZnGV8CfFQg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/HpwKPZfyIsqbXloITjKyOQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -39515,21 +39545,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/hBt9YBkuMNbG3b7lG_Ym9g",
+        "url": "https://videonode.de/iframe3/p2p/-9Udo9N9esCD4VarGlOycQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/0HjO4D_16xptFVCpf1duQw",
+        "url": "https://videonode.de/iframe3/cast/av3ID-NaLzW4ZnGV8CfFQg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/L4X9GvSfpHrAcSihR9nN8g",
+        "url": "https://videonode.de/iframe3/hydrax/HpwKPZfyIsqbXloITjKyOQ",
         "default": false
       }
     ],

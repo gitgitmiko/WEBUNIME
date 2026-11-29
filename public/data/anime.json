@@ -10482,8 +10482,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Screenshot-909.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "6 eps",
-    "episodes_count": 6,
+    "durasi": "7 eps",
+    "episodes_count": 7,
     "genre": [],
     "sinopsis": "Anime Diamond no Ace Act II Season 2 Cour 2.",
     "related": [],
@@ -10820,62 +10820,108 @@
             "nume": "7"
           }
         ]
+      },
+      {
+        "episode": 8,
+        "title": "Diamond no Ace Act II Season 2 Cour 2 Episode 8",
+        "slug": "diamond-no-ace-act-ii-season-2-cour-2-episode-8",
+        "source": "https://v2.samehadaku.how/diamond-no-ace-act-ii-season-2-cour-2-episode-8/",
+        "date": "",
+        "released_at": "2026-11-29T13:00:24.355Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx-WTxU1ZNjd17hE_cJk9tSBegRIJ0UsEdozjRuxE7jV-0oK30WRGjnlh3o3NVPucXe7QRShVSoNVfgq16aZ3fFRsgfv3hNcGixu4FMkJREji2nVd54nnlcukh6OVkB-lO07iE&origin=sameguru2.blogspot.com",
+            "default": true,
+            "post": "55653",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/7kMfOjySHk",
+            "default": false,
+            "post": "55653",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/W9xQzaJI#_3XopUS2ByIxJRNv94zPBzhODCP745cgsOLF2klWIHg",
+            "default": false,
+            "post": "55653",
+            "nume": "3"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/y0hmzajL#NZsxyJtf13lrXqgcAoUlaRrFYv9GNqJL9KikVsZca5I",
+            "default": false,
+            "post": "55653",
+            "nume": "4"
+          },
+          {
+            "no": 5,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/Ts4miRwS#D2-MrSNAzg5iDhZfaSyQlaRlg8hFGj_gScTkElMbBa8",
+            "default": false,
+            "post": "55653",
+            "nume": "5"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 2,
+        "no": 1,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyIXqHAlV6URUvkeZDcFIUDD3f20xPke6xC5wRNc9rT7CF3iCu_3iATIlBziGjLB14jv4fxDznEpU_RoTUIr-SaU4Yc-SfZRFCidRDr-4SVdi_fMtWxtr59-I14TV4d1OWMzLg&origin=sameguru2.blogspot.com",
-        "default": false,
-        "post": "55500",
-        "nume": "3"
-      },
-      {
-        "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://icefile.web.id/embed/80f1a0b08d16812bbc4888911cb9558e",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dx-WTxU1ZNjd17hE_cJk9tSBegRIJ0UsEdozjRuxE7jV-0oK30WRGjnlh3o3NVPucXe7QRShVSoNVfgq16aZ3fFRsgfv3hNcGixu4FMkJREji2nVd54nnlcukh6OVkB-lO07iE&origin=sameguru2.blogspot.com",
         "default": true,
-        "post": "55500",
+        "post": "55653",
         "nume": "1"
       },
       {
-        "no": 3,
+        "no": 2,
         "server": "vip-streaming",
         "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/kbXRw7Mwmt",
+        "url": "https://filedon.co/embed/7kMfOjySHk",
         "default": false,
-        "post": "55500",
-        "nume": "4"
+        "post": "55653",
+        "nume": "2"
+      },
+      {
+        "no": 3,
+        "server": "mega",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/W9xQzaJI#_3XopUS2ByIxJRNv94zPBzhODCP745cgsOLF2klWIHg",
+        "default": false,
+        "post": "55653",
+        "nume": "3"
       },
       {
         "no": 4,
         "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/as5XHazK#NCtzjyMSplWNhNSq6fdPjwMoPoiYZyWBF7drEQ5ugxE",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/y0hmzajL#NZsxyJtf13lrXqgcAoUlaRrFYv9GNqJL9KikVsZca5I",
         "default": false,
-        "post": "55500",
-        "nume": "5"
+        "post": "55653",
+        "nume": "4"
       },
       {
         "no": 5,
         "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/m1YWkRhR#ECoNnebMPsQlkZpX1ySEYaJ396P9NKIN_VExO3cSDE4",
-        "default": false,
-        "post": "55500",
-        "nume": "6"
-      },
-      {
-        "no": 6,
-        "server": "mega",
         "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/KwBlkKZB#xDxxEBuy_q_P0b8SsbmOSfP-b5xB474CsKLzrGnnEww",
+        "url": "https://mega.nz/embed/Ts4miRwS#D2-MrSNAzg5iDhZfaSyQlaRlg8hFGj_gScTkElMbBa8",
         "default": false,
-        "post": "55500",
-        "nume": "7"
+        "post": "55653",
+        "nume": "5"
       }
     ],
     "id": 21
