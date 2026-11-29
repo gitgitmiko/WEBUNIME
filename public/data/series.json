@@ -6,8 +6,8 @@
     "tahun": "2019",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/04/film-the-chosen-2019-lk21-d21.jpg",
     "rating": "9.3",
-    "durasi": "44 eps · S.6",
-    "episodes_count": 44,
+    "durasi": "45 eps · S.6",
+    "episodes_count": 45,
     "seasons_count": 6,
     "genre": [
       "Drama",
@@ -1225,6 +1225,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 6,
+        "episode": 5,
+        "title": "The Chosen - Season 6 Episode 5 (2019)",
+        "slug": "chosen-season-6-episode-5-2019",
+        "source": "https://tv1.nontondrama.vip/chosen-season-6-episode-5-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/PRmqsbAR_UXKOXqEXUUiig",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/zcESnZuJJC3v7YpZ2ioTmw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/U4IsnWaGTlVYxm5iqcDfqw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1232,21 +1262,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/nNqoM7uNHiwNUWvaPYRhdg",
+        "url": "https://videonode.de/iframe3/p2p/PRmqsbAR_UXKOXqEXUUiig",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/q5538CSrxUkUoWvg-3Fu4w",
+        "url": "https://videonode.de/iframe3/cast/zcESnZuJJC3v7YpZ2ioTmw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/8kDsgLYEy-4tVzfhTROiUg",
+        "url": "https://videonode.de/iframe3/hydrax/U4IsnWaGTlVYxm5iqcDfqw",
         "default": false
       }
     ],
