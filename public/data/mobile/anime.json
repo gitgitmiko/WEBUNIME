@@ -1292891,8 +1292891,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/0ae76453-5d9b-4abe-9c41-9b013e199629.jpg",
     "rating": "",
     "votes": "",
-    "durasi": "20 eps",
-    "episodes_count": 20,
+    "durasi": "21 eps",
+    "episodes_count": 21,
     "genre": [
       "Drama",
       "Shounen",
@@ -1293699,13 +1293699,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 21,
+        "title": "Diamond no Ace Season 4: Act II Part 2 Episode 21",
+        "slug": "diamond-no-ace-season-4-act-ii-part-2-episode-21",
+        "source": "https://oploverz.diy/series/diamond-no-ace-season-4-act-ii-part-2/episode/21",
+        "date": "",
+        "released_at": "2026-11-29T12:15:10.022Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/CLzxngqJV",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/lOufbeAaF",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/r2As-M8Fp",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/gIogp0nuz",
+        "url": "https://player.abyssplayer.com/CLzxngqJV",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1293713,7 +1293747,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/V-X9FL_5D",
+        "url": "https://player.abyssplayer.com/lOufbeAaF",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -1293721,7 +1293755,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/y8hi5yt9Z",
+        "url": "https://player.abyssplayer.com/r2As-M8Fp",
         "default": false,
         "source": "oploverz",
         "no": 3
