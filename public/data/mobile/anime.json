@@ -8060,8 +8060,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Yowaki-M2.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "8 eps",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [],
     "sinopsis": "Anime Yowaki Max.",
     "related": [],
@@ -8315,15 +8315,108 @@
             "default": true
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Yowaki Max Episode 9",
+        "slug": "yowaki-max-episode-9",
+        "source": "https://v2.samehadaku.how/yowaki-max-episode-9/",
+        "date": "",
+        "released_at": "2026-11-29T17:31:32.541Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw2zc5qqVwJ5n43kTUarlX8C5IJXHqk2nRO4Wm49E1U41IoGnV_X3zTZG_2-uHfYTvW4Biy1DUck0Bns77uiyAjgaMecO9rbcFu6zUlC34-CGDyD3zeOC3m9CdD_v2N_fsXlhA&origin=sameguru2.blogspot.com",
+            "default": true,
+            "post": "55668",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/VXL5O3R2f6",
+            "default": false,
+            "post": "55668",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/Xph1EZjb#PG7Mzta73435Ji1F9oI_5kE1vuP9FjTUL4yGemCzu08",
+            "default": false,
+            "post": "55668",
+            "nume": "3"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/sJNhwSBI#TifProoluVL89G-JBBBPUNKKYD9aB-UxHrCWia0yHGg",
+            "default": false,
+            "post": "55668",
+            "nume": "4"
+          },
+          {
+            "no": 5,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/f9AWWQCQ#8zlWOnZtlTeoqokArgjSWmEXOapysk2WAz-bqLgd1Us",
+            "default": false,
+            "post": "55668",
+            "nume": "5"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "default",
-        "label": "Default",
-        "url": "https://filedon.co/embed/",
-        "default": true
+        "server": "blogspot",
+        "label": "Blogspot",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dw2zc5qqVwJ5n43kTUarlX8C5IJXHqk2nRO4Wm49E1U41IoGnV_X3zTZG_2-uHfYTvW4Biy1DUck0Bns77uiyAjgaMecO9rbcFu6zUlC34-CGDyD3zeOC3m9CdD_v2N_fsXlhA&origin=sameguru2.blogspot.com",
+        "default": true,
+        "post": "55668",
+        "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "vip-streaming",
+        "label": "VIP STREAMING",
+        "url": "https://filedon.co/embed/VXL5O3R2f6",
+        "default": false,
+        "post": "55668",
+        "nume": "2"
+      },
+      {
+        "no": 3,
+        "server": "mega",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/Xph1EZjb#PG7Mzta73435Ji1F9oI_5kE1vuP9FjTUL4yGemCzu08",
+        "default": false,
+        "post": "55668",
+        "nume": "3"
+      },
+      {
+        "no": 4,
+        "server": "mega",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/sJNhwSBI#TifProoluVL89G-JBBBPUNKKYD9aB-UxHrCWia0yHGg",
+        "default": false,
+        "post": "55668",
+        "nume": "4"
+      },
+      {
+        "no": 5,
+        "server": "mega",
+        "label": "Mega 1080p",
+        "url": "https://mega.nz/embed/f9AWWQCQ#8zlWOnZtlTeoqokArgjSWmEXOapysk2WAz-bqLgd1Us",
+        "default": false,
+        "post": "55668",
+        "nume": "5"
       }
     ],
     "id": 16,
@@ -12283,8 +12376,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Ojisan%20wa%20Kawaii%20Mono%20ga%20Osuki.jpg",
     "rating": "6.6",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Comedy"
     ],
@@ -12617,6 +12710,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/SP6II2UdyL03",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 9,
+        "title": "Ojisan wa Kawaii Mono ga Osuki. Episode 9",
+        "slug": "ojisan-wa-kawaii-mono-ga-osuki-episode-9",
+        "source": "https://anoboy.at/2026/11/ojisan-wa-kawaii-mono-ga-osuki-episode-9/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxOjvNOeZ0NiXWxneMsPFu-5CBXlmo_A5cHBga_oSCByoNP9XkBkkIAqSQUq1OxW38sv1yysjawKDO0czBW2oHRjc54a6rXiIta2_il_13DV-P4pR99Ql27h0jslDq8vE4PTBPH",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxT-Y_SVzHMO-QXxFe5M2Id8EwdGCWLsLMTDDtja-Df3zWQsw1t4asY9LQ8oxnmJmCr-7f2d6zMvbxxF_UH2ub5CbdwZvQK4xmmbh4CAGKxDRfomUCoyXlzhrMqmokLXl1Gjzg_",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/5wUnJFGA12l6",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/jx8KgJqo5YyX",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/8nW054j8f6uU",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/vJI3A78vWl82",
             "default": false,
             "source": "anoboy"
           }
@@ -13257,7 +13407,7 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku.jpg",
     "rating": "6.6",
     "votes": null,
-    "durasi": "8 eps",
+    "durasi": "23 Menit",
     "episodes_count": 8,
     "genre": [
       "Fantasy",
@@ -20935,7 +21085,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Tank%20Chair.jpg",
     "rating": "6.4",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "24 Menit",
     "episodes_count": 9,
     "genre": [
       "Action",
@@ -21308,6 +21458,46 @@
             "default": true,
             "post": "55656",
             "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyE8xkfmg_gtoonFluk64a2FMBo3Eq-Ea0w9AMNxLC66QVeaRG3S5qj_bmtq72SNzhmfeum5w9SubT1qso1TfhIHoExBdpvJxJ9LtJAbcKy4VHekuSHyGmLL54tsMkSOq4cFcQ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/704IlNHwtgWb",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/J5r7jB350d1a",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/bF3UFnI8S7rB",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/1KQpgQAyWqxw",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -21337,8 +21527,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Yowaki%20Max%20Reijou%20nanoni,%20Ratsuwan%20Konyakusha-sama%20no%20Kake%20ni%20Notte%20Shimatta.jpg",
     "rating": "7",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Romance",
       "Shoujo"
@@ -21672,6 +21862,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/eFyo140RuVP8",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 9,
+        "title": "Yowaki Max Reijou Episode 9",
+        "slug": "yowaki-max-reijou-episode-9",
+        "source": "https://anoboy.at/2026/11/yowaki-max-reijou-episode-9/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxev1OHi9P-T9VxzQzNAryWHpZ8UQpzng6-i8uY2PwVNeEWWLGTqutKEtQI8b7GXusBfw4eiWoh6H3gY84H7zzVXRLY0UhhTPJEUrp9mq_xSXbsu17EZ4VpEvD-1LmoEqyPG0A",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyVWjCM_sDl5V6E9aCp7PY50-OGH0DR3MoLpnHCEelSv5LD7A4m4Sa_Vo7t8lFmMYGhozEibxt1F7ljbCcWCrHqNGkWb-OGhB2mIh2OXfZwCGNfl8gwiyI2kQEF9kxtITzyxfqk",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/d6Iu4Pl17QEA",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/GhSak81V14rW",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/Xbjt8e554qrp",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/pvOnBU8LOV8J",
             "default": false,
             "source": "anoboy"
           }
@@ -27324,8 +27571,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Tempat%20Item%20no%20Chikara.jpg",
     "rating": "7.4",
     "votes": "",
-    "durasi": "24 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Fantasy"
@@ -27676,6 +27923,55 @@
             "server": "anoboy",
             "label": "Anoboy PC 720",
             "url": "https://www.blogger.com/video.g?token=AD6v5dz6zf1NoDhAnObJjW4seIm3OT2kxu8KNvgpQTIRrkRmpbD-mbTj5XnJZeirh2JWtEKkUtLHe3SDRaBTzBrL_2BdyWlWEyL6VFVPnrUoRicyve4cMKWUD3XXf-1kBXvrwkhBVtrQ",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "title": "Tempal: Item no Chikara Episode 10",
+        "slug": "tempal-item-no-chikara-episode-10",
+        "source": "https://anoboy.at/2026/11/tempal-item-no-chikara-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxdYpmcdb4-0cuMQ75cv5uq1l5LJKxeuE_RszEoOGuP1UI8Y78ij0mRozjmKsZbErVY6ZLnLV7YIpryb7yA9_Y2cT3vPnc2BoLNPaWR4fvDbKgyoFO1FJo9ogPxwL6CU7qeH5E",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/MUhA8886082j",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/GO7Why6Ymk3C",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/JHOm8OK33yHI",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/tX82gdp3N25p",
             "default": false,
             "source": "anoboy"
           }
@@ -28210,8 +28506,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/09/159859.jpg",
     "rating": "7.1",
     "votes": null,
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Adventure",
       "Fantasy"
@@ -28712,6 +29008,63 @@
             "default": false,
             "source": "oploverz",
             "no": 7
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "title": "Tensei Kizoku Kantei Skill de Nariagaru Season 3 Episode 10",
+        "slug": "tensei-kizoku-kantei-skill-de-nariagaru-season-3-episode-10",
+        "source": "https://anoboy.at/2026/11/tensei-kizoku-kantei-skill-de-nariagaru-season-3-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyO88Tn0nLneJ-l2mLh2RDZf_wm1h77Fd2U9MS0enZfFCYqMoadnQHrgRM7IHTpMNs9Mp1AfMCzhl0YKlqOfhl9VuWVA0kYx1d6Kfb9yD_8CZJZ3pcze9m312HOk3b0bdd5HRoK",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwL2t198-qq9YRrYUPiiqeYs7kxJty7ZUMucJLbPmMaUm0D_r7qIf4YzyuiUJgTnbhkHaIqp1czD4Nro53nZTzebtO6ng6LdRxtnGx23w2c28VOdTyP7bNuKzmD-uWJWVKlPo8",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/mX6JOQFu22e2",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/fmtu4dr67Oy3",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/QC3XETuFyndr",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/x04K3GD3HOmv",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
