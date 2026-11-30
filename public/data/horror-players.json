@@ -11381,7 +11381,7 @@
     "film": "Kijsada Paradise (2026)",
     "source": "https://tv13.lk21official.cc/kijsada-paradise-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:38.992Z",
+    "scraped_at": "2026-11-30T22:35:48.048Z",
     "players": [
       {
         "no": 1,
@@ -11411,7 +11411,7 @@
     "film": "Door Slasher (2026)",
     "source": "https://tv13.lk21official.cc/door-slasher-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:38.346Z",
+    "scraped_at": "2026-11-30T22:35:47.416Z",
     "players": [
       {
         "no": 1,
@@ -11441,7 +11441,7 @@
     "film": "Godzilla Minus Zero (2026)",
     "source": "https://tv13.lk21official.cc/godzilla-minus-zero-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:27.571Z",
+    "scraped_at": "2026-11-30T22:35:36.593Z",
     "players": [
       {
         "no": 1,
@@ -11471,7 +11471,7 @@
     "film": "418 (2026)",
     "source": "https://tv13.lk21official.cc/418-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:25.995Z",
+    "scraped_at": "2026-11-30T22:35:35.009Z",
     "players": [
       {
         "no": 1,
@@ -11501,7 +11501,7 @@
     "film": "Soul Snatcher (2026)",
     "source": "https://tv13.lk21official.cc/soul-snatcher-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:24.419Z",
+    "scraped_at": "2026-11-30T22:35:33.416Z",
     "players": [
       {
         "no": 1,
@@ -11531,7 +11531,7 @@
     "film": "The Last Temptation of Becky (2026)",
     "source": "https://tv13.lk21official.cc/last-temptation-becky-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:21.886Z",
+    "scraped_at": "2026-11-30T22:35:30.870Z",
     "players": [
       {
         "no": 1,
@@ -11561,7 +11561,7 @@
     "film": "Breeder (2026)",
     "source": "https://tv13.lk21official.cc/breeder-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:18.096Z",
+    "scraped_at": "2026-11-30T22:35:27.065Z",
     "players": [
       {
         "no": 1,
@@ -11591,7 +11591,7 @@
     "film": "Corporate Retreat (2026)",
     "source": "https://tv13.lk21official.cc/corporate-retreat-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:16.520Z",
+    "scraped_at": "2026-11-30T22:35:25.477Z",
     "players": [
       {
         "no": 1,
@@ -11621,7 +11621,7 @@
     "film": "Bad Ass Bear (2026)",
     "source": "https://tv13.lk21official.cc/bad-ass-bear-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:07.022Z",
+    "scraped_at": "2026-11-30T22:35:15.937Z",
     "players": [
       {
         "no": 1,
@@ -11651,7 +11651,7 @@
     "film": "Valentines Lake (2026)",
     "source": "https://tv13.lk21official.cc/valentines-lake-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:06.708Z",
+    "scraped_at": "2026-11-30T22:35:15.619Z",
     "players": [
       {
         "no": 1,
@@ -11681,7 +11681,7 @@
     "film": "Clayface (2026)",
     "source": "https://tv13.lk21official.cc/clayface-2026",
     "catalog": "horror",
-    "scraped_at": "2026-11-30T22:05:05.760Z",
+    "scraped_at": "2026-11-30T22:35:14.670Z",
     "players": [
       {
         "no": 1,
@@ -11702,6 +11702,36 @@
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
         "url": "https://videonode.de/iframe3/hydrax/Q_QGh458a9Pxjtqb5i_rIg",
+        "default": false
+      }
+    ]
+  },
+  "it-feeds-2026": {
+    "slug": "it-feeds-2026",
+    "film": "It Feeds (2026)",
+    "source": "https://tv13.lk21official.cc/it-feeds-2026",
+    "catalog": "horror",
+    "scraped_at": "2026-11-30T22:35:14.039Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/0tiPdlTU6q4TETE4vqHufQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/7WI-NAJSVmm77LUUlzBcWw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/dGlYbt538vd_tg63Z7q51g",
         "default": false
       }
     ]
