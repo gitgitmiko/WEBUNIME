@@ -1,6 +1,112 @@
 [
   {
     "type": "series",
+    "nama": "Where the Sun Always Shines",
+    "judul": "Where the Sun Always Shines (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-where-sun-always-shines-2025-lk21.jpg",
+    "rating": "5.8",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "sinopsis": "Where the Sun Always Shines - Mengisahkan Tom dan Petra, pasangan sukses yang membangun toko besar Ica Maxi di Linkoping dan menjualnya dengan nilai fantastis demi menjalani hidup mewah di Mallorca bersama putra-putra mereka.\n\nBintang Film: Per Lasson, Jerka Johansson, Rakel Warmlander, Lisa Linnertorp, Iris Herngren\n\nNegara: Sweden\n\nVotes: 1.500",
+    "slug": "where-sun-always-shines-2025",
+    "source": "https://tv1.nontondrama.vip/where-sun-always-shines-2025",
+    "list_source": "https://tv13.lk21official.cc/where-sun-always-shines-2025",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Where the Sun Always Shines - Season 1 Episode 1 (2025)",
+        "slug": "where-sun-always-shines-season-1-episode-1-2025",
+        "source": "https://tv1.nontondrama.vip/where-sun-always-shines-season-1-episode-1-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/v7uIV33PQ17q0Qz24HjImw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/neyjAp94vsMbqdaJ5R5u5A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/aK7lvM6jB_YiB-v232KQKA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Where the Sun Always Shines - Season 1 Episode 2 (2025)",
+        "slug": "where-sun-always-shines-season-1-episode-2-2025",
+        "source": "https://tv1.nontondrama.vip/where-sun-always-shines-season-1-episode-2-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/W11j6UewxM3Mc6MP5NBLKA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/gnnq6cIU007FB9jSRw7fTw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/tTB0kqGmAZSJtTaUeiWonw",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/W11j6UewxM3Mc6MP5NBLKA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/gnnq6cIU007FB9jSRw7fTw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/tTB0kqGmAZSJtTaUeiWonw",
+        "default": false
+      }
+    ],
+    "id": 751,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "The Chosen",
     "judul": "The Chosen (2019)",
     "tahun": "2019",
