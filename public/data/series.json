@@ -6,8 +6,8 @@
     "tahun": "2010",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-pasta-2010-lk21.jpg",
     "rating": "8.2",
-    "durasi": "9 eps · S.1",
-    "episodes_count": 9,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -288,6 +288,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "Pasta - Season 1 Episode 10 (2010)",
+        "slug": "pasta-season-1-episode-10-2010",
+        "source": "https://tv1.nontondrama.vip/pasta-season-1-episode-10-2010",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/U4zlYs2FdxIRu9YfFiVSLA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/o8fA6LTuFWaXgNBJod95-Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/RHWUbFWejwtsNoNuHKi92A",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "Pasta - Season 1 Episode 11 (2010)",
+        "slug": "pasta-season-1-episode-11-2010",
+        "source": "https://tv1.nontondrama.vip/pasta-season-1-episode-11-2010",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/gpT1E8HotU3mGZ7uH8AKNg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/GSIr4AscD_Wm371m_X9SJQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Y3JwKmMac1n0YGjptXzWvg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -295,21 +355,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/OzK24oLkQULy4uIO-BFtJg",
+        "url": "https://videonode.de/iframe3/p2p/gpT1E8HotU3mGZ7uH8AKNg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/cBSuJPxBTuOCjUh8T6BcJQ",
+        "url": "https://videonode.de/iframe3/cast/GSIr4AscD_Wm371m_X9SJQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/OZWFE91cB3zuO6-n6SbFPg",
+        "url": "https://videonode.de/iframe3/hydrax/Y3JwKmMac1n0YGjptXzWvg",
         "default": false
       }
     ],
