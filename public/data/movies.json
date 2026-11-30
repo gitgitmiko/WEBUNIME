@@ -1,5 +1,40 @@
 [
   {
+    "nama": "Whalefall",
+    "judul": "Whalefall (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-whalefall-2026-lk21.jpg",
+    "rating": "6.6",
+    "quality": "HD",
+    "durasi": "1j 46m",
+    "genre": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "sinopsis": "Film ini mengisahkan seorang penyelam scuba yang, saat sedang mencari jenazah ayahnya, ditelan oleh seekor paus sperma sepanjang 80 kaki dan berbobot 60 ton, serta hanya memiliki waktu satu jam untuk keluar sebelum oksigennya habis.\n\nAwards: 0 wins & 1 nominations\nBudget: USD 60,000,000\nWorldwide Gross: USD 39,779,703\n\nSubtitle: workkeerr\n\nSutradara: Brian Duffield\n\nBintang Film: Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy\n\nNegara: United States, Canada, New Zealand\n\nVotes: 11.000\n\nRelease: 14 Oct 2026\n\nUpdated: 30 Nov 2026 13:08:02",
+    "slug": "whalefall-2026",
+    "source": "https://tv13.lk21official.cc/whalefall-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/BYo_ny2gl_58_GllLdtmww",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/foGTqlx_JEm5Wj7sB3tk4w",
+        "default": false
+      }
+    ],
+    "id": 554,
+    "is_new": true
+  },
+  {
     "nama": "The Most Wonderful Secret",
     "judul": "The Most Wonderful Secret (2026)",
     "tahun": "2026",
@@ -36,8 +71,7 @@
         "default": false
       }
     ],
-    "id": 553,
-    "is_new": true
+    "id": 553
   },
   {
     "nama": "Holiday Ever After: A Disney World Wish Come True",

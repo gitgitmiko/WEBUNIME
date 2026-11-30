@@ -20839,7 +20839,7 @@
     "rating": "6.8",
     "votes": "",
     "durasi": "23 Menit",
-    "episodes_count": 8,
+    "episodes_count": 9,
     "genre": [
       "Fantasy",
       "Seinen"
@@ -21275,64 +21275,34 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Tensei Goblin dakedo Shitsumon Aru? Episode 9",
+        "slug": "tensei-goblin-dakedo-shitsumon-aru-episode-9",
+        "source": "https://oploverz.diy/series/tensei-goblin-dakedo-shitsumon-aru/episode/9",
+        "date": "",
+        "released_at": "2026-11-30T13:18:24.393Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/0_TbFIs6H",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwHdUxHgBUjyIDo1unlN_9Y6ZJ8iOXsASOL-nDPbB6QZDR1os0wAHurlU2RnpOtm4ctzNOEGKg0dELXu0WssDWCprAGoFTB9KgkmkD-RHXCsoCanOeuwUbSvEVlb9beKMjwET0p",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzsHzD_4WnsraY0Lw8bYmoZpqHmVQvmGBakXg4BfXAHIPhep62NgiqTXFVyfk8J3m5u35sJmM4lD0lmObDhGur5pt4y1Rl_g6lE2dyah3xHpK3BkHA8LZwZzW5AS0n_Z9TLX5pL",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/wK07pRxsFuE8",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/unUDCRbe0L48",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/O38RVH0Di7Gl",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/T7oiuslvL25o",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/oWeBmuU4O",
-        "default": false,
+        "url": "https://player.abyssplayer.com/0_TbFIs6H",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 44,
