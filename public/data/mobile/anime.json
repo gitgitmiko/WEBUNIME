@@ -19948,7 +19948,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Doumo,%20Suki%20na%20Hito%20ni%20Horegusuri%20wo%20Irai%20sareta%20Majo%20desu.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "24 Menit",
     "episodes_count": 9,
     "genre": [
       "Fantasy",
@@ -20470,6 +20470,54 @@
             "default": true,
             "post": "55684",
             "nume": "3"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyKYl0bIr1ywzf4G90zYyzAoDluuibn_5yUeQUKBprcSCdjOQxuX_HrC53lg1qFtMJmPsMOtbGeMAKSOGa6PVz9BqWXHqizOEZEXbvwmMkkNDbSzME8QFVDI-oO8Ub3RnyloKbU",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwowdRyrDKAag-CxbRDEKBuBL17cIB7ziFx6pQBMZlSJXhcaGgyQwybkSkuNqTNpAFEUzBhdW-6emq91LnrordlRakKhKyEWLoPaycQ7NF3YSqePQ1HC0uQFG6yb5O9Z63v2mHO",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/h2Y7qv87I72N",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/qQf0u2j17mD0",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/pBmj0Suhitb6",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 7,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/X2ayFi2f88I8",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -21286,24 +21334,120 @@
         "released_at": "2026-11-30T13:18:24.393Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw_-U2RnX0ueN73oN-yn464CVe4qpKvGId9M64H8IopBeZ-EAyLAncipUGmDRtboqWmR79pEAE7BNB7YtGqPvDULnZURLQMP535mXa3T2uGuVsSun1ldHKZ0mWykyy2blv-pQpE",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxj38OpmbuKWTbIYeervMOGf0A8YAsf72RTkEsgEuaHYtvgHYblmfMQx1TrSgGipHV-rcgQMrIuKKCFF2i-1c5R28wU8u44XfKxYHIbFITyZ4KsksnN7wPFXAfvNw2ZYB5gc4M",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/IWs3e1NgSGl1",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/Ad0p3F4bvP4S",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/yv8jhS37TU2s",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/0oY8IDuTW3d7",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Abyss",
             "url": "https://player.abyssplayer.com/0_TbFIs6H",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dw_-U2RnX0ueN73oN-yn464CVe4qpKvGId9M64H8IopBeZ-EAyLAncipUGmDRtboqWmR79pEAE7BNB7YtGqPvDULnZURLQMP535mXa3T2uGuVsSun1ldHKZ0mWykyy2blv-pQpE",
+        "default": true,
+        "source": "anoboy"
+      },
+      {
+        "no": 2,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxj38OpmbuKWTbIYeervMOGf0A8YAsf72RTkEsgEuaHYtvgHYblmfMQx1TrSgGipHV-rcgQMrIuKKCFF2i-1c5R28wU8u44XfKxYHIbFITyZ4KsksnN7wPFXAfvNw2ZYB5gc4M",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/IWs3e1NgSGl1",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/Ad0p3F4bvP4S",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/yv8jhS37TU2s",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/0oY8IDuTW3d7",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
         "url": "https://player.abyssplayer.com/0_TbFIs6H",
-        "default": true,
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 7
       }
     ],
     "id": 44,
