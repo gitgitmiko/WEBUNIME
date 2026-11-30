@@ -6,8 +6,8 @@
     "tahun": "2007",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-tokyo-tower-2007-lk21.jpg",
     "rating": "8.3",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -76,6 +76,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Tokyo Tower - Season 1 Episode 3 (2007)",
+        "slug": "tokyo-tower-season-1-episode-3-2007",
+        "source": "https://tv1.nontondrama.vip/tokyo-tower-season-1-episode-3-2007",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/KagG1VN-zAspavwkfmEtfg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/z1LdTf6EQP8fNH_c0PdIuA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/RWaFpG385cYk1mSJVNYvIw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -83,26 +113,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/qEkGx96xVY-NqC6cZSusvg",
+        "url": "https://videonode.de/iframe3/p2p/KagG1VN-zAspavwkfmEtfg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/K1HRRiiifpxqfIbaHT3-8A",
+        "url": "https://videonode.de/iframe3/cast/z1LdTf6EQP8fNH_c0PdIuA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/pJmDo_ajrCThLIJlv-i-gA",
+        "url": "https://videonode.de/iframe3/hydrax/RWaFpG385cYk1mSJVNYvIw",
         "default": false
       }
     ],
-    "id": 757,
-    "is_new": true
+    "id": 757
   },
   {
     "type": "series",
