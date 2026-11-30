@@ -1,6 +1,111 @@
 [
   {
     "type": "series",
+    "nama": "Tokyo Tower",
+    "judul": "Tokyo Tower (2007)",
+    "tahun": "2007",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-tokyo-tower-2007-lk21.jpg",
+    "rating": "8.3",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Diadaptasi dari buku otobiografi karya Lily Franky, film ini mengisahkan perjuangan seorang pemuda dalam mencari makna hidup, serta ikatan yang kuat antara dirinya dan ibunya.\n\nSutradara: Tetsuji Kubota Masaki Tanimura\n\nBintang Film: Chen Bolin, Mitsuko Baisho, Mokomichi Hayami, Ryunosuke Kaneda\n\nNegara: Japan\n\nVotes: 3",
+    "slug": "tokyo-tower-2007",
+    "source": "https://tv1.nontondrama.vip/tokyo-tower-2007",
+    "list_source": "https://tv13.lk21official.cc/tokyo-tower-2007",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Tokyo Tower - Season 1 Episode 1 (2007)",
+        "slug": "tokyo-tower-season-1-episode-1-2007",
+        "source": "https://tv1.nontondrama.vip/tokyo-tower-season-1-episode-1-2007",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/AuYofhw_sTq8jUdQMHT8QQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/jSR0HB0UtZ55Br5UT4QTpw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ywmPKsGiS1zwzUYYfX1H4g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Tokyo Tower - Season 1 Episode 2 (2007)",
+        "slug": "tokyo-tower-season-1-episode-2-2007",
+        "source": "https://tv1.nontondrama.vip/tokyo-tower-season-1-episode-2-2007",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/qEkGx96xVY-NqC6cZSusvg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/K1HRRiiifpxqfIbaHT3-8A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/pJmDo_ajrCThLIJlv-i-gA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/qEkGx96xVY-NqC6cZSusvg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/K1HRRiiifpxqfIbaHT3-8A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/pJmDo_ajrCThLIJlv-i-gA",
+        "default": false
+      }
+    ],
+    "id": 757,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "The Story Untold",
     "judul": "The Story Untold (2026)",
     "tahun": "2026",
