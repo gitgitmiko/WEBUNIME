@@ -102,8 +102,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/77317cf6-2df4-4e80-a615-e8c8e6e1797b.jpg",
     "rating": "6.85",
     "votes": "",
-    "durasi": "8 eps",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Fantasy",
       "Comedy",
@@ -261,13 +261,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Dark Summoner to Dekiteiru Episode 9",
+        "slug": "dark-summoner-to-dekiteiru-episode-9",
+        "source": "https://oploverz.diy/series/dark-summoner-to-dekiteiru/episode/9",
+        "date": "",
+        "released_at": "2026-11-30T02:40:10.044Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/iN5jZMN86",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/LLbjDhtCy",
+        "url": "https://player.abyssplayer.com/iN5jZMN86",
         "default": true,
         "source": "oploverz",
         "no": 1
