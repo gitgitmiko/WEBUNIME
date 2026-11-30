@@ -1,5 +1,48 @@
 [
   {
+    "nama": "Valentines Lake",
+    "judul": "Valentines Lake (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-valentines-lake-2026-lk21.jpg",
+    "rating": "3.9",
+    "quality": "HD",
+    "durasi": "1j 17m",
+    "genre": [
+      "Horror",
+      "Sci-fi",
+      "Thriller"
+    ],
+    "sinopsis": "Empat wanita yang sedang menikmati liburan akhir pekan Galentine's harus menghadapi nasib mengerikan ketika sebuah sekte lokal menargetkan mereka sebagai korban berikutnya bagi monster danau purba di kota itu.\n\nSubtitle: workkeerr\n\nSutradara: Trent Duncan, Joseph O&apos;Connor\n\nBintang Film: Jamie Bernadette, Patrick Keleher, Heather Fraley, Cass Huckabay, Jonathan R. Ayers\n\nNegara: United States\n\nVotes: 79\n\nRelease: 01 Oct 2026\n\nUpdated: 30 Nov 2026 20:14:03",
+    "slug": "valentines-lake-2026",
+    "source": "https://tv13.lk21official.cc/valentines-lake-2026",
+    "catalog": "horror",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/f07RPXyx28i718n-lxvdqQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/iPrx1Lh8H8i3RcZzCfldUw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/KDzr04Xm8hqCTERreC8NJA",
+        "default": false
+      }
+    ],
+    "id": 326,
+    "is_new": true
+  },
+  {
     "nama": "Bad Ass Bear",
     "judul": "Bad Ass Bear (2026)",
     "tahun": "2026",
@@ -38,8 +81,7 @@
         "default": false
       }
     ],
-    "id": 325,
-    "is_new": true
+    "id": 325
   },
   {
     "nama": "Corporate Retreat",
