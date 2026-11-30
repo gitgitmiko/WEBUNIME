@@ -6,8 +6,8 @@
     "tahun": "2010",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-pasta-2010-lk21.jpg",
     "rating": "8.2",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -138,6 +138,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Pasta - Season 1 Episode 5 (2010)",
+        "slug": "pasta-season-1-episode-5-2010",
+        "source": "https://tv1.nontondrama.vip/pasta-season-1-episode-5-2010",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/cRPyVdZEAre9Cz6W6m2_mA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/UlmzqAJqNqzKRq-TyjMtuw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/VQ5kkLpnEhcxAnxHasF44w",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -145,21 +175,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/MG9hRZ7b-WFy2Wq7JadQSw",
+        "url": "https://videonode.de/iframe3/p2p/cRPyVdZEAre9Cz6W6m2_mA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/npBYeiIj486fY-KuFxsr8Q",
+        "url": "https://videonode.de/iframe3/cast/UlmzqAJqNqzKRq-TyjMtuw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/zli1ui6lYUvXTo-trJGa3Q",
+        "url": "https://videonode.de/iframe3/hydrax/VQ5kkLpnEhcxAnxHasF44w",
         "default": false
       }
     ],
