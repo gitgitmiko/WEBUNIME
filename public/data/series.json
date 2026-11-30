@@ -6,8 +6,8 @@
     "tahun": "2013",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-2-weeks-2013-lk21.jpg",
     "rating": "7.9",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -107,6 +107,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "2 Weeks - Season 1 Episode 4 (2013)",
+        "slug": "2-weeks-season-1-episode-4-2013",
+        "source": "https://tv1.nontondrama.vip/2-weeks-season-1-episode-4-2013",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/5ReXbQf6tP-XQHRfyhApZg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/1WxQg-Pk29HBkAsfUyd3Ng",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/mCzNfmqwNSVqEo2rp0iYKQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "2 Weeks - Season 1 Episode 5 (2013)",
+        "slug": "2-weeks-season-1-episode-5-2013",
+        "source": "https://tv1.nontondrama.vip/2-weeks-season-1-episode-5-2013",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/m7glgjhnEJIqVMRfzr2Z3g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/CF4BTEG1n8O32IyCyaIb-w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Dqoqm6_Zj9AdVaKr8GiQYw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -114,21 +174,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/0Dt35i36z5KlljfTTctswg",
+        "url": "https://videonode.de/iframe3/p2p/m7glgjhnEJIqVMRfzr2Z3g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/BSe0FApkMi1RV_6SbEy8RQ",
+        "url": "https://videonode.de/iframe3/cast/CF4BTEG1n8O32IyCyaIb-w",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/JrNtwNAQgVgfneYwy_OxZw",
+        "url": "https://videonode.de/iframe3/hydrax/Dqoqm6_Zj9AdVaKr8GiQYw",
         "default": false
       }
     ],
