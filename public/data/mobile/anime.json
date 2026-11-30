@@ -19948,8 +19948,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Doumo,%20Suki%20na%20Hito%20ni%20Horegusuri%20wo%20Irai%20sareta%20Majo%20desu.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "24 Menit",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Fantasy",
       "Romance Josei"
@@ -20453,35 +20453,36 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 9",
+        "slug": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-episode-9",
+        "source": "https://v2.samehadaku.how/doumo-suki-na-hito-ni-horegusuri-episode-9/",
+        "date": "",
+        "released_at": "2026-11-30T14:30:47.818Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/l6YjRTqC#oAadMWTk5UGAj6zvrVUMW_d1IsSM1CZ7eSHqPYcCfYw",
+            "default": true,
+            "post": "55684",
+            "nume": "3"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzwN-r0IO1VGntd8ymiFRR4CNA3JpWYpucRvwdi946ln0zhLX-4w7J9iIEVzBFaIn46qr23BIFtAoHHozf8GTcv46WuMDiSt34V6IDb51p-adGRM3Xyd_B-bLqG_yWEPpcF5Kw",
-        "default": true,
-        "post": "55386",
-        "nume": "3"
-      },
-      {
-        "no": 2,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/BNM3jBhK#kP0O8SBRLA6kspPkMhDwVfUXiPrFO1oRw6668BJbMns",
-        "default": false,
-        "post": "55386",
-        "nume": "5"
-      },
-      {
-        "no": 3,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/hIEQlDAS#2zAHGCiJhzK80-IGbi-bzGfFxWr0eF2-TV1wqvnSf7Q",
-        "default": false,
-        "post": "55386",
-        "nume": "6"
+        "url": "https://mega.nz/embed/l6YjRTqC#oAadMWTk5UGAj6zvrVUMW_d1IsSM1CZ7eSHqPYcCfYw",
+        "default": true,
+        "post": "55684",
+        "nume": "3"
       }
     ],
     "id": 42,
