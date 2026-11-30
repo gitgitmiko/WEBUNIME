@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Bad Ass Bear",
+    "judul": "Bad Ass Bear (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-bad-ass-bear-2026-lk21.jpg",
+    "rating": "5.5",
+    "quality": "HD",
+    "durasi": "1j 23m",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "sinopsis": "Sekelompok teman muda yang sedang berkemah diteror oleh sekelompok orang desa yang kasar yang sedang memburu seekor beruang pembunuh.\n\nSubtitle: workkeerr\n\nSutradara: Joe Black\n\nBintang Film: Avaryana Rose, Jeremy London, Duane Whitaker, Lyrik London, Cat Black\n\nNegara: United States\n\nVotes: 32\n\nRelease: 17 Nov 2026\n\nUpdated: 30 Nov 2026 19:49:03",
+    "slug": "bad-ass-bear-2026",
+    "source": "https://tv13.lk21official.cc/bad-ass-bear-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/w4XtW6dWM8Wf2WnQ58t_vw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/kK-uR1gEXzhk5rOLNebT6w",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/Rm3aws9yhyZev-eXYK9KRA",
+        "default": false
+      }
+    ],
+    "id": 556,
+    "is_new": true
+  },
+  {
     "nama": "Zero",
     "judul": "Zero (2024)",
     "tahun": "2024",
@@ -38,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 555,
-    "is_new": true
+    "id": 555
   },
   {
     "nama": "Whalefall",
