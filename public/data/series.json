@@ -1,6 +1,112 @@
 [
   {
     "type": "series",
+    "nama": "2 Weeks",
+    "judul": "2 Weeks (2013)",
+    "tahun": "2013",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-2-weeks-2013-lk21.jpg",
+    "rating": "7.9",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "sinopsis": "Drama ini berlangsung tepat selama dua minggu, dan mengisahkan perjuangan Tae San yang gigih untuk menyelamatkan putrinya. Ia sedang dalam pelarian setelah dituduh secara tidak adil melakukan pembunuhan, dan kemudian mengetahui bahwa ia memiliki seorang putri yang kini menderita leukemia.\n\nAwards: 3 wins & 3 nominations\n\nSutradara: Choi Jung-kyu Son Hyung-suk\n\nBintang Film: Lee Joon-gi, Park Ha-seon, Ryu Soo-young, Kim So-yeon, Jo Min-ki\n\nNegara: South Korea\n\nVotes: 22",
+    "slug": "2-weeks-2013",
+    "source": "https://tv1.nontondrama.vip/2-weeks-2013",
+    "list_source": "https://tv13.lk21official.cc/2-weeks-2013",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "2 Weeks - Season 1 Episode 1 (2013)",
+        "slug": "2-weeks-season-1-episode-1-2013",
+        "source": "https://tv1.nontondrama.vip/2-weeks-season-1-episode-1-2013",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/nQXEwOQgZxhUGNgipLUbuQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/iYZtiXE_UisuhzsBmwQvGQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/IfJ6tU1_J6ZI-SYcaaZCfg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "2 Weeks - Season 1 Episode 2 (2013)",
+        "slug": "2-weeks-season-1-episode-2-2013",
+        "source": "https://tv1.nontondrama.vip/2-weeks-season-1-episode-2-2013",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/17CzL9XX-mCMopl_EmNLSg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/aLPWrT9UNE6jOkD8Hmq4fw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/7itTdm8UchvDDAa2afEIlg",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/17CzL9XX-mCMopl_EmNLSg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/aLPWrT9UNE6jOkD8Hmq4fw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/7itTdm8UchvDDAa2afEIlg",
+        "default": false
+      }
+    ],
+    "id": 758,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Tokyo Tower",
     "judul": "Tokyo Tower (2007)",
     "tahun": "2007",
