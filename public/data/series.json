@@ -6,8 +6,8 @@
     "tahun": "2013",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-2-weeks-2013-lk21.jpg",
     "rating": "7.9",
-    "durasi": "5 eps · S.1",
-    "episodes_count": 5,
+    "durasi": "6 eps · S.1",
+    "episodes_count": 6,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -167,6 +167,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "2 Weeks - Season 1 Episode 6 (2013)",
+        "slug": "2-weeks-season-1-episode-6-2013",
+        "source": "https://tv1.nontondrama.vip/2-weeks-season-1-episode-6-2013",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/BBR1BdpCCyAElkGcGrmI9g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/NRGbPkgZWMrEfvzrn6rOtw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/9aM32YPnsp8dAWCCJ54qqg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -174,21 +204,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/m7glgjhnEJIqVMRfzr2Z3g",
+        "url": "https://videonode.de/iframe3/p2p/BBR1BdpCCyAElkGcGrmI9g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/CF4BTEG1n8O32IyCyaIb-w",
+        "url": "https://videonode.de/iframe3/cast/NRGbPkgZWMrEfvzrn6rOtw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Dqoqm6_Zj9AdVaKr8GiQYw",
+        "url": "https://videonode.de/iframe3/hydrax/9aM32YPnsp8dAWCCJ54qqg",
         "default": false
       }
     ],
