@@ -71,8 +71,7 @@
         "default": false
       }
     ],
-    "id": 764,
-    "is_new": true
+    "id": 764
   },
   {
     "type": "series",
@@ -307,8 +306,8 @@
     "tahun": "2023",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/12/film-my-life-with-the-walter-boys-2023-lk21-d21.jpg",
     "rating": "7.2",
-    "durasi": "26 eps · S.3",
-    "episodes_count": 26,
+    "durasi": "28 eps · S.3",
+    "episodes_count": 28,
     "seasons_count": 2,
     "genre": [
       "Drama",
@@ -1098,6 +1097,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 7,
+        "title": "My Life with the Walter Boys - Season 3 Episode 7 (2023)",
+        "slug": "my-life-walter-boys-season-3-episode-7-2023",
+        "source": "https://tv1.nontondrama.vip/my-life-walter-boys-season-3-episode-7-2023",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/SBI8y7Pjm1K3kWoIgKjfPA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Epdwr3spN0iHnLrLxQ3d1g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Wl2ZoA_XlNDUE2eduBP2vg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episode": 8,
+        "title": "My Life with the Walter Boys - Season 3 Episode 8 (2023)",
+        "slug": "my-life-walter-boys-season-3-episode-8-2023",
+        "source": "https://tv1.nontondrama.vip/my-life-walter-boys-season-3-episode-8-2023",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/a3XuUDbeM02qrSnMs-H_6w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/w6j0G4Xxx46s-FskNtxQkg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/i3fjCtCrL8yCdpDceXsY_g",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1105,21 +1164,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/SnOLUHL35WTpGH_jmPhg7A",
+        "url": "https://videonode.de/iframe3/p2p/a3XuUDbeM02qrSnMs-H_6w",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/PT0ca-ZE74YRBoJj_97Jcw",
+        "url": "https://videonode.de/iframe3/cast/w6j0G4Xxx46s-FskNtxQkg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/WnWp8_R-klRoPod_ewA2mw",
+        "url": "https://videonode.de/iframe3/hydrax/i3fjCtCrL8yCdpDceXsY_g",
         "default": false
       }
     ],
