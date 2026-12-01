@@ -6,8 +6,8 @@
     "tahun": "2016",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-love-that-makes-you-cry-2016-lk21.jpg",
     "rating": "8.3",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Romance"
@@ -76,6 +76,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Love That Makes You Cry - Season 1 Episode 3 (2016)",
+        "slug": "love-that-makes-you-cry-season-1-episode-3-2016",
+        "source": "https://tv1.nontondrama.vip/love-that-makes-you-cry-season-1-episode-3-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Ut_7lYTInT6ocwZ00OKsFQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/6NiUVjcxjlyIMrDXVW8rYA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/aMZNSuwveifZ1hbXNqLw8Q",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -83,26 +113,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/K2hbTmnV9I6HzA8te5Lgxw",
+        "url": "https://videonode.de/iframe3/p2p/Ut_7lYTInT6ocwZ00OKsFQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/WIm-SrC7BjIgxR4a_TUXcA",
+        "url": "https://videonode.de/iframe3/cast/6NiUVjcxjlyIMrDXVW8rYA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/kG46mHxKCGqQiBedg66e0A",
+        "url": "https://videonode.de/iframe3/hydrax/aMZNSuwveifZ1hbXNqLw8Q",
         "default": false
       }
     ],
-    "id": 761,
-    "is_new": true
+    "id": 761
   },
   {
     "type": "series",
