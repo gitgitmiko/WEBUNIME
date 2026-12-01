@@ -665,8 +665,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-great-long-march-2026-lk21.jpg",
     "rating": "7.6",
-    "durasi": "14 eps · S.1",
-    "episodes_count": 14,
+    "durasi": "15 eps · S.1",
+    "episodes_count": 15,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -1097,6 +1097,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 15,
+        "title": "The Great Long March - Season 1 Episode 15 (2026)",
+        "slug": "great-long-march-season-1-episode-15-2026",
+        "source": "https://tv1.nontondrama.vip/great-long-march-season-1-episode-15-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/p212xrzWUZUtozKnPtSpUw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/dT1NZxQXoeqf1YQwpV3JHQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Z1GchfWnhs8cypJknXxMOQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1104,21 +1134,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/UrvIJe0VgCR0z51R9hXX-A",
+        "url": "https://videonode.de/iframe3/p2p/p212xrzWUZUtozKnPtSpUw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/ZUaZbBk-zgwmwhK0OPMmZQ",
+        "url": "https://videonode.de/iframe3/cast/dT1NZxQXoeqf1YQwpV3JHQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/E9drO23dlcvYbmwGQUgjlg",
+        "url": "https://videonode.de/iframe3/hydrax/Z1GchfWnhs8cypJknXxMOQ",
         "default": false
       }
     ],
