@@ -18,21 +18,27 @@
     "players": [
       {
         "no": 1,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/zT9hfdHdVSsEjLujkeOgMQ",
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/eJ8Lpc2L2_Zdtc0a-QI9qg",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/zT9hfdHdVSsEjLujkeOgMQ",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
         "url": "https://videonode.de/iframe3/hydrax/Ng113jBe3nZvZw4xGSnH6g",
         "default": false
       }
     ],
-    "id": 562,
-    "is_new": true
+    "id": 562
   },
   {
     "nama": "7 Dogs",
@@ -74,8 +80,7 @@
         "default": false
       }
     ],
-    "id": 563,
-    "is_new": true
+    "id": 563
   },
   {
     "nama": "It Feeds",
