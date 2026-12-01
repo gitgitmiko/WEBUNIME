@@ -72,8 +72,7 @@
         "default": false
       }
     ],
-    "id": 765,
-    "is_new": true
+    "id": 765
   },
   {
     "type": "series",
@@ -82,8 +81,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-maschi-veri-2025-lk21.jpg",
     "rating": "6.3",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Comedy"
@@ -122,6 +121,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Maschi veri - Season 1 Episode 2 (2025)",
+        "slug": "maschi-veri-season-1-episode-2-2025",
+        "source": "https://tv1.nontondrama.vip/maschi-veri-season-1-episode-2-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/0wMpH9lHI0tU1ww7BLCGiA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/5xD_EWV2oWnCN2bqmXXwmg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/cetwced78K2idWWZ-jOtVg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -129,21 +158,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/dRM8ECuE0nxK6xfK24xi0w",
+        "url": "https://videonode.de/iframe3/p2p/0wMpH9lHI0tU1ww7BLCGiA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/oUr-WuLoMXVICbGwLkDkOw",
+        "url": "https://videonode.de/iframe3/cast/5xD_EWV2oWnCN2bqmXXwmg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/9Tmz1TE0zywDM7rF49LQrg",
+        "url": "https://videonode.de/iframe3/hydrax/cetwced78K2idWWZ-jOtVg",
         "default": false
       }
     ],
@@ -156,8 +185,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-great-long-march-2026-lk21.jpg",
     "rating": "7.6",
-    "durasi": "9 eps · S.1",
-    "episodes_count": 9,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -438,6 +467,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "The Great Long March - Season 1 Episode 10 (2026)",
+        "slug": "great-long-march-season-1-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/great-long-march-season-1-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/SAZk5A1JWv4WIlQAYdq_mw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/WqptmCJ11G7CwktON84Ctg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/l3Fxnx6gUssgMLN1msivdQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -445,21 +504,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/knP-XkvftbhVFZdxGgXYrA",
+        "url": "https://videonode.de/iframe3/p2p/SAZk5A1JWv4WIlQAYdq_mw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/X7wme6CZMBdDQFBwmemi8g",
+        "url": "https://videonode.de/iframe3/cast/WqptmCJ11G7CwktON84Ctg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/YORWVPJhav0r6H6kKmda5g",
+        "url": "https://videonode.de/iframe3/hydrax/l3Fxnx6gUssgMLN1msivdQ",
         "default": false
       }
     ],
