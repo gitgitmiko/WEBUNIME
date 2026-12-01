@@ -6,8 +6,8 @@
     "tahun": "2016",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-love-that-makes-you-cry-2016-lk21.jpg",
     "rating": "8.3",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Romance"
@@ -106,6 +106,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Love That Makes You Cry - Season 1 Episode 4 (2016)",
+        "slug": "love-that-makes-you-cry-season-1-episode-4-2016",
+        "source": "https://tv1.nontondrama.vip/love-that-makes-you-cry-season-1-episode-4-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/iSn6amPt7p4-1E4p243sTQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-Qw7WY3U29mP7MetHHGDAg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/N9Kt-Voy9u2yvG_pN_W9EQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Love That Makes You Cry - Season 1 Episode 5 (2016)",
+        "slug": "love-that-makes-you-cry-season-1-episode-5-2016",
+        "source": "https://tv1.nontondrama.vip/love-that-makes-you-cry-season-1-episode-5-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/dfdxqbwLMBwmGZb4w0LgkA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/QustErKU9vYigslg1io0oA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/DGFj2itWfz5L3k_V1kl6ow",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -113,21 +173,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Ut_7lYTInT6ocwZ00OKsFQ",
+        "url": "https://videonode.de/iframe3/p2p/dfdxqbwLMBwmGZb4w0LgkA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/6NiUVjcxjlyIMrDXVW8rYA",
+        "url": "https://videonode.de/iframe3/cast/QustErKU9vYigslg1io0oA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/aMZNSuwveifZ1hbXNqLw8Q",
+        "url": "https://videonode.de/iframe3/hydrax/DGFj2itWfz5L3k_V1kl6ow",
         "default": false
       }
     ],
