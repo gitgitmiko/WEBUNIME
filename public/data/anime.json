@@ -15104,7 +15104,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Chii%20Fuyo.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "23 Menit",
     "episodes_count": 9,
     "genre": [
       "Action",
@@ -15534,8 +15534,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Battle%20Spirits%20Re%20Zekkai%20no%20Kuu.jpeg",
     "rating": "5.6",
     "votes": "",
-    "durasi": "24 Menit",
-    "episodes_count": 7,
+    "durasi": "8 eps",
+    "episodes_count": 8,
     "genre": [
       "Fantasy",
       "Historical"
@@ -15820,6 +15820,55 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/T7G73TXsK7qe",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 9,
+        "title": "Battle Spirits [Re]: Zekkai no Kuu Episode 9",
+        "slug": "battle-spirits-re-zekkai-no-kuu-episode-9",
+        "source": "https://anoboy.at/2026/12/battle-spirits-re-zekkai-no-kuu-episode-9/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/W11d2x5d7iOt",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/iA2eoICB7Jcl",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/v03rj8kN4nEE",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/Jn02sWR088qS",
             "default": false,
             "source": "anoboy"
           }
@@ -214975,7 +215024,7 @@
     "rating": "7.41",
     "votes": 15243,
     "durasi": "25 Menit",
-    "episodes_count": 20,
+    "episodes_count": 21,
     "genre": [
       "Comedy",
       "Romance",
@@ -217048,13 +217097,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 21,
+        "title": "Chitose-kun wa Ramune Bin no Naka Episode 21",
+        "slug": "chitose-kun-wa-ramune-bin-no-naka-episode-21",
+        "source": "https://aku.oploverz.diy/series/chitose-kun-wa-ramune-bin-no-naka/episode/21",
+        "date": "",
+        "released_at": "2026-12-01T17:48:35.959Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/5TLSyr5mmD",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/iB9D9g-oL",
+        "url": "https://player.abyssplayer.com/5TLSyr5mmD",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -217063,7 +217130,7 @@
     "id": 178,
     "studio": "feel.",
     "sumber": "Light Novel",
-    "oploverz_source": "https://oploverz.diy/series/chitose-kun-wa-ramune-bin-no-naka",
+    "oploverz_source": "https://aku.oploverz.diy/series/chitose-kun-wa-ramune-bin-no-naka",
     "oploverz_slugs": [
       "chitose-kun-wa-ramune-bin-no-naka"
     ]
@@ -1222093,8 +1222160,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/b07f8565-fab8-4b15-9c22-5ca0254c84a9.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "8 eps",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Action",
       "Fantasy",
@@ -1222105,7 +1222172,7 @@
     "related": [],
     "slug": "suikoden-the-anime",
     "source": "https://oploverz.diy/series/suikoden-the-anime",
-    "oploverz_source": "https://oploverz.diy/series/suikoden-the-anime",
+    "oploverz_source": "https://aku.oploverz.diy/series/suikoden-the-anime",
     "season_label": "Fall 2026",
     "episodes": [
       {
@@ -1222251,13 +1222318,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Suikoden: The Anime Episode 9",
+        "slug": "suikoden-the-anime-episode-9",
+        "source": "https://aku.oploverz.diy/series/suikoden-the-anime/episode/9",
+        "date": "",
+        "released_at": "2026-12-01T17:37:20.719Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/NMUrr8fPg",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/pSHxYNxrD",
+        "url": "https://player.abyssplayer.com/NMUrr8fPg",
         "default": true,
         "source": "oploverz",
         "no": 1
