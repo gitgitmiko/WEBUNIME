@@ -1,5 +1,47 @@
 [
   {
+    "nama": "Treasure Hunting",
+    "judul": "Treasure Hunting (2024)",
+    "tahun": "2024",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-treasure-hunting-2024-lk21.jpg",
+    "rating": "7",
+    "quality": "HD",
+    "durasi": "1j 27m",
+    "genre": [
+      "Adventure",
+      "Action",
+      "Mystery"
+    ],
+    "sinopsis": "Treasure Hunting - Pada masa Republik Tiongkok, para keturunan Pengawal Jin kuno melakukan perjalanan ke wilayah timur laut Tiongkok untuk melindungi harta karun Jurchen dari para pencuri asal Jepang sekaligus membongkar kebenaran di balik penindasan yang pernah dialami Pengawal Jin.\n\nSubtitle: workkeerr\n\nSutradara: Qin Pengfei\n\nBintang Film: Chi Shuai, Elaine Yi, Liu Fengchao, Cheng Qimeng, Shi Xuanru\n\nNegara: China\n\nVotes: 1\n\nRelease: 27 Aug 2024\n\nUpdated: 02 Dec 2026 11:27:03",
+    "slug": "treasure-hunting-2024",
+    "source": "https://tv13.lk21official.cc/treasure-hunting-2024",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/rKPb4IfNOd4eff89FXPW7Q",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/Je65XUuMeAcoSpRC4Vq_yA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/XWOxBQdX_gJlNDrf-klFSw",
+        "default": false
+      }
+    ],
+    "id": 568,
+    "is_new": true
+  },
+  {
     "nama": "Veterans Commando Squad",
     "judul": "Veterans Commando Squad (2024)",
     "tahun": "2024",
@@ -36,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 567,
-    "is_new": true
+    "id": 567
   },
   {
     "nama": "The Cycle",
