@@ -1783,6 +1783,14 @@
             "url": "https://www.yourupload.com/embed/Kn3Ucf57mM6c",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/-Ki7Khl6d",
+            "default": false,
+            "source": "oploverz",
+            "no": 7
           }
         ]
       }
@@ -1792,7 +1800,7 @@
         "no": 1,
         "server": "anoboy",
         "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzkLHp_137qOrZpOxRTe_VLiDswdES0cTuu2HHGEiWbWIjOyjamfzVl8LpmgSY2JA-foko0ONgPaDWvdV0oIw0L5PqL0WstUYm2YuFmGO4pa9l-fVGDQKu5mAV_Y3CTKJ8ca9PC",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dweHUDdCUq_oWboGChjZQ610HcUFrSlK1pk8cEp6D1HgaiT3uPwciCDxB3uvClwcqiC6ywH3ICCId3U8j3F6PSLiMJ4RPSbOj9L40DlfYcp4noW3n87fsxfQWqR1ltuGAKvE60",
         "default": true,
         "source": "anoboy"
       },
@@ -1800,7 +1808,7 @@
         "no": 2,
         "server": "anoboy",
         "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx37loXX2V8u4EIhQd6JCPIbrs8Fzo2eEdAG2pzqZHU-Wxd0jYTI_J-uFwJHRnRa3xLtnZcnjwq7dFdY1jXle6cjX_yJGLhST32esAw-3pykZsidt6KnbijCmQcExJ4-X90umw",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxVOBEzRK41j_JvWPf6M5dL-5gpmbI5vrpYWfCX9-w5GuLwKLCQxYhynkU6dsGDvzlNxce00L-kJrYMck0KnIwd-WpERZP8jENkzEImnLsEBGPfcIhPOA0DPzkbbPt2lXGZnA",
         "default": false,
         "source": "anoboy"
       },
@@ -1808,7 +1816,7 @@
         "no": 3,
         "server": "anoboy",
         "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/7QX2g3RrS5oi",
+        "url": "https://www.yourupload.com/embed/Du8irKR1qalH",
         "default": false,
         "source": "anoboy"
       },
@@ -1816,7 +1824,7 @@
         "no": 4,
         "server": "anoboy",
         "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/pe6u8VW62wUE",
+        "url": "https://www.yourupload.com/embed/U3o41ALEnxrh",
         "default": false,
         "source": "anoboy"
       },
@@ -1824,7 +1832,7 @@
         "no": 5,
         "server": "anoboy",
         "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/Xw6SFibcTO68",
+        "url": "https://www.yourupload.com/embed/FnM771DJgYV2",
         "default": false,
         "source": "anoboy"
       },
@@ -1832,14 +1840,14 @@
         "no": 6,
         "server": "anoboy",
         "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/1enIfX43Nb43",
+        "url": "https://www.yourupload.com/embed/Kn3Ucf57mM6c",
         "default": false,
         "source": "anoboy"
       },
       {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/EBt0Ba16A",
+        "url": "https://player.abyssplayer.com/-Ki7Khl6d",
         "default": false,
         "source": "oploverz",
         "no": 7
@@ -1849,7 +1857,7 @@
     "is_new": true,
     "studio": "ENGI",
     "sumber": "Light Novel",
-    "oploverz_source": "https://oploverz.diy/series/tantei-wa-mou-shindeiru-s2",
+    "oploverz_source": "https://aku.oploverz.diy/series/tantei-wa-mou-shindeiru-s2",
     "oploverz_slugs": [
       "tantei-wa-mou-shindeiru-s2"
     ]
@@ -26759,7 +26767,7 @@
     "rating": "7.52",
     "votes": null,
     "durasi": "24 Menit",
-    "episodes_count": 10,
+    "episodes_count": 11,
     "genre": [
       "Action",
       "Adventure",
@@ -27356,6 +27364,24 @@
         ]
       },
       {
+        "episode": 10,
+        "title": "Tensei shitara Ken deshita S2 Episode 10",
+        "slug": "tensei-shitara-ken-deshita-s2-episode-10",
+        "source": "https://aku.oploverz.diy/series/tensei-shitara-ken-deshita-s2/episode/10",
+        "date": "",
+        "released_at": "2026-12-02T16:41:55.720Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/953koP3r6",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
         "episode": 19,
         "title": "Tensei shitara Ken deshita S2 Episode 19",
         "slug": "tensei-shitara-ken-deshita-s2-episode-19",
@@ -27370,7 +27396,7 @@
     "is_new": true,
     "studio": "C2C",
     "sumber": "Light Novel",
-    "oploverz_source": "https://oploverz.diy/series/tensei-shitara-ken-deshita-s2",
+    "oploverz_source": "https://aku.oploverz.diy/series/tensei-shitara-ken-deshita-s2",
     "oploverz_slugs": [
       "tensei-shitara-ken-deshita-s2"
     ]
