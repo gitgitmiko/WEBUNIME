@@ -2762,7 +2762,7 @@
     "rating": "6.8",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 8,
+    "episodes_count": 9,
     "genre": [
       "Action",
       "Fantasy",
@@ -3375,71 +3375,41 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Kikansha no Mahou wa Tokubetsu desu Season 2 Episode 9",
+        "slug": "kikansha-no-mahou-wa-tokubetsu-desu-season-2-episode-9",
+        "source": "https://aku.oploverz.diy/series/kikansha-no-mahou-wa-tokubetsu-desu-s2/episode/9",
+        "date": "",
+        "released_at": "2026-12-02T17:53:24.639Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/onx7I0GEE",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyEIcvroMpVjAuF0OpgS8fNTTQQih9vHRoGEd1VsawymIXBcQddPqULfLZyRlVCxZbpiGXJeFMRTdU0icyw5NR9PYIsUuYhBDNLsMlWub5KhyuurqZKuo6L-tU6wwN9nR7ML-2B",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx6w5ALKYGk-bBSuHBNJxs4MqOPyvDkh2_oTARLeyj7_aVPcxV5EUO0ow271jNlNsfxUaTHMcH2BRpn8MO52oIdTcMk47ASB5hipD_db7E1Uy8Jz9ojTBU_Sd9pd-sFD-AmntZE",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/6h21a35gCpwq",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/qo4lwIb4EuKE",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/Pp2lJ45818aQ",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/6m7r8Lt1OuQY",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/t7694DpQn",
-        "default": false,
+        "url": "https://player.abyssplayer.com/onx7I0GEE",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 7,
     "is_new": true,
     "studio": "Arvo Animation",
     "sumber": "Web Manga",
-    "oploverz_source": "https://oploverz.diy/series/kikansha-no-mahou-wa-tokubetsu-desu-s2",
+    "oploverz_source": "https://aku.oploverz.diy/series/kikansha-no-mahou-wa-tokubetsu-desu-s2",
     "oploverz_slugs": [
       "kikansha-no-mahou-wa-tokubetsu-desu-s2"
     ]
@@ -27396,12 +27366,52 @@
         "released_at": "2026-12-02T16:41:55.720Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dy8XE62ooSrl1RUTr0upxCVHwqiYA33DdnKTGPbs6mbi5PdzurgPIZl7KY92RN2eGvtj_cZx2COTMK_Vt5mJyWywmmIFvw5O3KepOmPksZQMWR0EeYG6AFjMr7GIxYKOY5kE7-3",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/xigLwMM8o5xU",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/1i8J5HHnIh8V",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/T75lyGp578x8",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/SmmAd5R25H0L",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Abyss",
             "url": "https://player.abyssplayer.com/953koP3r6",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 6
           }
         ]
       },
@@ -27434,8 +27444,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Shin-Tennis-no-Oujisama-Kesshou-Member-Ketteisen.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "9 eps",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "School",
       "Shounen",
@@ -27833,25 +27843,71 @@
             "nume": "4"
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen Episode 10",
+        "slug": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen-episode-10",
+        "source": "https://v2.samehadaku.how/shin-tennis-no-oujisama-kesshou-member-ketteisen-episode-10/",
+        "date": "",
+        "released_at": "2026-12-02T18:03:07.071Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwCz1FUti0OQHHyD-c5bVrVHociCz25ocQbifv2rvpslilm8NMqbHLrP8mQv0Fw_ncMW7Gt834zWWk1kY9w5JnuuFeizYvWZeC6837fCXkZkzg100gsNDaAIR3dcX_4uWNXhB2_",
+            "default": true,
+            "post": "55719",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/U2ZCjJ5J#bmMe8CPAai0o3AfWyFePg0Q3KTdqQXq_MAhvs8xsvSg",
+            "default": false,
+            "post": "55719",
+            "nume": "3"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/pmY2QJbL#Vl0wpg4uHO9BvfkdS9GPHoP9w5m-R-FF5nTP8gEjyXw",
+            "default": false,
+            "post": "55719",
+            "nume": "4"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/h240FT5L#1fNo_TfGnj0y2pik5gDUalc8FWLTqdtIKFbLffh8bDA",
+        "server": "blogspot",
+        "label": "Blogspot",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwCz1FUti0OQHHyD-c5bVrVHociCz25ocQbifv2rvpslilm8NMqbHLrP8mQv0Fw_ncMW7Gt834zWWk1kY9w5JnuuFeizYvWZeC6837fCXkZkzg100gsNDaAIR3dcX_4uWNXhB2_",
         "default": true,
-        "post": "55578",
-        "nume": "3"
+        "post": "55719",
+        "nume": "1"
       },
       {
         "no": 2,
         "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/h3ByEK7Y#JHnQx_BzhIiY2wNXlZRYDlxNKosVKFz3WPIGnDizkpo",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/U2ZCjJ5J#bmMe8CPAai0o3AfWyFePg0Q3KTdqQXq_MAhvs8xsvSg",
         "default": false,
-        "post": "55578",
+        "post": "55719",
+        "nume": "3"
+      },
+      {
+        "no": 3,
+        "server": "mega",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/pmY2QJbL#Vl0wpg4uHO9BvfkdS9GPHoP9w5m-R-FF5nTP8gEjyXw",
+        "default": false,
+        "post": "55719",
         "nume": "4"
       }
     ],

@@ -6,8 +6,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/05/film-rivals-2024-lk21.jpg",
     "rating": "7.4",
-    "durasi": "6 eps · S.2",
-    "episodes_count": 15,
+    "durasi": "16 eps · S.2",
+    "episodes_count": 16,
     "seasons_count": 2,
     "genre": [
       "Drama"
@@ -466,6 +466,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "Rivals - Season 2 Episode 8 (2024)",
+        "slug": "rivals-season-2-episode-8-2024",
+        "source": "https://tv1.nontondrama.vip/rivals-season-2-episode-8-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Mk2GFbD1TeJN7H_yHUrYGg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/4ffAXDI3ccK_yedrTQrFLQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Umt4jOsVi-kzSRmSaJyQtQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -473,26 +503,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Np3G7x6qzkmXAQff34cKwA",
+        "url": "https://videonode.de/iframe3/p2p/Mk2GFbD1TeJN7H_yHUrYGg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/FHBaHL0cIFJv93Kt8FmGeQ",
+        "url": "https://videonode.de/iframe3/cast/4ffAXDI3ccK_yedrTQrFLQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/doG1QOJ8WPz9-zwCF7Q9hQ",
+        "url": "https://videonode.de/iframe3/hydrax/Umt4jOsVi-kzSRmSaJyQtQ",
         "default": false
       }
     ],
-    "id": 766,
-    "is_new": true
+    "id": 766
   },
   {
     "type": "series",
