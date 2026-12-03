@@ -36591,8 +36591,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-sword-silence-2026-lk21.jpg",
     "rating": "9.6",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "6 eps · S.1",
+    "episodes_count": 6,
     "seasons_count": 1,
     "genre": [
       "Action",
@@ -36723,6 +36723,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Sword & Silence - Season 1 Episode 5 (2026)",
+        "slug": "sword-silence-season-1-episode-5-2026",
+        "source": "https://tv1.nontondrama.vip/sword-silence-season-1-episode-5-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/JmN9T94VIXNcdYCmkM4Zqg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/dMOHM3PL6A-wM2ISqiLeSg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/6cp3drMsig8YulM96M4SIA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "Sword & Silence - Season 1 Episode 6 (2026)",
+        "slug": "sword-silence-season-1-episode-6-2026",
+        "source": "https://tv1.nontondrama.vip/sword-silence-season-1-episode-6-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/smh44cfe2tBMXvkBCg-JpA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/W4qxhSppIBE9Ckunf8aCAw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/x0mWmzdbi1rFIGBdD9mVzA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -36730,21 +36790,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/ZC0aubmN81kk1hYdQA2P_Q",
+        "url": "https://videonode.de/iframe3/p2p/smh44cfe2tBMXvkBCg-JpA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/YLzCMogyzFePB42Vg-hqkg",
+        "url": "https://videonode.de/iframe3/cast/W4qxhSppIBE9Ckunf8aCAw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/86MgVCLZ04iwSAsv5dpvlg",
+        "url": "https://videonode.de/iframe3/hydrax/x0mWmzdbi1rFIGBdD9mVzA",
         "default": false
       }
     ],
