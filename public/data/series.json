@@ -536,10 +536,24 @@
         "players": [
           {
             "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/qfd2wmDQms5Nm_h8AF0Yow",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ZavrcHIa93cpIRZXEvsN0w",
+            "default": false
+          },
+          {
+            "no": 3,
             "server": "hydrax",
             "label": "GANTI PLAYER HYDRAX",
-            "url": "https://videonode.de/iframe3/hydrax/6zKuOJokPcg7gZu8PXqpYw",
-            "default": true
+            "url": "https://videonode.de/iframe3/hydrax/u7gjPBso6Pd3r7dXfydUvA",
+            "default": false
           }
         ]
       },
@@ -968,8 +982,7 @@
         "default": false
       }
     ],
-    "id": 767,
-    "is_new": true
+    "id": 767
   },
   {
     "type": "series",
