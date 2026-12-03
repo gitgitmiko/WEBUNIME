@@ -358,8 +358,7 @@
         "default": false
       }
     ],
-    "id": 769,
-    "is_new": true
+    "id": 769
   },
   {
     "type": "series",
@@ -368,8 +367,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-trinity-2026-lk21.jpg",
     "rating": "5.2",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "War",
@@ -410,6 +409,96 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Trinity - Season 1 Episode 2 (2026)",
+        "slug": "trinity-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/trinity-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/2JbWjS3snLGgxdG2sVBxVw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/oBB3jAsiTtNfwmZP52uWDw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/F43Vwt5i6pANDnnakJ83yA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Trinity - Season 1 Episode 3 (2026)",
+        "slug": "trinity-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/trinity-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/-0akEvGOGtIsNAEbiQcqhA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/jmQixCiwvM7cAz0whNXIwg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/TWpd80jk9k4RrSKdxzo_lw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Trinity - Season 1 Episode 4 (2026)",
+        "slug": "trinity-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/trinity-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/wLqZZsqcqsx2uHg6FsF0TQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/0CSX4Bc_odrSzWhQ_JMWVg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8zUyYGxvHKfBnXh9uHmERg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -417,26 +506,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/7cyyJovvA174PyHu_VIy0g",
+        "url": "https://videonode.de/iframe3/p2p/wLqZZsqcqsx2uHg6FsF0TQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/c41HpFHXEcuHQnU5oEOjAg",
+        "url": "https://videonode.de/iframe3/cast/0CSX4Bc_odrSzWhQ_JMWVg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/AxyeZhGhSoMzYGt3cx5fXA",
+        "url": "https://videonode.de/iframe3/hydrax/8zUyYGxvHKfBnXh9uHmERg",
         "default": false
       }
     ],
-    "id": 768,
-    "is_new": true
+    "id": 768
   },
   {
     "type": "series",
@@ -2673,8 +2761,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-great-long-march-2026-lk21.jpg",
     "rating": "7.6",
-    "durasi": "44 eps · S.1",
-    "episodes_count": 44,
+    "durasi": "45 eps · S.1",
+    "episodes_count": 45,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -4005,6 +4093,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 45,
+        "title": "The Great Long March - Season 1 Episode 45 (2026)",
+        "slug": "great-long-march-season-1-episode-45-2026",
+        "source": "https://tv1.nontondrama.vip/great-long-march-season-1-episode-45-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/QPKp-iCbVz1-oj8c5J32iQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/xeOmzoGMW55gjEvr4a9iZQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/C37IhoQeWGa9yPOffFjp0g",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -4012,21 +4130,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/aJvVHsQan72G-haEyVcT_A",
+        "url": "https://videonode.de/iframe3/p2p/QPKp-iCbVz1-oj8c5J32iQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/WZtjBEv2v_6s8XM26m9YAA",
+        "url": "https://videonode.de/iframe3/cast/xeOmzoGMW55gjEvr4a9iZQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/T9BIPELSsOJ6HswRQXfCEg",
+        "url": "https://videonode.de/iframe3/hydrax/C37IhoQeWGa9yPOffFjp0g",
         "default": false
       }
     ],
