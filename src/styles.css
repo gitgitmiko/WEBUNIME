@@ -1721,7 +1721,7 @@ body.is-auth-checking .auth-boot,
   flex: 0 0 auto;
   flex-shrink: 0;
   width: clamp(120px, 14vw, 180px);
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--poster-ar, 2 / 3);
   border: 0;
   padding: 0;
   border-radius: var(--radius);
@@ -1923,6 +1923,20 @@ body.is-auth-checking .auth-boot,
 }
 
 .grid .poster {
+  width: 100%;
+}
+
+/* Kartu landscape (poster rasio lebar, mis. anime): ikut melebar & pendek */
+.poster.is-landscape {
+  width: clamp(190px, 24vw, 300px);
+  align-self: flex-start; /* jangan stretch: tinggi ikut rasio poster */
+}
+
+.poster-wrap:has(.poster.is-landscape) {
+  width: clamp(190px, 24vw, 300px);
+}
+
+.grid .poster.is-landscape {
   width: 100%;
 }
 

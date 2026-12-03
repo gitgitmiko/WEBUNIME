@@ -626,6 +626,23 @@ function isUsableThumbnail(url) {
   } catch { return false; }
 }
 
+/* Kartu mengikuti rasio poster asli: poster landscape (mis. anime) dapat kartu landscape. */
+document.addEventListener(
+  "load",
+  (e) => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement)) return;
+    const card = img.closest(".poster");
+    if (!card || !img.naturalWidth || !img.naturalHeight) return;
+    const ar = img.naturalWidth / img.naturalHeight;
+    if (ar <= 1.05) return;
+    card.classList.add("is-landscape");
+    // clamp: thumbnail ekstrem (banner tipis/panjang) tidak bikin kartu aneh
+    card.style.setProperty("--poster-ar", Math.min(Math.max(ar, 1.3), 2.2).toFixed(3));
+  },
+  true
+);
+
 function createPoster(movie, index = 0) {
   const btn = document.createElement("button");
   btn.type = "button";
