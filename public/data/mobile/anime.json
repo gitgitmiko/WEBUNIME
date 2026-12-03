@@ -3653,8 +3653,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/image-6-1-300x169.jpg",
     "rating": "6.6",
     "votes": null,
-    "durasi": "24 Menit",
-    "episodes_count": 8,
+    "durasi": "9 eps",
+    "episodes_count": 9,
     "genre": [
       "Action",
       "Fantasy",
@@ -4155,71 +4155,95 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2 Episode 9",
+        "slug": "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-9",
+        "source": "https://v2.samehadaku.how/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-9/",
+        "date": "",
+        "released_at": "2026-12-03T18:33:17.742Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyzHQ7u23UqssRrn7HNFMJ6W7pPnhWxfM6Tmuvni3MdSDj54zVCn-feSznNhRLOTDyaTZ2IOov1yFo5nMzEkNMxynd3gInXh6mFtR5uiQEpUqRTQ6LWwh3q-M9e2onZIamjc2h_&origin=sameguru2.blogspot.com",
+            "default": true,
+            "post": "55735",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/jhQlVKAL#QTFwpMEupsCGVdFkWiT04Cr8YoR6lIpxia8oAn0Cq3g",
+            "default": false,
+            "post": "55735",
+            "nume": "3"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/O8AClJjS#rBtzmsKpYdnG7iJ9mI4kYwHvXB8-YhSoo0LRnhCB4As",
+            "default": false,
+            "post": "55735",
+            "nume": "5"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Upbolt",
+            "url": "https://upbolt.to/e/3ahnlra441lu",
+            "default": false,
+            "source": "oploverz",
+            "no": 4
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx4KY5Azx5HeCLyxVZEcQX5f-3MH9bNYbSjnXWAbCarVivBk4xsbW8mDEIHDjF_dBKGkffSycOs_AW62TUJTVhJ1Lv2gEJVfyQNZIgbbG0F_bmJjW6OWCRXT2QXbRPThLK79BQy",
+        "server": "blogspot",
+        "label": "Blogspot",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dyzHQ7u23UqssRrn7HNFMJ6W7pPnhWxfM6Tmuvni3MdSDj54zVCn-feSznNhRLOTDyaTZ2IOov1yFo5nMzEkNMxynd3gInXh6mFtR5uiQEpUqRTQ6LWwh3q-M9e2onZIamjc2h_&origin=sameguru2.blogspot.com",
         "default": true,
-        "source": "anoboy"
+        "post": "55735",
+        "nume": "1"
       },
       {
         "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwM4y1VpVD1qVRybGFfRHPTG9zb-Or85AFLO4GuZbh9F1n3TwWkQSUYdYiYFprRmOSNIoLVTWCrTQpyGZBbAdrBqeWivfCzyPzByn9zp2fECibO4fkqccb0S3NV2WT1PIp66pfZ",
+        "server": "mega",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/jhQlVKAL#QTFwpMEupsCGVdFkWiT04Cr8YoR6lIpxia8oAn0Cq3g",
         "default": false,
-        "source": "anoboy"
+        "post": "55735",
+        "nume": "3"
       },
       {
         "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/Jyn2EmfP2uiU",
+        "server": "mega",
+        "label": "Mega 1080p",
+        "url": "https://mega.nz/embed/O8AClJjS#rBtzmsKpYdnG7iJ9mI4kYwHvXB8-YhSoo0LRnhCB4As",
         "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/i141Au0bym3y",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/w8j0VvYApn18",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/NaUPjoB0K21M",
-        "default": false,
-        "source": "anoboy"
+        "post": "55735",
+        "nume": "5"
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/zteD5G8h_w",
+        "label": "Oploverz Upbolt",
+        "url": "https://upbolt.to/e/3ahnlra441lu",
         "default": false,
         "source": "oploverz",
-        "no": 7
+        "no": 4
       }
     ],
     "id": 9,
     "is_new": true,
     "studio": "Zero-G",
     "sumber": "Light Novel",
-    "oploverz_source": "https://oploverz.diy/series/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
+    "oploverz_source": "https://aku.oploverz.diy/series/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2",
     "oploverz_slugs": [
       "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2"
     ]
@@ -131725,6 +131749,14 @@
             "default": false,
             "post": "55731",
             "nume": "5"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Upbolt",
+            "url": "https://upbolt.to/e/hu4q9uoyuw0r",
+            "default": false,
+            "source": "oploverz",
+            "no": 5
           }
         ]
       }
@@ -131765,12 +131797,20 @@
         "default": false,
         "post": "55731",
         "nume": "5"
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Upbolt",
+        "url": "https://upbolt.to/e/hu4q9uoyuw0r",
+        "default": false,
+        "source": "oploverz",
+        "no": 5
       }
     ],
     "id": 114,
     "studio": "GoHands",
     "sumber": "Wrb Manga",
-    "oploverz_source": "https://oploverz.diy/series/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+    "oploverz_source": "https://aku.oploverz.diy/series/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
     "oploverz_slugs": [
       "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru"
     ]
