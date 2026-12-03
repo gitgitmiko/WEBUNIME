@@ -1,5 +1,48 @@
 [
   {
+    "nama": "The Man with the Bag",
+    "judul": "The Man with the Bag (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-man-bag-2026-lk21.jpg",
+    "rating": "6.6",
+    "quality": "HD",
+    "durasi": "1j 54m",
+    "genre": [
+      "Family",
+      "Comedy",
+      "Action",
+      "Fantasy"
+    ],
+    "sinopsis": "Setelah tas ajaib Sinterklas dicuri, ia pun mencari nama Vance—seorang pencuri—dalam daftar anak-anak nakal miliknya untuk membantunya mengambil kembali tas tersebut. Bersama putrinya, Sinterklas, dan sekelompok orang yang tak lazim, Vance harus melakukan aksi pencurian terbesar dalam hidupnya demi menyelamatkan Natal.\n\nSubtitle: workkeerr\n\nSutradara: Adam Shankman\n\nBintang Film: Alan Ritchson, Arnold Schwarzenegger, Awkwafina, Michael Cyril Creighton, Liza Koshy\n\nNegara: United States\n\nVotes: 14\n\nRelease: 02 Dec 2026\n\nUpdated: 03 Dec 2026 01:29:02",
+    "slug": "man-bag-2026",
+    "source": "https://tv13.lk21official.cc/man-bag-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/KpOqt0Ye02KAKqtJWu8xsQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/XN3Bj_LLpqjFZMvu4LhNGA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/VSB_-jpGBIGx5GY5QJYPFA",
+        "default": false
+      }
+    ],
+    "id": 576,
+    "is_new": true
+  },
+  {
     "nama": "Wright of Passage",
     "judul": "Wright of Passage (2026)",
     "tahun": "2026",
@@ -36,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 575,
-    "is_new": true
+    "id": 575
   },
   {
     "nama": "Twas the Fight Before Christmas",
