@@ -132082,8 +132082,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/07/Tsuihou-sareta-Tensei-Juukishi-wa-Game.jpg",
     "rating": "7.02",
     "votes": 5657,
-    "durasi": "23 Menit",
-    "episodes_count": 22,
+    "durasi": "23 eps",
+    "episodes_count": 23,
     "genre": [
       "Action",
       "Adventure",
@@ -133739,64 +133739,90 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 23,
+        "title": "Tsuihou sareta Tensei Juukishi wa Game Episode 23",
+        "slug": "tsuihou-sareta-tensei-juukishi-wa-game-episode-23",
+        "source": "https://v2.samehadaku.how/tsuihou-sareta-tensei-juukishi-wa-game-episode-23/",
+        "date": "",
+        "released_at": "2026-12-03T18:02:49.928Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/LuTcAId8H9",
+            "default": true,
+            "post": "55731",
+            "nume": "2"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/pzJjWCpQ#2nyqK1qNYlc3DYe79CZGeDTTb4-7dkHqFCSFlSXdTLE",
+            "default": false,
+            "post": "55731",
+            "nume": "3"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/cignjboC#FWPTjt6yBSY33EvQxySZGhB9FUqhxU8QmY875aF_264",
+            "default": false,
+            "post": "55731",
+            "nume": "4"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/IrJxQK5K#2pLgTxdj1pDqK3ErHmHv5YmcrmPh5VHCt_rxXMehWm8",
+            "default": false,
+            "post": "55731",
+            "nume": "5"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzITFhRc3bWCa7FT9tZsOAbHb2K0RVtiAxx-a9_gn858dct0nnbMbp7AjwPXfrS8-xwZDr9iabm8k4g9-YW_UfIFvxawLw4B7tVYW12-qsOsjtB_BjUQUeWOaYtlJ_U0ZfRIE4",
+        "server": "vip-streaming",
+        "label": "VIP STREAMING",
+        "url": "https://filedon.co/embed/LuTcAId8H9",
         "default": true,
-        "source": "anoboy"
+        "post": "55731",
+        "nume": "2"
       },
       {
         "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx-c7UUCVRJhYR8gC00kPwDrHik0zRbOTxhmpgxIb2s4hhFTgSDGsGEKRibwr4SdoZLpobN4vNU_e_yAEcQulE8xBVgGVAgRviKBjUcdV8Ymz8UvXqHAxbS0WtbyFrMA4iVzFSx",
+        "server": "mega",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/pzJjWCpQ#2nyqK1qNYlc3DYe79CZGeDTTb4-7dkHqFCSFlSXdTLE",
         "default": false,
-        "source": "anoboy"
+        "post": "55731",
+        "nume": "3"
       },
       {
         "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/E2JH6Qk3Mm74",
+        "server": "mega",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/cignjboC#FWPTjt6yBSY33EvQxySZGhB9FUqhxU8QmY875aF_264",
         "default": false,
-        "source": "anoboy"
+        "post": "55731",
+        "nume": "4"
       },
       {
         "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/t1f8vV4CJBQ6",
+        "server": "mega",
+        "label": "Mega 1080p",
+        "url": "https://mega.nz/embed/IrJxQK5K#2pLgTxdj1pDqK3ErHmHv5YmcrmPh5VHCt_rxXMehWm8",
         "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/RgT10u4NJ4xi",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/f2521nQ4G613",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/R4WOA0rGD",
-        "default": false,
-        "source": "oploverz",
-        "no": 7
+        "post": "55731",
+        "nume": "5"
       }
     ],
     "id": 116,
@@ -916079,6 +916105,14 @@
             "url": "https://www.blogger.com/video.g?token=AD6v5dxzqFhGxuE2ckcrhXVvpyBDcJUMxoq4IgdV3E_qCCTkmwpHcmmqcIyFUkpfo6fItyaLZMoaHdOJlqxqi7Tk6MsV1WkQg-FmZdX_dpz4g7UNftkFmwXymab6-OtOCPWcL-9bIpg",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Upbolt",
+            "url": "https://upbolt.to/e/xrm53zriozjz",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
           }
         ]
       },
@@ -916204,7 +916238,7 @@
     "id": 894,
     "studio": "Studio KAI",
     "sumber": "Web Manga",
-    "oploverz_source": "https://oploverz.diy/series/koori-no-jouheki-s2",
+    "oploverz_source": "https://aku.oploverz.diy/series/koori-no-jouheki-s2",
     "oploverz_slugs": [
       "koori-no-jouheki-s2"
     ]
