@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-world-war-ii-behind-enemy-lines-2026-lk21.jpg",
     "rating": "6.9",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Documentary",
@@ -107,6 +107,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "World War II: Behind Enemy Lines - Season 1 Episode 4 (2026)",
+        "slug": "world-war-ii-behind-enemy-lines-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/world-war-ii-behind-enemy-lines-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/84b3dprGSt0nkpKLfReaIg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/EfZbH8vr7aMiIjvqod9oiQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/zs86T38vAv3iJQrEUajEMA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -114,21 +144,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Xv8S1aPSVJ2XVqmo1eaBWA",
+        "url": "https://videonode.de/iframe3/p2p/84b3dprGSt0nkpKLfReaIg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/Tey6ifoMmi5NdGVMXqeJuA",
+        "url": "https://videonode.de/iframe3/cast/EfZbH8vr7aMiIjvqod9oiQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/LzmU-Z_65M0H5k1Ton25Wg",
+        "url": "https://videonode.de/iframe3/hydrax/zs86T38vAv3iJQrEUajEMA",
         "default": false
       }
     ],
