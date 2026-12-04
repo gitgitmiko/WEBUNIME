@@ -41611,8 +41611,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2025/07/film-dexter-resurrection-2025-lk21-d21.jpg",
     "rating": "8.4",
-    "durasi": "15 eps · S.2",
-    "episodes_count": 15,
+    "durasi": "16 eps · S.2",
+    "episodes_count": 16,
     "seasons_count": 2,
     "genre": [
       "Drama",
@@ -42058,6 +42058,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 6,
+        "title": "Dexter: Resurrection - Season 2 Episode 6 (2025)",
+        "slug": "dexter-resurrection-season-2-episode-6-2025",
+        "source": "https://tv1.nontondrama.vip/dexter-resurrection-season-2-episode-6-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/h4bm1wATFFionWKGrIE71Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/b7jORI0oW3p3w9HJw-ujuw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/mo9e-9r8qst9z_0wd2rgBw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -42065,21 +42095,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/yysEphIq4nxwccJa9_7vDQ",
+        "url": "https://videonode.de/iframe3/p2p/h4bm1wATFFionWKGrIE71Q",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/l7mVl1Z5F-53tBABWYNzjA",
+        "url": "https://videonode.de/iframe3/cast/b7jORI0oW3p3w9HJw-ujuw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/2YH-g3Q6ty3D_2q6E7pK0w",
+        "url": "https://videonode.de/iframe3/hydrax/mo9e-9r8qst9z_0wd2rgBw",
         "default": false
       }
     ],
