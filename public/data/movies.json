@@ -1,5 +1,47 @@
 [
   {
+    "nama": "A Knight to Remember",
+    "judul": "A Knight to Remember (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-knight-remember-2026-lk21.jpg",
+    "rating": "6.6",
+    "quality": "HD",
+    "durasi": "1j 26m",
+    "genre": [
+      "Romance",
+      "TV Movie",
+      "Fantasy"
+    ],
+    "sinopsis": "Sebuah patung ksatria Inggris tiba di Chicago untuk sebuah pameran seni. Saat sedang membersihkan patung tersebut, Emily, seorang konservator museum, tanpa sengaja mencium patung itu, sehingga patung itu pun hidup kembali.\n\nSubtitle: workkeerr\n\nSutradara: Kevin Fair\n\nBintang Film: Julie Gonzalo, James Trevena, Chris McNally, Britt Irvin, Matty Finochio\n\nNegara: Canada\n\nVotes: 536\n\nRelease: 03 Oct 2026\n\nUpdated: 04 Dec 2026 19:05:03",
+    "slug": "knight-remember-2026",
+    "source": "https://tv13.lk21official.cc/knight-remember-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/dW29gtdwDsesWfacdfd3-A",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/4TiW2_WP89NKZv16WiTI9g",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/texpWSB2Pg_Aqd8PbKC85Q",
+        "default": false
+      }
+    ],
+    "id": 604,
+    "is_new": true
+  },
+  {
     "nama": "A Jar Full of Christmas",
     "judul": "A Jar Full of Christmas (2024)",
     "tahun": "2024",
@@ -39,8 +81,7 @@
       }
     ],
     "thumbnail_landscape": "https://poster.assetsy.de/wp-content/uploads/2020/12/film-chocolate-covered-christmas-2020-lk21.jpg",
-    "id": 603,
-    "is_new": true
+    "id": 603
   },
   {
     "nama": "A Gingerbread Christmas",
