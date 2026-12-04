@@ -1,5 +1,47 @@
 [
   {
+    "nama": "In a Holidaze",
+    "judul": "In a Holidaze (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-holidaze-2026-lk21.jpg",
+    "rating": "5.8",
+    "quality": "HD",
+    "durasi": "1j 47m",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Fantasy"
+    ],
+    "sinopsis": "Terjebak dalam lingkaran waktu Natal, Mae harus terus mengulang liburan keluarganya dan mengungkapkan perasaannya kepada orang yang sudah lama ia sukai untuk menemukan masa depan yang benar-benar ia inginkan.\n\nSubtitle: retail\n\nSutradara: Tiffany Paulsen\n\nBintang Film: Maddie Ziegler, Graham Phillips, Rob Lowe, Elias Kacavas, Patton Oswalt\n\nNegara: United States\n\nVotes: 1.500\n\nRelease: 02 Dec 2026\n\nUpdated: 04 Dec 2026 17:23:03",
+    "slug": "holidaze-2026",
+    "source": "https://tv13.lk21official.cc/holidaze-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/Ja_UmcvIM0YwRDODKCIcVg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/7u6otWBlVF-s1qGAVh-qVA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/Njp-dsCHy_HgTNiNyOgYUQ",
+        "default": false
+      }
+    ],
+    "id": 600,
+    "is_new": true
+  },
+  {
     "nama": "The Gallerist",
     "judul": "The Gallerist (2026)",
     "tahun": "2026",
@@ -37,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 599,
-    "is_new": true
+    "id": 599
   },
   {
     "nama": "The Nation's Gambit",
