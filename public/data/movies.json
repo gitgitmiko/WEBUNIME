@@ -1,5 +1,45 @@
 [
   {
+    "nama": "My Place is Here",
+    "judul": "My Place is Here (2024)",
+    "tahun": "2024",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-my-place-here-2024-lk21.jpg",
+    "rating": "6.6",
+    "quality": "HD",
+    "durasi": "1j 46m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Marta, seorang ibu tunggal yang dijodohkan dengan seorang petani yang lebih tua pasca Perang Dunia II, menjalin persahabatan yang tak terduga dengan Lorenzo, seorang \"perencana pernikahan\" di desa itu yang secara terbuka mengaku gay. Di tengah latar belakang konservatif pedesaan Italia Selatan, Lorenzo memperkenalkannya pada sebuah komunitas gay yang tersembunyi, yang memicu perjalanan Marta untuk menantang prasangka sosial. Pada tahun pertama pemberlakuan hak pilih perempuan di Italia, Marta menavigasi perannya yang terus berkembang sebagai seorang perempuan, meruntuhkan hambatan, dan menemukan tempatnya di dunia yang terus berubah.\n\nSubtitle: workkeerr\n\nSutradara: Cristiano Bortone, Daniela Porto\n\nBintang Film: Ludovica Martino, Marco Leonardi, Giorgia Arena, Francesco Biscione, Biancamaria D'Amato\n\nNegara: France, Italy, Germany\n\nVotes: 236\n\nRelease: 25 Apr 2024\n\nUpdated: 04 Dec 2026 00:41:03",
+    "slug": "my-place-here-2024",
+    "source": "https://tv13.lk21official.cc/my-place-here-2024",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/r26Pfn96ZCkWZOphu_Y4gg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/AKrDrPlXRaG8Hr9O-sdfTQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/9PUwVxkS6R-uy1dlki3mbA",
+        "default": false
+      }
+    ],
+    "id": 579,
+    "is_new": true
+  },
+  {
     "nama": "Christmas at the Kringles",
     "judul": "Christmas at the Kringles (2026)",
     "tahun": "2026",
@@ -38,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 578,
-    "is_new": true
+    "id": 578
   },
   {
     "nama": "THE ORIGIN OF ULTRAMAN",
