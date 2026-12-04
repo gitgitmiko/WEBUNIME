@@ -7,6 +7,7 @@
  *   node scripts/scrape-latest.js --all-years --merge   # arsip per tahun (cap 50 hlm/tahun)
  *   node scripts/scrape-latest.js --year 2023 --pages 50 --merge
  *   node scripts/scrape-latest.js --refresh-desc
+ *   node scripts/scrape-latest.js --slug maharaja-2024   # tambah satu film (merge)
  *
  * Hasil: public/data/movies.json + players.json
  * --merge: judul lama tetap, hanya tambah slug baru (wajib untuk --year/--all-years).
@@ -16,6 +17,7 @@ import { writeFile, mkdir, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { extractLk21Quality } from "./lib/lk21-quality.js";
+import { lk21Domain } from "./lib/source-domains.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
@@ -23,7 +25,7 @@ const DATA_DIR = join(ROOT, "public", "data");
 const PLAYERS_FILE = join(DATA_DIR, "players.json");
 const MOVIES_FILE = join(DATA_DIR, "movies.json");
 
-const BASE_URL = "https://tv12.lk21official.cc";
+const BASE_URL = await lk21Domain.resolve(); // mirror LK21 sering pindah; cek cache lalu probe
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
 
@@ -40,6 +42,7 @@ function parseArgs(argv) {
     refreshDesc: false,
     merge: false,
     years: [],
+    slugs: [],
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
@@ -48,13 +51,14 @@ function parseArgs(argv) {
     else if (a === "--start" && argv[i + 1]) out.start = Math.max(1, Number(argv[++i]) || 1);
     else if (a === "--refresh-desc") out.refreshDesc = true;
     else if (a === "--merge") out.merge = true;
+    else if (a === "--slug" && argv[i + 1]) out.slugs.push(slugFromPath(argv[++i]));
     else if (a === "--all-years") out.years = [...ARCHIVE_YEARS];
     else if ((a === "--year" || a === "--years") && argv[i + 1]) {
       const n = Number(argv[++i]);
       if (Number.isFinite(n) && n >= 1900) out.years.push(n);
     }
   }
-  if (out.years.length) out.merge = true;
+  if (out.years.length || out.slugs.length) out.merge = true;
   if (!out.pages) out.pages = out.years.length ? 50 : 10;
   return out;
 }
@@ -362,6 +366,33 @@ function extractDetailMeta(html, fallback = {}) {
   };
 }
 
+/** Kartu listing dari halaman detail (JSON-LD), untuk --slug tanpa halaman listing */
+async function listingFromDetail(slug) {
+  const html = await fetchHtml(`${BASE_URL}/${slug}`);
+  const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)]
+    .map((m) => {
+      try {
+        return JSON.parse(m[1]);
+      } catch {
+        return null;
+      }
+    })
+    .find((j) => j?.["@type"] === "Movie") || {};
+  const dur = html.match(/class="info-tag">[\s\S]*?<span>(\d+h\s*\d+m|\d+h|\d+m)<\/span>/i)?.[1] || "";
+  return {
+    slug,
+    path: `/${slug}`,
+    source: `${BASE_URL}/${slug}`,
+    title: cleanTitle(ld.name || slug),
+    tahun: String(ld.datePublished || "").slice(0, 4),
+    rating: ld.aggregateRating?.ratingValue || null,
+    quality: null,
+    durasi: dur.replace(/h/, "j").replace(/\s+/, " "),
+    genre: Array.isArray(ld.genre) ? ld.genre : [],
+    thumbnail: ld.image || "",
+  };
+}
+
 async function scrapeListingPages({ start, pages, delay, year }) {
   const bySlug = new Map();
   const end = start + pages - 1;
@@ -540,7 +571,9 @@ async function main() {
   const have = new Set(existingMovies.map((m) => m.slug).filter(Boolean));
 
   const bySlug = new Map();
-  if (years.length) {
+  if (opts.slugs.length) {
+    for (const slug of opts.slugs) bySlug.set(slug, await listingFromDetail(slug));
+  } else if (years.length) {
     console.log(
       `Scrape LK21 arsip tahun ${years[years.length - 1]}–${years[0]} (${opts.pages} hlm/tahun, merge, delay ${opts.delay}ms)\n`
     );
