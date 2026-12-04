@@ -1,6 +1,81 @@
 [
   {
     "type": "series",
+    "nama": "Just Human Friends",
+    "judul": "Just Human Friends (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-just-human-friends-2026-lk21.jpg",
+    "rating": "0.0",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Reality-TV"
+    ],
+    "sinopsis": "Three pairs of celebrity friends embark on a special trip to celebrate their combined 85 years of friendship. As they travel together, they share candid conversations, playful banter, and memorable moments that reveal the natural chemistry and genuine bonds behind their long-standing friendships.\n\nSutradara: Shin Geon-jun, Nah Yung-suk\n\nBintang Film: Lee Seo-jin, Han Ji-min, Kim Yong-geon\n\nNegara: South Korea",
+    "slug": "just-human-friends-2026",
+    "source": "https://tv1.nontondrama.vip/just-human-friends-2026",
+    "list_source": "https://tv13.lk21official.cc/just-human-friends-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Just Human Friends - Season 1 Episode 1 (2026)",
+        "slug": "just-human-friends-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/just-human-friends-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/JZiLrBt8z8VCoTR9mavkJw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-DyxtGS5ANWjrjE0a75hWQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/KuGfaIY377n3y0rPBUJ5xQ",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/JZiLrBt8z8VCoTR9mavkJw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/-DyxtGS5ANWjrjE0a75hWQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/KuGfaIY377n3y0rPBUJ5xQ",
+        "default": false
+      }
+    ],
+    "id": 778,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Reading Bones Identifying Hearts",
     "judul": "Reading Bones Identifying Hearts (2026)",
     "tahun": "2026",
@@ -101,8 +176,7 @@
         "default": false
       }
     ],
-    "id": 777,
-    "is_new": true
+    "id": 777
   },
   {
     "type": "series",
@@ -236,8 +310,7 @@
         "default": false
       }
     ],
-    "id": 776,
-    "is_new": true
+    "id": 776
   },
   {
     "type": "series",
@@ -461,8 +534,7 @@
         "default": false
       }
     ],
-    "id": 775,
-    "is_new": true
+    "id": 775
   },
   {
     "type": "series",
