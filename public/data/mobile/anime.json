@@ -1296585,8 +1296585,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/52c18a35-3399-4cfa-a28f-8020ceeabd6e.jpg",
     "rating": "9.35",
     "votes": "",
-    "durasi": "11 eps",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Mystery",
@@ -1296600,7 +1296600,7 @@
     "related": [],
     "slug": "jojos-bizarre-adventure-6-steel-ball-run",
     "source": "https://oploverz.diy/series/jojos-bizarre-adventure-6-steel-ball-run",
-    "oploverz_source": "https://oploverz.diy/series/jojos-bizarre-adventure-6-steel-ball-run",
+    "oploverz_source": "https://aku.oploverz.diy/series/jojos-bizarre-adventure-6-steel-ball-run",
     "season_label": "Winter 2026",
     "episodes": [
       {
@@ -1296976,13 +1296976,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "JoJo's Bizarre Adventure 6 : Steel Ball Run Episode 12",
+        "slug": "jojos-bizarre-adventure-6-steel-ball-run-episode-12",
+        "source": "https://aku.oploverz.diy/series/jojos-bizarre-adventure-6-steel-ball-run/episode/12",
+        "date": "",
+        "released_at": "2026-12-04T09:05:22.298Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/LrWrk8dab",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/MhE3VYe5A",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/cRWk0gzO9",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/ZF6RBTLk7",
+        "url": "https://player.abyssplayer.com/LrWrk8dab",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1296990,7 +1297024,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/6LamqDkh6",
+        "url": "https://player.abyssplayer.com/MhE3VYe5A",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -1296998,7 +1297032,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/NDTeaiQIZZ",
+        "url": "https://player.abyssplayer.com/cRWk0gzO9",
         "default": false,
         "source": "oploverz",
         "no": 3
