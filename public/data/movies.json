@@ -1,5 +1,89 @@
 [
   {
+    "nama": "A Gingerbread Christmas",
+    "judul": "A Gingerbread Christmas (2022)",
+    "tahun": "2022",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-gingerbread-christmas-2022-lk21.jpg",
+    "rating": "5.9",
+    "quality": "HD",
+    "durasi": "1j 26m",
+    "genre": [
+      "TV Movie",
+      "Family",
+      "Drama"
+    ],
+    "sinopsis": "Cerita ini mengisahkan Hazel, yang pulang ke kampung halamannya untuk menghabiskan liburan, di mana sebuah kisah cinta mulai bersemi dengan seorang kontraktor setempat yang telah membantu ayahnya mengelola toko roti keluarga mereka, namun beberapa kesalahpahaman mengancam akan memisahkan mereka.\n\nSubtitle: workkeerr\n\nSutradara: Pat Kiely\n\nBintang Film: Tiya Sircar, Marc Bendavid, Sugith Varughese, Karen Glave, Kyana Teresa\n\nNegara: Canada, United States\n\nVotes: 566\n\nRelease: 11 Nov 2022\n\nUpdated: 04 Dec 2026 18:12:03",
+    "slug": "gingerbread-christmas-2022",
+    "source": "https://tv13.lk21official.cc/gingerbread-christmas-2022",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/ez2IlKeDsZAdX_ckMeplUw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/l1klaqmmt2n4e19BovAEaA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/sohbQr-b3Bb0DShuwQiwXg",
+        "default": false
+      }
+    ],
+    "thumbnail_landscape": "https://poster.assetsy.de/wp-content/uploads/2020/12/film-chocolate-covered-christmas-2020-lk21.jpg",
+    "id": 601,
+    "is_new": true
+  },
+  {
+    "nama": "A Loud House Christmas",
+    "judul": "A Loud House Christmas (2021)",
+    "tahun": "2021",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-loud-house-christmas-2021-lk21.jpg",
+    "rating": "4.6",
+    "quality": "HD",
+    "durasi": "1j 5m",
+    "genre": [
+      "Family",
+      "Comedy"
+    ],
+    "sinopsis": "Lincoln Loud bersiap-siap menyambut Natal yang paling meriah, sampai ia mengetahui bahwa sebagian besar saudara perempuannya berencana berada di tempat lain pada hari besar itu. Bertekad untuk mengingatkan keluarganya bahwa mereka semua harus berkumpul bersama, Lincoln dan sahabatnya, Clyde McBride, memulai sebuah misi untuk melestarikan tradisi liburan keluarga.\n\nSubtitle: workkeerr\n\nSutradara: Jonathan Judge\n\nBintang Film: Wolfgang Schaeffer, Jahzir Bruno, Lexi DiBenedetto, Dora Dolphin, Sophia Woodward\n\nNegara: United States\n\nVotes: 2.000\n\nRelease: 26 Nov 2021\n\nUpdated: 04 Dec 2026 17:58:02",
+    "slug": "loud-house-christmas-2021",
+    "source": "https://tv13.lk21official.cc/loud-house-christmas-2021",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/ZZGv3Br0MwkrrbcWkrksgw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/_vWuAYkMgitYDy2RijWPnw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/q3530WpyspZtsmJkCL_RQg",
+        "default": false
+      }
+    ],
+    "id": 602,
+    "is_new": true
+  },
+  {
     "nama": "In a Holidaze",
     "judul": "In a Holidaze (2026)",
     "tahun": "2026",
@@ -38,8 +122,7 @@
         "default": false
       }
     ],
-    "id": 600,
-    "is_new": true
+    "id": 600
   },
   {
     "nama": "The Gallerist",
