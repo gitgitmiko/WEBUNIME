@@ -1,5 +1,46 @@
 [
   {
+    "nama": "It's OK",
+    "judul": "It's OK (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-its-ok-2026-lk21.jpg",
+    "rating": "6.6",
+    "quality": "HD",
+    "durasi": "1j 58m",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "sinopsis": "Putrinya, Xu Ke, ingin menjalani operasi untuk mengangkat polip dari rahimnya selama liburan, sementara ibunya, Hu Chunrong, juga berencana kabur dari rumah untuk melarikan diri dari masalah-masalah yang sudah lama menghantui pernikahannya. Saat keduanya—yang saling mencintai sekaligus saling menyakiti—bertekad menghadapi masalah masing-masing, mereka secara tak terduga menemukan pengampunan atas kelemahan dan ketidaksempurnaan satu sama lain dalam sebuah momen yang tiba-tiba dan tak terduga.\n\nSubtitle: workkeerr\n\nSutradara: Yang Lina\n\nBintang Film: Wen Qi, Qin Hailu, Bai Ke, Li Xueqin, Niu Li\n\nNegara: China\n\nVotes: 369\n\nRelease: 21 Mar 2026\n\nUpdated: 04 Dec 2026 19:35:03",
+    "slug": "its-ok-2026",
+    "source": "https://tv13.lk21official.cc/its-ok-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/zmtJQajhLmoqi1h698iuAg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/wJpuNtVcJz9Wl3wSgsH0MA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/2XXO9iVFMVKkbRv4juHw7w",
+        "default": false
+      }
+    ],
+    "id": 605,
+    "is_new": true
+  },
+  {
     "nama": "A Knight to Remember",
     "judul": "A Knight to Remember (2026)",
     "tahun": "2026",
@@ -38,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 604,
-    "is_new": true
+    "id": 604
   },
   {
     "nama": "A Jar Full of Christmas",
