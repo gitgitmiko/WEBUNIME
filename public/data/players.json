@@ -18684,5 +18684,34 @@
         "default": false
       }
     ]
+  },
+  "barbarian-2022": {
+    "slug": "barbarian-2022",
+    "film": "Barbarian (2022)",
+    "source": "https://tv13.lk21official.cc/barbarian-2022",
+    "scraped_at": "2026-12-04T14:46:45.558Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/Wi-cKr-fKzyd3tprisUAgg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/k9SM_iH2HqsuyYU1vzzcHQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/twvmt8SLVWBWiKfSpOHj5Q",
+        "default": false
+      }
+    ]
   }
 }
