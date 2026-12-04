@@ -1,6 +1,112 @@
 [
   {
     "type": "series",
+    "nama": "Dead or Love",
+    "judul": "Dead or Love (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-dead-love-2025-lk21.jpg",
+    "rating": "5.0",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Crime",
+      "Family"
+    ],
+    "sinopsis": "Kehidupan yang tampaknya sempurna dari seorang suami yang setia dan istrinya yang penuh kasih terbalik ketika seorang wartawan wanita dibunuh, sehingga menyeret mereka ke dalam jaring penuh ketegangan yang memadukan cinta, kegilaan, dan bahaya.\n\nSutradara: Hideo Jojo\n\nBintang Film: Miori Takimoto, Hiroki Narimiya, Yoshihiko Hosoda, Rinka Kumada, Jin Katagiri\n\nNegara: Japan\n\nVotes: 2",
+    "slug": "dead-love-2025",
+    "source": "https://tv1.nontondrama.vip/dead-love-2025",
+    "list_source": "https://tv13.lk21official.cc/dead-love-2025",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Dead or Love - Season 1 Episode 1 (2025)",
+        "slug": "dead-love-season-1-episode-1-2025",
+        "source": "https://tv1.nontondrama.vip/dead-love-season-1-episode-1-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/D8Jtwfq72Ih03eqK6S7bmA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/hEit49YBxvjrKLtc3-4Kdg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/qqUJirxCv05K1g2gp31ITA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Dead or Love - Season 1 Episode 2 (2025)",
+        "slug": "dead-love-season-1-episode-2-2025",
+        "source": "https://tv1.nontondrama.vip/dead-love-season-1-episode-2-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/yFxrgo3n0qOpmc1Ry85zmQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/1tTVUTM5cFQJjo1Lc7uxdg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/11ujYgsATuw9I6eASgpzJA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/yFxrgo3n0qOpmc1Ry85zmQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/1tTVUTM5cFQJjo1Lc7uxdg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/11ujYgsATuw9I6eASgpzJA",
+        "default": false
+      }
+    ],
+    "id": 779,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Just Human Friends",
     "judul": "Just Human Friends (2026)",
     "tahun": "2026",
@@ -71,8 +177,7 @@
         "default": false
       }
     ],
-    "id": 778,
-    "is_new": true
+    "id": 778
   },
   {
     "type": "series",
