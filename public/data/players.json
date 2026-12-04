@@ -18235,5 +18235,34 @@
         "default": false
       }
     ]
+  },
+  "maharaja-2024": {
+    "slug": "maharaja-2024",
+    "film": "Maharaja (2024)",
+    "source": "https://tv13.lk21official.cc/maharaja-2024",
+    "scraped_at": "2026-12-04T04:23:03.308Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/DDTDuAjkMNEp82jndCkXlw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/4cuoiKlS3EsB1NmfbKSBWQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/L79Z0Fx7llPywFYpO5vMyg",
+        "default": false
+      }
+    ]
   }
 }
