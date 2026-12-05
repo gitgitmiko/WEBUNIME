@@ -1,5 +1,47 @@
 [
   {
+    "nama": "Victims of the Day",
+    "judul": "Victims of the Day (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-victims-day-2025-lk21.jpg",
+    "rating": "6.1",
+    "quality": "HD",
+    "durasi": "1j 18m",
+    "genre": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "sinopsis": "Elder dan Daiane adalah sepasang suami istri yang terjebak dalam perang perkotaan: sementara sang suami berjuang untuk bertahan hidup, anak pertama mereka sebentar lagi akan lahir.\n\nSubtitle: workkeerr\n\nSutradara: Bruno Safadi\n\nBintang Film: Amaury Lorenzo, Jessica Ellen, Belize Pombal, Grace Passo, Bete Mendes\n\nNegara: Brazil\n\nVotes: 109\n\nRelease: 11 Jan 2025\n\nUpdated: 05 Dec 2026 10:49:03",
+    "slug": "victims-day-2025",
+    "source": "https://tv13.lk21official.cc/victims-day-2025",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/c7DYdMbg7P9Tbcsj6j46Dg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/q1abjq_Kl4Ch882AB13Cpw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/_IMXSSL7nriC0RNrpvSNIw",
+        "default": false
+      }
+    ],
+    "id": 614,
+    "is_new": true
+  },
+  {
     "nama": "Summer of '94",
     "judul": "Summer of '94 (2026)",
     "tahun": "2026",
@@ -36,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 613,
-    "is_new": true
+    "id": 613
   },
   {
     "nama": "Rekindling Christmas",
