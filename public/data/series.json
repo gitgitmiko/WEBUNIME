@@ -217643,8 +217643,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/02/film-scrubs-2026-lk21.jpg",
     "rating": "4.3",
-    "durasi": "16 eps · S.2",
-    "episodes_count": 16,
+    "durasi": "17 eps · S.2",
+    "episodes_count": 17,
     "seasons_count": 2,
     "genre": [
       "Comedy",
@@ -218197,6 +218197,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "Scrubs - Season 2 Episode 8 (2026)",
+        "slug": "scrubs-season-2-episode-8-2026",
+        "source": "https://tv1.nontondrama.vip/scrubs-season-2-episode-8-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/s25_Apb-2NRGNTtHO9n_qQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/YZE8GShl5cv0ZklneWWLog",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/TEHaZeyPPwiX0Cvh5eiPYw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -218204,21 +218234,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/XBwXLaBaBOKbQVqJm9i7tg",
+        "url": "https://videonode.de/iframe3/p2p/s25_Apb-2NRGNTtHO9n_qQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/7iXgY3m8Frdn4wl2zdrKBA",
+        "url": "https://videonode.de/iframe3/cast/YZE8GShl5cv0ZklneWWLog",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/QlOoUJEs11Rxy-SrmyfrvA",
+        "url": "https://videonode.de/iframe3/hydrax/TEHaZeyPPwiX0Cvh5eiPYw",
         "default": false
       }
     ],
