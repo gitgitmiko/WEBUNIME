@@ -20173,7 +20173,7 @@
     "rating": "7.1",
     "votes": "",
     "durasi": "23 Menit",
-    "episodes_count": 8,
+    "episodes_count": 9,
     "genre": [
       "Action",
       "Fantasy",
@@ -20811,70 +20811,40 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Shuiro no Kamen Episode 9",
+        "slug": "shuiro-no-kamen-episode-9",
+        "source": "https://aku.oploverz.diy/series/the-vermilion-mask-shuiro-no-kamen/episode/9",
+        "date": "",
+        "released_at": "2026-12-05T10:11:15.160Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/eCPnnX7LnI",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyXYdsKC3MA-3TZYvbeDbPyzc46MA1nEvKFFdOgN8XAL1DsAscgXWip5tlAvH0FX_YCIKxsr3-d_z1SMNlPpgWd2yTtWTIFJr-EtU6w25O72olfVs3jXbAGpa3PVe5U_sYtWMEF",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/IL3y7422loR6",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/VT742dsTVT56",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/OAbesBAx253r",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/8YwxBGm3BPQF",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzfrT8PFo0O6NeBxLZJDIOoRsaG8LbPQdIzi39WzpX7EIiIxF-SRCL9mmGNKZdMHjx_jdlpXu4_IO112IZSXEnqhvztwvt7pi82lNjJ3iWp0_-HXx3xcWcVnmdezo6u5HKeE88",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/xDx1l3Xky",
-        "default": false,
+        "url": "https://player.abyssplayer.com/eCPnnX7LnI",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 41,
     "studio": "100studio",
     "sumber": "Manga",
-    "oploverz_source": "https://oploverz.diy/series/the-vermilion-mask-shuiro-no-kamen",
+    "oploverz_source": "https://aku.oploverz.diy/series/the-vermilion-mask-shuiro-no-kamen",
     "oploverz_slugs": [
       "the-vermilion-mask-shuiro-no-kamen"
     ]
