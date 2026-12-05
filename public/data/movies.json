@@ -1,5 +1,45 @@
 [
   {
+    "nama": "The Funeral",
+    "judul": "The Funeral (2022)",
+    "tahun": "2022",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-funeral-2022-lk21.jpg",
+    "rating": "4.8",
+    "quality": "HD",
+    "durasi": "1j 43m",
+    "genre": [
+      "Horror"
+    ],
+    "sinopsis": "Chun Hua, yang telah bertahun-tahun tinggal jauh dari rumah setelah memutuskan hubungan dengan ayahnya, menerima kabar meninggalnya kakeknya dan terpaksa pulang ke kampung halaman bersama putrinya untuk menghadiri pemakaman. Ayahnya, yang sudah bertahun-tahun tak ia temui, tetap sama dingin dan kasarnya seperti dulu, serta tidak menyambut mereka dengan ramah. Dan saat malam tiba, keluarga itu tampaknya menyembunyikan rahasia-rahasia yang lebih mengerikan.\n\nSubtitle: workkeerr\n\nSutradara: Shen Danguei\n\nBintang Film: Selina Jen, Chen Yi-wen, Na-Do, Bella Wu, Jean Kao\n\nNegara: Taiwan\n\nVotes: 111\n\nRelease: 01 Apr 2022\n\nUpdated: 05 Dec 2026 15:11:02",
+    "slug": "funeral-2022",
+    "source": "https://tv13.lk21official.cc/funeral-2022",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/Tx0SViJ2rlm7DADvwYtBEA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/mP7KI2WHyFOalpfZjRA-RA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/rAWsIKTMSZYhI3HWdtvjEw",
+        "default": false
+      }
+    ],
+    "id": 616,
+    "is_new": true
+  },
+  {
     "nama": "We Are Inside",
     "judul": "We Are Inside (2024)",
     "tahun": "2024",
@@ -36,8 +76,7 @@
         "default": false
       }
     ],
-    "id": 615,
-    "is_new": true
+    "id": 615
   },
   {
     "nama": "Victims of the Day",
