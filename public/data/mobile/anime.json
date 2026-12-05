@@ -6552,8 +6552,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Black-Clover-Season-2-Episode-2-300x167.jpg",
     "rating": "8.8",
     "votes": null,
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Fantasy",
@@ -7179,6 +7179,34 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Black Clover Season 2 Episode 10",
+        "slug": "black-clover-season-2-episode-10",
+        "source": "https://v2.samehadaku.how/black-clover-season-2-episode-10/",
+        "date": "",
+        "released_at": "2026-12-05T16:33:16.391Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/9yRSWRKb#fnQ0nymR_rqVfss5z4vYCazvGqTq31dlNToUma7UGms",
+            "default": true,
+            "post": "55772",
+            "nume": "5"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/hiwhASbC#XqpJ8gteLy-KBTrv1LzGn5uzoeFNF7ZmMvdTAqk0yak",
+            "default": false,
+            "post": "55772",
+            "nume": "6"
+          }
+        ]
       }
     ],
     "players": [
@@ -7186,10 +7214,19 @@
         "no": 1,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/k2A1WbAA#tjWz_kcD6AXc89mEnDHnHnhHhTRtNOqIurbFtcXumKs",
+        "url": "https://mega.nz/embed/9yRSWRKb#fnQ0nymR_rqVfss5z4vYCazvGqTq31dlNToUma7UGms",
         "default": true,
-        "post": "55503",
+        "post": "55772",
         "nume": "5"
+      },
+      {
+        "no": 2,
+        "server": "mega",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/hiwhASbC#XqpJ8gteLy-KBTrv1LzGn5uzoeFNF7ZmMvdTAqk0yak",
+        "default": false,
+        "post": "55772",
+        "nume": "6"
       }
     ],
     "id": 13,
