@@ -155636,7 +155636,7 @@
     "film": "The Lord of the Rings: The Rings of Power (2022)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/the-lord-of-the-rings-the-rings-of-power-2022",
-    "scraped_at": "2026-12-05T17:44:49.939Z",
+    "scraped_at": "2026-12-05T19:14:28.809Z",
     "episodes": [
       {
         "season": 1,
@@ -262084,7 +262084,7 @@
     "film": "Tulsa King (2022)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/tulsa-king-2022",
-    "scraped_at": "2026-12-05T17:43:37.153Z",
+    "scraped_at": "2026-12-05T19:13:22.139Z",
     "episodes": [
       {
         "season": 1,
@@ -305508,7 +305508,7 @@
     "film": "Family Register (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/family-register-2026",
-    "scraped_at": "2026-12-05T17:39:16.074Z",
+    "scraped_at": "2026-12-05T19:09:10.717Z",
     "episodes": [
       {
         "season": 1,
@@ -355736,7 +355736,7 @@
     "film": "Love on the Menu (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/love-menu-2026",
-    "scraped_at": "2026-12-05T17:41:41.006Z",
+    "scraped_at": "2026-12-05T19:11:30.328Z",
     "episodes": [
       {
         "season": 1,
@@ -459705,7 +459705,7 @@
     "film": "100 Days of Lies (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/100-days-lies-2026",
-    "scraped_at": "2026-12-05T17:43:21.447Z",
+    "scraped_at": "2026-12-05T19:13:07.005Z",
     "episodes": [
       {
         "season": 1,
@@ -461960,7 +461960,7 @@
     "film": "CSI: Crime Scene Investigation (2000)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/csi-crime-scene-investigation-2000",
-    "scraped_at": "2026-12-05T17:45:09.705Z",
+    "scraped_at": "2026-12-05T19:14:47.794Z",
     "episodes": [
       {
         "season": 1,
@@ -470849,7 +470849,7 @@
     "film": "KiDnap GAME (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/kidnap-game-2026",
-    "scraped_at": "2026-12-05T17:41:30.204Z",
+    "scraped_at": "2026-12-05T19:11:19.905Z",
     "episodes": [
       {
         "season": 1,
@@ -473176,7 +473176,7 @@
     "film": "Doc (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/doc-2025",
-    "scraped_at": "2026-12-05T17:45:39.385Z",
+    "scraped_at": "2026-12-05T19:15:15.924Z",
     "episodes": [
       {
         "season": 1,
@@ -478496,7 +478496,7 @@
     "film": "Tracker (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/tracker-2024",
-    "scraped_at": "2026-12-05T17:42:14.543Z",
+    "scraped_at": "2026-12-05T19:12:02.580Z",
     "episodes": [
       {
         "season": 1,
@@ -480556,7 +480556,7 @@
     "film": "Marshals (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/marshals-2026",
-    "scraped_at": "2026-12-05T17:42:40.524Z",
+    "scraped_at": "2026-12-05T19:12:27.546Z",
     "episodes": [
       {
         "season": 1,
@@ -483511,7 +483511,7 @@
     "film": "Elsbeth (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/elsbeth-2024",
-    "scraped_at": "2026-12-05T17:45:36.687Z",
+    "scraped_at": "2026-12-05T19:15:13.395Z",
     "episodes": [
       {
         "season": 1,
@@ -491292,7 +491292,7 @@
     "film": "Mission: Mompossible (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/mission-mompossible-2026",
-    "scraped_at": "2026-12-05T17:38:46.935Z",
+    "scraped_at": "2026-12-05T19:08:42.429Z",
     "episodes": [
       {
         "season": 1,
@@ -493456,7 +493456,7 @@
     "film": "The D Dorm (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/d-dorm-2026",
-    "scraped_at": "2026-12-05T17:43:42.037Z",
+    "scraped_at": "2026-12-05T19:08:12.690Z",
     "episodes": [
       {
         "season": 1,
@@ -493762,6 +493762,34 @@
             "server": "hydrax",
             "label": "GANTI PLAYER HYDRAX",
             "url": "https://videonode.de/iframe3/hydrax/d2b5q9QXS_24amf1OR5anw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 12,
+        "slug": "d-dorm-season-1-episode-12-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Qnqb6zUdxZzN5SUFitlKSQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/QoLw2X6ZMduQh2ImUgli8Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/oDucNIHGVNb95g7d-QmPHg",
             "default": false
           }
         ]
@@ -496697,7 +496725,7 @@
     "film": "Welcome back, First love. (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/welcome-back-first-love-2026",
-    "scraped_at": "2026-12-05T17:44:44.714Z",
+    "scraped_at": "2026-12-05T19:14:23.783Z",
     "episodes": [
       {
         "season": 1,
@@ -497445,7 +497473,7 @@
     "film": "NCIS (2003)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/ncis-2003",
-    "scraped_at": "2026-12-05T17:41:07.910Z",
+    "scraped_at": "2026-12-05T19:10:58.457Z",
     "episodes": [
       {
         "season": 1,
@@ -514954,7 +514982,7 @@
     "film": "Scrubs (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/scrubs-2026",
-    "scraped_at": "2026-12-05T17:39:28.195Z",
+    "scraped_at": "2026-12-05T19:09:22.452Z",
     "episodes": [
       {
         "season": 1,
@@ -517162,7 +517190,7 @@
     "film": "Best Medicine (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/best-medicine-2026",
-    "scraped_at": "2026-12-05T17:39:25.254Z",
+    "scraped_at": "2026-12-05T19:09:19.609Z",
     "episodes": [
       {
         "season": 1,
@@ -518258,7 +518286,7 @@
     "film": "Line of Fire (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/line-fire-2026",
-    "scraped_at": "2026-12-05T17:45:25.287Z",
+    "scraped_at": "2026-12-05T19:15:02.659Z",
     "episodes": [
       {
         "season": 1,
@@ -519529,7 +519557,7 @@
     "film": "NCIS: New York (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/ncis-new-york-2026",
-    "scraped_at": "2026-12-05T17:41:12.496Z",
+    "scraped_at": "2026-12-05T19:11:02.861Z",
     "episodes": [
       {
         "season": 1,
@@ -519727,7 +519755,7 @@
     "film": "NCIS: Origins (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/ncis-origins-2024",
-    "scraped_at": "2026-12-05T17:41:10.189Z",
+    "scraped_at": "2026-12-05T19:11:00.662Z",
     "episodes": [
       {
         "season": 1,
@@ -560538,7 +560566,7 @@
     "film": "Merry Berry Love (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/merii-berii-rabu-2026",
-    "scraped_at": "2026-12-05T17:39:47.321Z",
+    "scraped_at": "2026-12-05T19:09:40.798Z",
     "episodes": [
       {
         "season": 1,
@@ -561928,7 +561956,7 @@
     "film": "SQUALL (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/squall-2026",
-    "scraped_at": "2026-12-05T17:43:30.286Z",
+    "scraped_at": "2026-12-05T19:13:15.532Z",
     "episodes": [
       {
         "season": 1,
@@ -565656,7 +565684,7 @@
     "film": "Extraordinary Attorney Minami (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/extraordinary-attorney-minami-2026",
-    "scraped_at": "2026-12-05T17:42:16.842Z",
+    "scraped_at": "2026-12-05T19:12:04.784Z",
     "episodes": [
       {
         "season": 1,
@@ -565861,7 +565889,7 @@
     "film": "Love in Disguise (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/love-disguise-2026",
-    "scraped_at": "2026-12-05T17:44:59.183Z",
+    "scraped_at": "2026-12-05T19:14:37.654Z",
     "episodes": [
       {
         "season": 1,
@@ -569519,7 +569547,7 @@
     "film": "CIA (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/cia-2026",
-    "scraped_at": "2026-12-05T17:40:03.691Z",
+    "scraped_at": "2026-12-05T19:09:56.652Z",
     "episodes": [
       {
         "season": 1,
@@ -570165,7 +570193,7 @@
     "film": "Phony (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/phony-2026",
-    "scraped_at": "2026-12-05T17:41:17.459Z",
+    "scraped_at": "2026-12-05T19:11:07.613Z",
     "episodes": [
       {
         "season": 1,
@@ -570398,7 +570426,7 @@
     "film": "Animal Control (2023)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/animal-control-2023",
-    "scraped_at": "2026-12-05T17:42:37.886Z",
+    "scraped_at": "2026-12-05T19:12:25.023Z",
     "episodes": [
       {
         "season": 1,
@@ -572024,7 +572052,7 @@
     "film": "Maigret (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/maigret-2025",
-    "scraped_at": "2026-12-05T17:45:34.708Z",
+    "scraped_at": "2026-12-05T19:15:11.502Z",
     "episodes": [
       {
         "season": 1,
@@ -573845,7 +573873,7 @@
     "film": "Iroha no Koi wa Jidai o Kakeru (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/iroha-no-koi-wa-jidai-o-kakeru-2026",
-    "scraped_at": "2026-12-05T17:41:19.755Z",
+    "scraped_at": "2026-12-05T19:11:09.824Z",
     "episodes": [
       {
         "season": 1,
@@ -574894,7 +574922,7 @@
     "film": "The Rainmaker (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/rainmaker-2025",
-    "scraped_at": "2026-12-05T17:43:32.582Z",
+    "scraped_at": "2026-12-05T19:13:17.730Z",
     "episodes": [
       {
         "season": 1,
@@ -575717,7 +575745,7 @@
     "film": "Furia (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/furia-2025",
-    "scraped_at": "2026-12-05T17:43:57.076Z",
+    "scraped_at": "2026-12-05T19:13:37.963Z",
     "episodes": [
       {
         "season": 1,
@@ -578660,7 +578688,7 @@
     "film": "Private Eyes West Coast (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/private-eyes-west-coast-2026",
-    "scraped_at": "2026-12-05T17:43:27.993Z",
+    "scraped_at": "2026-12-05T19:13:13.321Z",
     "episodes": [
       {
         "season": 1,
@@ -579434,7 +579462,7 @@
     "film": "Where's Wanda? (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/wheres-wanda-2024",
-    "scraped_at": "2026-12-05T17:41:14.804Z",
+    "scraped_at": "2026-12-05T19:11:05.072Z",
     "episodes": [
       {
         "season": 1,
@@ -584784,7 +584812,7 @@
     "film": "The Simpsons (1989)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/the-simpsons-1989",
-    "scraped_at": "2026-12-05T17:42:00.430Z",
+    "scraped_at": "2026-12-05T19:11:48.997Z",
     "episodes": [
       {
         "season": 1,
@@ -613328,7 +613356,7 @@
     "film": "Yaga (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/yaga-2026",
-    "scraped_at": "2026-12-05T17:43:59.357Z",
+    "scraped_at": "2026-12-05T19:13:40.169Z",
     "episodes": [
       {
         "season": 1,
@@ -615867,7 +615895,7 @@
     "film": "Final Table (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/final-table-2026",
-    "scraped_at": "2026-12-05T17:43:16.224Z",
+    "scraped_at": "2026-12-05T19:13:01.977Z",
     "episodes": [
       {
         "season": 1,
@@ -616212,7 +616240,7 @@
     "film": "Oh! My Guard (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/oh-my-guard-2026",
-    "scraped_at": "2026-12-05T17:38:20.304Z",
+    "scraped_at": "2026-12-05T19:08:16.823Z",
     "episodes": [
       {
         "season": 1,
@@ -620687,7 +620715,7 @@
     "film": "Summer Vacation (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/summer-vacation-2026",
-    "scraped_at": "2026-12-05T17:45:02.464Z",
+    "scraped_at": "2026-12-05T19:14:40.809Z",
     "episodes": [
       {
         "season": 1,
@@ -625783,7 +625811,7 @@
     "film": "The Rules (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/rules-2026",
-    "scraped_at": "2026-12-05T17:41:05.611Z",
+    "scraped_at": "2026-12-05T19:10:56.240Z",
     "episodes": [
       {
         "season": 1,
@@ -627042,7 +627070,7 @@
     "film": "Nocturne (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/nocturne-2026",
-    "scraped_at": "2026-12-05T17:45:27.345Z",
+    "scraped_at": "2026-12-05T19:15:04.553Z",
     "episodes": [
       {
         "season": 1,
@@ -627219,7 +627247,7 @@
     "film": "The Perfect Lie (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/perfect-lie-2026",
-    "scraped_at": "2026-12-05T17:42:52.004Z",
+    "scraped_at": "2026-12-05T19:12:38.657Z",
     "episodes": [
       {
         "season": 1,
@@ -632452,7 +632480,7 @@
     "film": "Whenever Possible (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/whenever-possible-2024",
-    "scraped_at": "2026-12-05T17:40:38.968Z",
+    "scraped_at": "2026-12-05T19:10:30.601Z",
     "episodes": [
       {
         "season": 1,
@@ -635448,7 +635476,7 @@
     "film": "Ghosts (2021)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/ghosts-2021",
-    "scraped_at": "2026-12-05T17:40:04.682Z",
+    "scraped_at": "2026-12-05T19:09:57.610Z",
     "episodes": [
       {
         "season": 1,
@@ -640294,7 +640322,7 @@
     "film": "Let's Go (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/lets-go-2026",
-    "scraped_at": "2026-12-05T17:42:34.928Z",
+    "scraped_at": "2026-12-05T19:12:22.178Z",
     "episodes": [
       {
         "season": 1,
@@ -641395,7 +641423,7 @@
     "film": "Political Lupin (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/political-lupin-2026",
-    "scraped_at": "2026-12-05T17:42:53.952Z",
+    "scraped_at": "2026-12-05T19:12:40.557Z",
     "episodes": [
       {
         "season": 1,
@@ -641572,7 +641600,7 @@
     "film": "Sixth Sense: B-Side (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/sixth-sense-b-side-2026",
-    "scraped_at": "2026-12-05T17:44:42.076Z",
+    "scraped_at": "2026-12-05T19:14:21.266Z",
     "episodes": [
       {
         "season": 1,
@@ -643830,7 +643858,7 @@
     "film": "The Remarried Empress (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/remarried-empress-2026",
-    "scraped_at": "2026-12-05T17:43:04.450Z",
+    "scraped_at": "2026-12-05T19:12:50.632Z",
     "episodes": [
       {
         "season": 1,
@@ -645901,7 +645929,7 @@
     "film": "The Forgotten Concubine's Revenge (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/forgotten-concubines-revenge-2026",
-    "scraped_at": "2026-12-05T17:44:38.707Z",
+    "scraped_at": "2026-12-05T19:14:18.117Z",
     "episodes": [
       {
         "season": 1,
@@ -646687,7 +646715,7 @@
     "film": "The Silent Killer (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/silent-killer-2026",
-    "scraped_at": "2026-12-05T17:43:01.169Z",
+    "scraped_at": "2026-12-05T19:12:47.493Z",
     "episodes": [
       {
         "season": 1,
@@ -646920,7 +646948,7 @@
     "film": "Setia Itu Mahal (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/setia-itu-mahal-2025",
-    "scraped_at": "2026-12-05T17:44:08.547Z",
+    "scraped_at": "2026-12-05T19:13:49.037Z",
     "episodes": [
       {
         "season": 1,
@@ -648394,7 +648422,7 @@
     "film": "Scarlet Heart Ullavee (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/scarlet-heart-ullavee-2026",
-    "scraped_at": "2026-12-05T17:40:08.626Z",
+    "scraped_at": "2026-12-05T19:10:01.400Z",
     "episodes": [
       {
         "season": 1,
@@ -649140,7 +649168,7 @@
     "film": "All's Fair (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/alls-fair-2025",
-    "scraped_at": "2026-12-05T17:39:30.796Z",
+    "scraped_at": "2026-12-05T19:09:24.999Z",
     "episodes": [
       {
         "season": 1,
@@ -649688,7 +649716,7 @@
     "film": "Stick (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/stick-2025",
-    "scraped_at": "2026-12-05T17:40:43.252Z",
+    "scraped_at": "2026-12-05T19:10:34.701Z",
     "episodes": [
       {
         "season": 1,
@@ -650378,7 +650406,7 @@
     "film": "Awkwafina: The Unlikely Cook (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/awkwafina-unlikely-cook-2026",
-    "scraped_at": "2026-12-05T17:45:29.051Z",
+    "scraped_at": "2026-12-05T19:15:06.140Z",
     "episodes": [
       {
         "season": 1,
@@ -651961,7 +651989,7 @@
     "film": "Melania Rea (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/melania-rea-2026",
-    "scraped_at": "2026-12-05T17:43:54.449Z",
+    "scraped_at": "2026-12-05T19:13:35.418Z",
     "episodes": [
       {
         "season": 1,
@@ -652082,7 +652110,7 @@
     "film": "The Institute (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/the-institute-2025",
-    "scraped_at": "2026-12-05T17:43:33.885Z",
+    "scraped_at": "2026-12-05T19:13:18.996Z",
     "episodes": [
       {
         "season": 1,
@@ -652858,7 +652886,7 @@
     "film": "St. Denis Medical (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/st-denis-medical-2024",
-    "scraped_at": "2026-12-05T17:45:12.351Z",
+    "scraped_at": "2026-12-05T19:14:50.321Z",
     "episodes": [
       {
         "season": 1,
@@ -660200,7 +660228,7 @@
     "film": "What a Boss Wants (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/what-boss-wants-2026",
-    "scraped_at": "2026-12-05T17:40:11.349Z",
+    "scraped_at": "2026-12-05T19:10:03.929Z",
     "episodes": [
       {
         "season": 1,
@@ -660433,7 +660461,7 @@
     "film": "The Devil's Plan (2023)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/the-devils-plan-2023",
-    "scraped_at": "2026-12-05T17:42:58.549Z",
+    "scraped_at": "2026-12-05T19:12:44.976Z",
     "episodes": [
       {
         "season": 1,
@@ -662758,7 +662786,7 @@
     "film": "Still a Family (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/still-family-2026",
-    "scraped_at": "2026-12-05T17:42:11.888Z",
+    "scraped_at": "2026-12-05T19:12:00.059Z",
     "episodes": [
       {
         "season": 1,
@@ -663187,7 +663215,7 @@
     "film": "Rise of the Underdog (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/rise-underdog-2026",
-    "scraped_at": "2026-12-05T17:43:12.281Z",
+    "scraped_at": "2026-12-05T19:12:58.193Z",
     "episodes": [
       {
         "season": 1,
@@ -663868,7 +663896,7 @@
     "film": "Blossom in Darkness (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/blossom-darkness-2026",
-    "scraped_at": "2026-12-05T17:41:50.894Z",
+    "scraped_at": "2026-12-05T19:11:39.789Z",
     "episodes": [
       {
         "season": 1,
@@ -665351,7 +665379,7 @@
     "film": "12 12 12 (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/12-12-12-2026",
-    "scraped_at": "2026-12-05T17:45:11.018Z",
+    "scraped_at": "2026-12-05T19:14:49.058Z",
     "episodes": [
       {
         "season": 1,
@@ -665994,7 +666022,7 @@
     "film": "Crash (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/crash-2024",
-    "scraped_at": "2026-12-05T17:41:21.731Z",
+    "scraped_at": "2026-12-05T19:11:11.712Z",
     "episodes": [
       {
         "season": 1,
@@ -667927,7 +667955,7 @@
     "film": "City of God: The Fight Rages On (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/city-of-god-the-fight-rages-on-2024",
-    "scraped_at": "2026-12-05T17:43:38.451Z",
+    "scraped_at": "2026-12-05T19:13:23.399Z",
     "episodes": [
       {
         "season": 1,
@@ -668540,7 +668568,7 @@
     "film": "The Countess of Monte Cristo (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/countess-monte-cristo-2026",
-    "scraped_at": "2026-12-05T17:41:23.691Z",
+    "scraped_at": "2026-12-05T19:11:13.605Z",
     "episodes": [
       {
         "season": 1,
@@ -672608,7 +672636,7 @@
     "film": "Percy Jackson and the Olympians (2023)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/percy-jackson-and-the-olympians-2023",
-    "scraped_at": "2026-12-05T17:43:51.837Z",
+    "scraped_at": "2026-12-05T19:13:32.899Z",
     "episodes": [
       {
         "season": 1,
@@ -673170,7 +673198,7 @@
     "film": "Dexter: Resurrection (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/dexter-resurrection-2025",
-    "scraped_at": "2026-12-05T17:39:49.596Z",
+    "scraped_at": "2026-12-05T19:09:43.022Z",
     "episodes": [
       {
         "season": 1,
@@ -673613,7 +673641,7 @@
     "film": "Francesca Next Door (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/francesca-next-door-2026",
-    "scraped_at": "2026-12-05T17:40:56.771Z",
+    "scraped_at": "2026-12-05T19:10:47.708Z",
     "episodes": [
       {
         "season": 1,
@@ -673967,7 +673995,7 @@
     "film": "Good Partner (Gutpateuneo) (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/good-partner-gutpateuneo-2024",
-    "scraped_at": "2026-12-05T17:38:22.282Z",
+    "scraped_at": "2026-12-05T19:08:18.714Z",
     "episodes": [
       {
         "season": 1,
@@ -674557,7 +674585,7 @@
     "film": "Sword & Silence (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/sword-silence-2026",
-    "scraped_at": "2026-12-05T17:40:58.725Z",
+    "scraped_at": "2026-12-05T19:10:49.611Z",
     "episodes": [
       {
         "season": 1,
@@ -678276,7 +678304,7 @@
     "film": "Heart of Stone (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/heart-stone-2019",
-    "scraped_at": "2026-12-05T17:46:14.753Z",
+    "scraped_at": "2026-12-05T19:15:49.722Z",
     "episodes": [
       {
         "season": 1,
@@ -679041,7 +679069,7 @@
     "film": "Gordon (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/gordon-2026",
-    "scraped_at": "2026-12-05T17:46:05.558Z",
+    "scraped_at": "2026-12-05T19:15:40.907Z",
     "episodes": [
       {
         "season": 1,
@@ -679246,7 +679274,7 @@
     "film": "Yellowjackets (2021)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/yellowjackets-2021",
-    "scraped_at": "2026-12-05T17:46:05.899Z",
+    "scraped_at": "2026-12-05T19:15:41.222Z",
     "episodes": [
       {
         "season": 1,
@@ -680053,7 +680081,7 @@
     "film": "A Couple of Lies (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/couple-lies-2026",
-    "scraped_at": "2026-12-05T17:46:03.282Z",
+    "scraped_at": "2026-12-05T19:15:38.705Z",
     "episodes": [
       {
         "season": 1,
@@ -680174,7 +680202,7 @@
     "film": "The Legend of White Snake (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/legend-white-snake-2019",
-    "scraped_at": "2026-12-05T17:46:01.983Z",
+    "scraped_at": "2026-12-05T19:15:37.437Z",
     "episodes": [
       {
         "season": 1,
@@ -681191,7 +681219,7 @@
     "film": "Big Issue (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/big-issue-2019",
-    "scraped_at": "2026-12-05T17:45:50.074Z",
+    "scraped_at": "2026-12-05T19:15:26.043Z",
     "episodes": [
       {
         "season": 1,
@@ -682096,7 +682124,7 @@
     "film": "Korean Hostel in Spain (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/korean-hostel-spain-2019",
-    "scraped_at": "2026-12-05T17:45:32.736Z",
+    "scraped_at": "2026-12-05T19:15:09.603Z",
     "episodes": [
       {
         "season": 1,
@@ -682413,7 +682441,7 @@
     "film": "Infamia (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/infamia-2026",
-    "scraped_at": "2026-12-05T17:43:34.864Z",
+    "scraped_at": "2026-12-05T19:13:19.940Z",
     "episodes": [
       {
         "season": 1,
@@ -682506,7 +682534,7 @@
     "film": "The Substitute (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/substitute-2026",
-    "scraped_at": "2026-12-05T17:41:00.033Z",
+    "scraped_at": "2026-12-05T19:10:50.869Z",
     "episodes": [
       {
         "season": 1,
@@ -682627,7 +682655,7 @@
     "film": "The Defected (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/defected-2019",
-    "scraped_at": "2026-12-05T17:45:22.253Z",
+    "scraped_at": "2026-12-05T19:14:59.804Z",
     "episodes": [
       {
         "season": 1,
@@ -683476,7 +683504,7 @@
     "film": "That Winter, the Wind Blows (2013)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/that-winter-wind-blows-2013",
-    "scraped_at": "2026-12-05T17:44:55.231Z",
+    "scraped_at": "2026-12-05T19:14:33.864Z",
     "episodes": [
       {
         "season": 1,
@@ -683933,7 +683961,7 @@
     "film": "Nine to Six (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/nine-six-2026",
-    "scraped_at": "2026-12-05T17:40:12.672Z",
+    "scraped_at": "2026-12-05T19:10:05.201Z",
     "episodes": [
       {
         "season": 1,
@@ -684054,7 +684082,7 @@
     "film": "The Princess Weiyoung (2016)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/princess-weiyoung-2016",
-    "scraped_at": "2026-12-05T17:44:29.521Z",
+    "scraped_at": "2026-12-05T19:14:09.256Z",
     "episodes": [
       {
         "season": 1,
@@ -685575,7 +685603,7 @@
     "film": "Blade Runner 2099 (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/blade-runner-2099-2026",
-    "scraped_at": "2026-12-05T17:44:47.325Z",
+    "scraped_at": "2026-12-05T19:14:26.294Z",
     "episodes": [
       {
         "season": 1,
@@ -685808,7 +685836,7 @@
     "film": "Ramen Daisuki Koizumi San (2015)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/ramen-daisuki-koizumi-san-2015",
-    "scraped_at": "2026-12-05T17:44:11.807Z",
+    "scraped_at": "2026-12-05T19:13:52.197Z",
     "episodes": [
       {
         "season": 1,
@@ -685929,7 +685957,7 @@
     "film": "Green Door (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/green-door-2019",
-    "scraped_at": "2026-12-05T17:44:10.494Z",
+    "scraped_at": "2026-12-05T19:13:50.932Z",
     "episodes": [
       {
         "season": 1,
@@ -686106,7 +686134,7 @@
     "film": "I Kill the Bear (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/i-kill-bear-2026",
-    "scraped_at": "2026-12-05T17:43:53.153Z",
+    "scraped_at": "2026-12-05T19:13:34.163Z",
     "episodes": [
       {
         "season": 1,
@@ -686227,7 +686255,7 @@
     "film": "River of No Return (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/river-no-return-2026",
-    "scraped_at": "2026-12-05T17:43:48.550Z",
+    "scraped_at": "2026-12-05T19:13:29.727Z",
     "episodes": [
       {
         "season": 1,
@@ -686796,7 +686824,7 @@
     "film": "Grey's Anatomy (2005)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/greys-anatomy-2005",
-    "scraped_at": "2026-12-05T17:43:50.520Z",
+    "scraped_at": "2026-12-05T19:13:31.638Z",
     "episodes": [
       {
         "season": 1,
@@ -699797,7 +699825,7 @@
     "film": "The Chosen (2019)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/the-chosen-2019",
-    "scraped_at": "2026-12-05T17:43:25.062Z",
+    "scraped_at": "2026-12-05T19:13:10.479Z",
     "episodes": [
       {
         "season": 1,
@@ -700954,7 +700982,7 @@
     "film": "Where the Sun Always Shines (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/where-sun-always-shines-2025",
-    "scraped_at": "2026-12-05T17:43:23.426Z",
+    "scraped_at": "2026-12-05T19:13:08.900Z",
     "episodes": [
       {
         "season": 1,
@@ -701131,7 +701159,7 @@
     "film": "The Melody of Love (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/melody-love-2026",
-    "scraped_at": "2026-12-05T17:38:27.534Z",
+    "scraped_at": "2026-12-05T19:08:23.785Z",
     "episodes": [
       {
         "season": 1,
@@ -701588,7 +701616,7 @@
     "film": "Taming the Husband (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/taming-husband-2026",
-    "scraped_at": "2026-12-05T17:42:47.727Z",
+    "scraped_at": "2026-12-05T19:12:34.538Z",
     "episodes": [
       {
         "season": 1,
@@ -701681,7 +701709,7 @@
     "film": "Lost10 (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/lost10-2026",
-    "scraped_at": "2026-12-05T17:42:48.715Z",
+    "scraped_at": "2026-12-05T19:12:35.487Z",
     "episodes": [
       {
         "season": 1,
@@ -701774,7 +701802,7 @@
     "film": "The Altruists (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/altruists-2026",
-    "scraped_at": "2026-12-05T17:42:46.736Z",
+    "scraped_at": "2026-12-05T19:12:33.583Z",
     "episodes": [
       {
         "season": 1,
@@ -702007,7 +702035,7 @@
     "film": "The Story Untold (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/story-untold-2026",
-    "scraped_at": "2026-12-05T17:38:32.492Z",
+    "scraped_at": "2026-12-05T19:08:28.510Z",
     "episodes": [
       {
         "season": 1,
@@ -702436,7 +702464,7 @@
     "film": "Tokyo Tower (2007)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/tokyo-tower-2007",
-    "scraped_at": "2026-12-05T17:42:44.124Z",
+    "scraped_at": "2026-12-05T19:12:31.035Z",
     "episodes": [
       {
         "season": 1,
@@ -702753,7 +702781,7 @@
     "film": "2 Weeks (2013)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/2-weeks-2013",
-    "scraped_at": "2026-12-05T17:42:22.130Z",
+    "scraped_at": "2026-12-05T19:12:09.838Z",
     "episodes": [
       {
         "season": 1,
@@ -703210,7 +703238,7 @@
     "film": "Regular Show: The Lost Tapes (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/regular-show-lost-tapes-2026",
-    "scraped_at": "2026-12-05T17:39:22.323Z",
+    "scraped_at": "2026-12-05T19:09:16.765Z",
     "episodes": [
       {
         "season": 1,
@@ -703737,7 +703765,7 @@
     "film": "Pasta (2010)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/pasta-2010",
-    "scraped_at": "2026-12-05T17:42:06.941Z",
+    "scraped_at": "2026-12-05T19:11:55.313Z",
     "episodes": [
       {
         "season": 1,
@@ -704306,7 +704334,7 @@
     "film": "Love That Makes You Cry (2016)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/love-that-makes-you-cry-2016",
-    "scraped_at": "2026-12-05T17:41:57.474Z",
+    "scraped_at": "2026-12-05T19:11:46.143Z",
     "episodes": [
       {
         "season": 1,
@@ -704595,7 +704623,7 @@
     "film": "My Life with the Walter Boys (2023)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/my-life-with-the-walter-boys-2023",
-    "scraped_at": "2026-12-05T17:41:54.178Z",
+    "scraped_at": "2026-12-05T19:11:42.963Z",
     "episodes": [
       {
         "season": 1,
@@ -705444,7 +705472,7 @@
     "film": "The Great Long March (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/great-long-march-2026",
-    "scraped_at": "2026-12-05T17:40:32.379Z",
+    "scraped_at": "2026-12-05T19:10:24.252Z",
     "episodes": [
       {
         "season": 1,
@@ -707133,7 +707161,7 @@
     "film": "Maschi veri (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/maschi-veri-2025",
-    "scraped_at": "2026-12-05T17:41:27.290Z",
+    "scraped_at": "2026-12-05T19:11:17.064Z",
     "episodes": [
       {
         "season": 1,
@@ -707590,7 +707618,7 @@
     "film": "The Boy Who Stole Billions? (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/boy-who-stole-billions-2026",
-    "scraped_at": "2026-12-05T17:41:24.665Z",
+    "scraped_at": "2026-12-05T19:11:14.543Z",
     "episodes": [
       {
         "season": 1,
@@ -707683,7 +707711,7 @@
     "film": "Rivals (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/rivals-2024",
-    "scraped_at": "2026-12-05T17:41:03.322Z",
+    "scraped_at": "2026-12-05T19:10:54.038Z",
     "episodes": [
       {
         "season": 1,
@@ -708196,7 +708224,7 @@
     "film": "Lighter and Princess (2022)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/lighter-and-princess-2022",
-    "scraped_at": "2026-12-05T17:40:55.464Z",
+    "scraped_at": "2026-12-05T19:10:46.447Z",
     "episodes": [
       {
         "season": 1,
@@ -709073,7 +709101,7 @@
     "film": "Trinity (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/trinity-2026",
-    "scraped_at": "2026-12-05T17:40:41.290Z",
+    "scraped_at": "2026-12-05T19:10:32.811Z",
     "episodes": [
       {
         "season": 1,
@@ -709278,7 +709306,7 @@
     "film": "Bad Monkey (2024)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/bad-monkey-2024",
-    "scraped_at": "2026-12-05T17:40:43.588Z",
+    "scraped_at": "2026-12-05T19:10:35.019Z",
     "episodes": [
       {
         "season": 1,
@@ -709581,7 +709609,7 @@
     "film": "World War II: Behind Enemy Lines (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/world-war-ii-behind-enemy-lines-2026",
-    "scraped_at": "2026-12-05T17:40:33.711Z",
+    "scraped_at": "2026-12-05T19:10:25.527Z",
     "episodes": [
       {
         "season": 1,
@@ -709702,7 +709730,7 @@
     "film": "Loveless Heroine (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/loveless-heroine-2026",
-    "scraped_at": "2026-12-05T17:40:05.340Z",
+    "scraped_at": "2026-12-05T19:09:58.236Z",
     "episodes": [
       {
         "season": 1,
@@ -709767,7 +709795,7 @@
     "film": "Honey Trap (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/honey-trap-2026",
-    "scraped_at": "2026-12-05T17:40:01.059Z",
+    "scraped_at": "2026-12-05T19:09:54.122Z",
     "episodes": [
       {
         "season": 1,
@@ -709916,7 +709944,7 @@
     "film": "Betrayed Wife vs. TV Anchor: Revenge on Live TV (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/betrayed-wife-vs-tv-anchor-revenge-live-tv-2025",
-    "scraped_at": "2026-12-05T17:39:59.407Z",
+    "scraped_at": "2026-12-05T19:09:52.548Z",
     "episodes": [
       {
         "season": 1,
@@ -710765,7 +710793,7 @@
     "film": "One for All, All for Murder (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/one-all-all-murder-2026",
-    "scraped_at": "2026-12-05T17:39:47.641Z",
+    "scraped_at": "2026-12-05T19:09:41.113Z",
     "episodes": [
       {
         "season": 1,
@@ -710802,7 +710830,7 @@
     "film": "Inhuman Resources (2020)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/inhuman-resources-2020",
-    "scraped_at": "2026-12-05T17:39:44.376Z",
+    "scraped_at": "2026-12-05T19:09:37.956Z",
     "episodes": [
       {
         "season": 1,
@@ -710979,7 +711007,7 @@
     "film": "Coronavirus, Explained (2020)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/coronavirus-explained-2020",
-    "scraped_at": "2026-12-05T17:39:41.263Z",
+    "scraped_at": "2026-12-05T19:09:35.120Z",
     "episodes": [
       {
         "season": 1,
@@ -711072,7 +711100,7 @@
     "film": "Reading Bones Identifying Hearts (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/reading-bones-identifying-hearts-2026",
-    "scraped_at": "2026-12-05T17:39:40.291Z",
+    "scraped_at": "2026-12-05T19:09:34.175Z",
     "episodes": [
       {
         "season": 1,
@@ -711893,7 +711921,7 @@
     "film": "Just Human Friends (2026)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/just-human-friends-2026",
-    "scraped_at": "2026-12-05T17:39:42.246Z",
+    "scraped_at": "2026-12-05T19:09:36.069Z",
     "episodes": [
       {
         "season": 1,
@@ -711930,7 +711958,7 @@
     "film": "Dead or Love (2025)",
     "type": "series",
     "source": "https://tv1.nontondrama.vip/dead-love-2025",
-    "scraped_at": "2026-12-05T17:39:41.922Z",
+    "scraped_at": "2026-12-05T19:09:35.746Z",
     "episodes": [
       {
         "season": 1,
