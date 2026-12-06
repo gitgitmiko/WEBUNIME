@@ -10582,7 +10582,7 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Kanata-kara-Episode-2.jpg",
     "rating": "6.5",
     "votes": null,
-    "durasi": "10 eps",
+    "durasi": "23 Menit",
     "episodes_count": 10,
     "genre": [
       "Adventure",
@@ -15181,6 +15181,30 @@
             "url": "https://www.yourupload.com/embed/uau8pv21pQ26",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/AtxrPhVI0",
+            "default": false,
+            "source": "oploverz",
+            "no": 6
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/GOaJ_MY5I",
+            "default": false,
+            "source": "oploverz",
+            "no": 7
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/4DL9GjcKH",
+            "default": false,
+            "source": "oploverz",
+            "no": 8
           }
         ]
       }
@@ -15188,102 +15212,67 @@
     "players": [
       {
         "no": 1,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx6kpBpFE0hsSbSkGGwlIf6pk0qbYneUI_jdyFEafkAZFyNTpNV0XQDS0SwKJQlbmqRPIJxCjxmbiJRnwLqO7N7bvogsR9VL4yJ8PXDKpiLwaUJ7zIvYutmKOBMWIqvXukRDYGo",
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dyp3pFP1rlW7gFcfbbZS9VOQVonSzej77NFFzFvbTnWuGmPnSNGJAVHidTk_rYIA5iLUR-XM4UlkKe5eTxqmz4FA9xM0fXMnIg8EKySf0oRUFqGlxmfh3FxcYsqc7kGwizpSCVx",
         "default": true,
-        "post": "55673",
-        "nume": "1"
+        "source": "anoboy"
       },
       {
         "no": 2,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/VjhgHbQK#3gJwrMq6VhqXoQ1QJqDcIS7sAs2L8PmbTb1IZ5v_PbM",
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/fj4siG4bP32k",
         "default": false,
-        "post": "55673",
-        "nume": "3"
+        "source": "anoboy"
       },
       {
         "no": 3,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/diBRURTA#qyaS9gBaltvwMLSdcfRaWqk_WywTH2P7iuxOHquIIrA",
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/Mv71G0XQv5f4",
         "default": false,
-        "post": "55673",
-        "nume": "4"
+        "source": "anoboy"
       },
       {
         "no": 4,
         "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyRAruMbURdC8a9S4ysOzvmV5pAZenH8b9UxRvXDyHQBV08FJOBNglT2D5ZViOKMBr_q4bbAU30DyafmaqbyaALp_BShRDCbjjemh1UVDk-OQsNCe5pRXpv3SI95HTktGasXk7G",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/2s86vU47tl1Y",
         "default": false,
         "source": "anoboy"
       },
       {
         "no": 5,
         "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/5SBS58R7K2VU",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/t5GjC7Chx2C4",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 7,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/Yao8SUV7Ed80",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 8,
-        "server": "anoboy",
         "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/uvWLA6MD381g",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 9,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx2FbLhRcHk5LjzxyK1Rjmj2IxYZyYez49dYe1_jQ3Ccf31q1eYs1AlerTI640ydTPwAdjPhAlrJglR2VB5KGrjMNIfXyyBMWGrYUiVCp4nYgOUTZX0G2G9NcW-KMTz7MB6SuA",
+        "url": "https://www.yourupload.com/embed/uau8pv21pQ26",
         "default": false,
         "source": "anoboy"
       },
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/6d429K50J",
+        "url": "https://player.abyssplayer.com/AtxrPhVI0",
         "default": false,
         "source": "oploverz",
-        "no": 10
+        "no": 6
       },
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/M_YFWoeYn",
+        "url": "https://player.abyssplayer.com/GOaJ_MY5I",
         "default": false,
         "source": "oploverz",
-        "no": 11
+        "no": 7
       },
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/lTnAmm-e0",
+        "url": "https://player.abyssplayer.com/4DL9GjcKH",
         "default": false,
         "source": "oploverz",
-        "no": 12
+        "no": 8
       }
     ],
     "id": 27,
