@@ -1,5 +1,87 @@
 [
   {
+    "nama": "Salvation",
+    "judul": "Salvation (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-salvation-2026-lk21.jpg",
+    "rating": "6.8",
+    "quality": "HD",
+    "durasi": "1j 55m",
+    "genre": [
+      "Drama",
+      "Mystery"
+    ],
+    "sinopsis": "Di sebuah desa terpencil, sebuah klan yang pernah diasingkan kembali, sehingga memicu kembali perselisihan tanah yang telah berlangsung selama puluhan tahun. Dikuasai oleh penglihatan ilahi, Mesut menantang kepemimpinan saudaranya demi menyelamatkan rakyatnya. Akankah jalan baru ini membawa keselamatan atau tragedi?\n\nWorldwide Gross: $173,404\n\nSubtitle: workkeerr\n\nSutradara: Emin Alper\n\nBintang Film: Caner Cindoruk, Berkay Ates, Feyyaz Duman, Naz Goktan, Ozlem Tas\n\nNegara: Turkey, France, Netherlands, Greece, Sweden\n\nVotes: 1.100\n\nRelease: 06 Mar 2026\n\nUpdated: 06 Dec 2026 14:03:02",
+    "slug": "salvation-2026",
+    "source": "https://tv13.lk21official.cc/salvation-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/5EhFt6X4htDEJ0izsfOYMw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/8UlFGmgWEYd3ivi2wQ2PuQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/t6E5uj3t4-up6oa-8wwZgw",
+        "default": false
+      }
+    ],
+    "id": 628,
+    "is_new": true
+  },
+  {
+    "nama": "The Condor Daughter",
+    "judul": "The Condor Daughter (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-condor-daughter-2026-lk21.jpg",
+    "rating": "6.9",
+    "quality": "HD",
+    "durasi": "1j 49m",
+    "genre": [
+      "Drama",
+      "Music"
+    ],
+    "sinopsis": "Clara adalah seorang remaja yang tumbuh besar di sebuah komunitas adat kecil di pegunungan Andes yang tinggi. Ibu angkatnya, seorang bidan yang mengasuhnya sejak bayi, telah mengajarkannya lagu-lagu kuno yang digunakan untuk membimbing para wanita saat melahirkan—melodi-melodi yang diwariskan dari generasi ke generasi, yang diyakini dapat membawa kehidupan baru ke dunia dengan selamat. Namun, meski suaranya meneruskan tradisi ini, impiannya justru tertuju ke tempat lain: ia sangat ingin meninggalkan pegunungan dan menjadi bintang musik folklor di kota besar.\n\nSubtitle: workkeerr\n\nSutradara: Alvaro Olmos\n\nBintang Film: Maria Magdalena Sanizo, Marisol Vallejos Montano, Nely Huayta, Alisson Jimenez, Gregoria Maldonado\n\nNegara: Argentina\n\nVotes: 205\n\nRelease: 02 Jul 2026\n\nUpdated: 06 Dec 2026 14:00:02",
+    "slug": "condor-daughter-2026",
+    "source": "https://tv13.lk21official.cc/condor-daughter-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/I8QBmnuJcNBi497frCZ2Ag",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/crD-xhqZCjUs-Jw9ZFN_6A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/ZY_qcVdU_dBaqlUCGELptw",
+        "default": false
+      }
+    ],
+    "id": 629,
+    "is_new": true
+  },
+  {
     "nama": "The Ballad of Piargy",
     "judul": "The Ballad of Piargy (2022)",
     "tahun": "2022",
@@ -36,8 +118,7 @@
         "default": false
       }
     ],
-    "id": 627,
-    "is_new": true
+    "id": 627
   },
   {
     "nama": "Lost Land",
