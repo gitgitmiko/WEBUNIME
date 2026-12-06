@@ -7270,7 +7270,7 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Zombie-Sagashitemasu-Episode-2-300x169.jpg",
     "rating": "6.7",
     "votes": null,
-    "durasi": "9 eps",
+    "durasi": "23 Menit",
     "episodes_count": 9,
     "genre": [
       "Adventure",
@@ -7784,6 +7784,54 @@
             "default": true,
             "post": "55781",
             "nume": "5"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyvgA5Bocbh4BkYlKeinPHxcxD_ph3DzzTQA3eUFz-DZv2DCDnjuD8zAozeaq6IZ2ElVrH--Pyb9Ki3W33RVaXP9lKlXHJEDIfAcqVKlzeC3gnl5_BGhFoys-vmGpy5y29cyUw",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwbl-tnJV7d5vMzlpbOjcTMXvnxUPus16w_xDkF8JHxijxaSJWI4L35a3htQ7D0V-3vH1VzEhAjQAF5HuAGNZZ-gXVKGKRFzsjP60LN5UO-JZ2n8G8sq2dZR_GvVGGlYYI8Z0Q",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/KUW5rBDqvj32",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/AX1R2uUJU21p",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/BCkd4H683MH2",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 7,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/28qUjmXr7Eni",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -12019,8 +12067,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Kashita-2.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "9 eps",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [],
     "sinopsis": "Anime Kashita Maryoku.",
     "related": [],
@@ -12401,53 +12449,144 @@
             "nume": "5"
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Kashita Maryoku Episode 10",
+        "slug": "kashita-maryoku-episode-10",
+        "source": "https://v2.samehadaku.how/kashita-maryoku-episode-10/",
+        "date": "",
+        "released_at": "2026-12-06T06:03:07.561Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-hd",
+            "label": "VIP HD",
+            "url": "https://icefile.biz.id/embed/7f59edbffd51dfa9e88f76dd4678a7c3/1796499335581",
+            "default": true,
+            "post": "55788",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "vip-x265",
+            "label": "VIP x265",
+            "url": "https://icefile.biz.id/embed/cf756cc2e14f4dd3a535343ff7c57d4e/1796534982727",
+            "default": false,
+            "post": "55788",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxUQ-4sy0Db_TK1Xk-kyup56_Sw-ZXnpgzemF03oRSBB_giGVFehsEwa_CKG5cny-PASYCMd73BONVSNfjTo52cNM5Gq7utBOi342xq2hNS0c4fm7gAxlg2MQqCTW2ELJF2yO0&origin=sameguru2.blogspot.com",
+            "default": false,
+            "post": "55788",
+            "nume": "3"
+          },
+          {
+            "no": 4,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/dhetyWkv8c",
+            "default": false,
+            "post": "55788",
+            "nume": "4"
+          },
+          {
+            "no": 5,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/m44hGKqY#2ezeRM1iIcO__ENugigp1AaqtdVuCKsiOmTPLJkpsHQ",
+            "default": false,
+            "post": "55788",
+            "nume": "5"
+          },
+          {
+            "no": 6,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/KgYDGYrD#MN5aieDj4QhNlnVYxoJnzj8JgKvcTLX9QOAla9KdvW4",
+            "default": false,
+            "post": "55788",
+            "nume": "6"
+          },
+          {
+            "no": 7,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/iowUhbDI#yOQKJ8pJGnLZ1tdCoPedyJk-vpY-vMTtydDXYrBfxZ8",
+            "default": false,
+            "post": "55788",
+            "nume": "7"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
+        "no": 3,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzCT9ZYC4P5QDZg-LFzOxoPXrbH8KWnzYBIQBEQnmZ5PYhseiNmy6oE1P8h3BC60-s8uHhvI4OduyJKJBZxJlO_9L5NEzrBfFAnyT56gaPGBP0TFAzfivYjY2n8CRX8leBchM0&origin=sameguru2.blogspot.com",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxUQ-4sy0Db_TK1Xk-kyup56_Sw-ZXnpgzemF03oRSBB_giGVFehsEwa_CKG5cny-PASYCMd73BONVSNfjTo52cNM5Gq7utBOi342xq2hNS0c4fm7gAxlg2MQqCTW2ELJF2yO0&origin=sameguru2.blogspot.com",
+        "default": false,
+        "post": "55788",
+        "nume": "3"
+      },
+      {
+        "no": 1,
+        "server": "vip-hd",
+        "label": "VIP HD",
+        "url": "https://icefile.biz.id/embed/7f59edbffd51dfa9e88f76dd4678a7c3/1796499335581",
         "default": true,
-        "post": "55636",
+        "post": "55788",
         "nume": "1"
       },
       {
         "no": 2,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/JV5UHGj5VU",
+        "server": "vip-x265",
+        "label": "VIP x265",
+        "url": "https://icefile.biz.id/embed/cf756cc2e14f4dd3a535343ff7c57d4e/1796534982727",
         "default": false,
-        "post": "55636",
+        "post": "55788",
         "nume": "2"
       },
       {
-        "no": 3,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/78QD0CDa#FlOgjtD3-xhSFBNRDSWTC_y8oU_jCnnxb1iOMVsfRWM",
-        "default": false,
-        "post": "55636",
-        "nume": "3"
-      },
-      {
         "no": 4,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/9UV23SKb#Vvxu9ftSSlgF2rT8WxGPvVecf9jrV0dsiWL9WROxZ5E",
+        "server": "vip-streaming",
+        "label": "VIP STREAMING",
+        "url": "https://filedon.co/embed/dhetyWkv8c",
         "default": false,
-        "post": "55636",
+        "post": "55788",
         "nume": "4"
       },
       {
         "no": 5,
         "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/X14kUAKR#7rJXLr2jrzxYaw7k5AuR61jZDGk1Y4ZzfSsa_tKgD94",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/m44hGKqY#2ezeRM1iIcO__ENugigp1AaqtdVuCKsiOmTPLJkpsHQ",
         "default": false,
-        "post": "55636",
+        "post": "55788",
         "nume": "5"
+      },
+      {
+        "no": 6,
+        "server": "mega",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/KgYDGYrD#MN5aieDj4QhNlnVYxoJnzj8JgKvcTLX9QOAla9KdvW4",
+        "default": false,
+        "post": "55788",
+        "nume": "6"
+      },
+      {
+        "no": 7,
+        "server": "mega",
+        "label": "Mega 1080p",
+        "url": "https://mega.nz/embed/iowUhbDI#yOQKJ8pJGnLZ1tdCoPedyJk-vpY-vMTtydDXYrBfxZ8",
+        "default": false,
+        "post": "55788",
+        "nume": "7"
       }
     ],
     "id": 23
@@ -25662,7 +25801,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Vertex%20Force.jpg",
     "rating": "5.9",
     "votes": "",
-    "durasi": "10 eps",
+    "durasi": "23 Menit",
     "episodes_count": 10,
     "genre": [
       "Action",
@@ -26092,7 +26231,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Kashita%20Maryoku%20wa%20Revo%20Barai%20de%20Kyousei%20Choushuu.jpg",
     "rating": "6.2",
     "votes": "",
-    "durasi": "10 eps",
+    "durasi": "22 Menit",
     "episodes_count": 10,
     "genre": [
       "Action",
