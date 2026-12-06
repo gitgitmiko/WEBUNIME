@@ -107380,8 +107380,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/10/film-oh-my-guard-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "13 eps · S.1",
-    "episodes_count": 13,
+    "durasi": "14 eps · S.1",
+    "episodes_count": 14,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -107782,6 +107782,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 14,
+        "title": "Oh! My Guard - Season 1 Episode 14 (2026)",
+        "slug": "oh-my-guard-season-1-episode-14-2026",
+        "source": "https://tv1.nontondrama.vip/oh-my-guard-season-1-episode-14-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/hNrMkjZeW8LcpIJJ8l749g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ylT4KXmMw5RiTtlFlJBnrQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Q7b-C36Wzg_r9e1LKYG3Iw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -107789,21 +107819,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/v0vhf2NjE29oYv2AEfyDLg",
+        "url": "https://videonode.de/iframe3/p2p/hNrMkjZeW8LcpIJJ8l749g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/8gbjzi5KPKdxvaA2DB0MEg",
+        "url": "https://videonode.de/iframe3/cast/ylT4KXmMw5RiTtlFlJBnrQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/IQ-EvHS3BES9KLQ8v8w5Uw",
+        "url": "https://videonode.de/iframe3/hydrax/Q7b-C36Wzg_r9e1LKYG3Iw",
         "default": false
       }
     ],
