@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Girl on Edge",
+    "judul": "Girl on Edge (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-girl-edge-2025-lk21.jpg",
+    "rating": "6.4",
+    "quality": "HD",
+    "durasi": "1j 49m",
+    "genre": [
+      "Drama",
+      "Mystery"
+    ],
+    "sinopsis": "Atlet seluncur indah Jiang berjuang keras untuk menyelamatkan kariernya di bawah pengawasan ketat ibunya sekaligus pelatihnya, Wang. Di arena seluncur, ia menemukan sosok yang sepaham dengannya dalam diri Zhong. Namun, ketika Wang mulai melatih Zhong, ketegangan pun memuncak dan ambisi Jiang berubah menjadi obsesi yang merusak.\n\nWorldwide Gross: $4,017,083\n\nSubtitle: workkeerr\n\nSutradara: Jinghao Zhou\n\nBintang Film: Zhang Zifeng, Ma Yili, Ding Xiangyuan, Li Xiaoqian, Yu Zhile\n\nNegara: China\n\nVotes: 356\n\nRelease: 12 Jul 2025\n\nUpdated: 06 Dec 2026 11:08:02",
+    "slug": "girl-edge-2025",
+    "source": "https://tv13.lk21official.cc/girl-edge-2025",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/yohSukSwZyuiIT5L8H8PQg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/_AM9sZevqlyn44JDV6P5gQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/txD95N5cmdH9LA0R4Be_yA",
+        "default": false
+      }
+    ],
+    "id": 623,
+    "is_new": true
+  },
+  {
     "nama": "Tomb Keeper",
     "judul": "Tomb Keeper (2023)",
     "tahun": "2023",
@@ -37,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 621,
-    "is_new": true
+    "id": 621
   },
   {
     "nama": "Mom, Is That You?!",
@@ -78,8 +118,7 @@
         "default": false
       }
     ],
-    "id": 622,
-    "is_new": true
+    "id": 622
   },
   {
     "nama": "Dragon Hunting Mystery",
