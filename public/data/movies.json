@@ -1,5 +1,45 @@
 [
   {
+    "nama": "Lost Land",
+    "judul": "Lost Land (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-lost-land-2026-lk21.jpg",
+    "rating": "7.2",
+    "quality": "HD",
+    "durasi": "1j 39m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Dengan harapan dapat berkumpul kembali dengan keluarga mereka yang terpisah-pisah, Shafi yang berusia empat tahun dan kakak perempuannya, Somira, yang berusia sembilan tahun, meninggalkan kamp pengungsi Rohingya di Bangladesh untuk menempuh perjalanan berbahaya menuju Malaysia.\n\nBudget: $653,000\nWorldwide Gross: $3,500,000\n\nSubtitle: workkeerr\n\nSutradara: Akio Fujimoto\n\nBintang Film: Muhammad Shofik Rias Uddin, Shomira Rias Uddin\n\nNegara: Japan, France, Malaysia, Germany\n\nVotes: 274\n\nRelease: 22 Apr 2026\n\nUpdated: 06 Dec 2026 12:53:03",
+    "slug": "lost-land-2026",
+    "source": "https://tv13.lk21official.cc/lost-land-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/c4KRjwhlHDkGcBd5C1v_XA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/Co9AHgFMqvo5bNqRaIPf8A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/PPlfa-gRwb0zSFwQtgdZFQ",
+        "default": false
+      }
+    ],
+    "id": 626,
+    "is_new": true
+  },
+  {
     "nama": "Laundry",
     "judul": "Laundry (2026)",
     "tahun": "2026",
@@ -37,8 +77,7 @@
         "default": false
       }
     ],
-    "id": 624,
-    "is_new": true
+    "id": 624
   },
   {
     "nama": "I'm Game",
@@ -80,8 +119,7 @@
         "default": false
       }
     ],
-    "id": 625,
-    "is_new": true
+    "id": 625
   },
   {
     "nama": "Girl on Edge",

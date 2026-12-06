@@ -11736,11 +11736,19 @@
           },
           {
             "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/z1e2FW_t6",
+            "default": false,
+            "source": "oploverz",
+            "no": 7
+          },
+          {
+            "server": "oploverz",
             "label": "Oploverz Abyss 1080p",
             "url": "https://player.abyssplayer.com/xzKKNH166",
             "default": false,
             "source": "oploverz",
-            "no": 7
+            "no": 8
           },
           {
             "server": "oploverz",
@@ -11748,7 +11756,7 @@
             "url": "https://player.abyssplayer.com/PZMvjuuJ0",
             "default": false,
             "source": "oploverz",
-            "no": 8
+            "no": 9
           }
         ]
       }
@@ -11810,11 +11818,19 @@
       },
       {
         "server": "oploverz",
+        "label": "Oploverz Abyss 720p",
+        "url": "https://player.abyssplayer.com/z1e2FW_t6",
+        "default": false,
+        "source": "oploverz",
+        "no": 7
+      },
+      {
+        "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
         "url": "https://player.abyssplayer.com/xzKKNH166",
         "default": false,
         "source": "oploverz",
-        "no": 7
+        "no": 8
       },
       {
         "server": "oploverz",
@@ -11822,7 +11838,7 @@
         "url": "https://player.abyssplayer.com/PZMvjuuJ0",
         "default": false,
         "source": "oploverz",
-        "no": 8
+        "no": 9
       }
     ],
     "id": 21,
@@ -11842,8 +11858,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Screenshot-909.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "7 eps",
-    "episodes_count": 7,
+    "durasi": "8 eps",
+    "episodes_count": 8,
     "genre": [],
     "sinopsis": "Anime Diamond no Ace Act II Season 2 Cour 2.",
     "related": [],
@@ -12235,53 +12251,126 @@
             "nume": "5"
           }
         ]
+      },
+      {
+        "episode": 9,
+        "title": "Diamond no Ace Act II Season 2 Cour 2 Episode 9",
+        "slug": "diamond-no-ace-act-ii-season-2-cour-2-episode-9",
+        "source": "https://v2.samehadaku.how/diamond-no-ace-act-ii-season-2-cour-2-episode-9/",
+        "date": "",
+        "released_at": "2026-12-06T13:03:05.930Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-hd",
+            "label": "VIP HD",
+            "url": "https://icefile.biz.id/embed/8a544a993c8037c90836b0d752693c3b/1796560450297",
+            "default": true,
+            "post": "55805",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dz3FXzQVwB7Rc1XLaBuXYxX_NNBVEolJUBJ_GuhhMeOICgaVy1X3msYYCf8RqYRW68j0ffGVUshs0MW-Em68npfCDEpWlkSejgyDEIEx-4MxnM2RDoZ8sKznP9AlRTz5zMMSA&origin=sameguru2.blogspot.com",
+            "default": false,
+            "post": "55805",
+            "nume": "3"
+          },
+          {
+            "no": 3,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/CecEEwID8O",
+            "default": false,
+            "post": "55805",
+            "nume": "4"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/f1glEJqA#QihhD1gibORCf42FDJxYYBE9kXsmo_nL1fPook6ZQDI",
+            "default": false,
+            "post": "55805",
+            "nume": "5"
+          },
+          {
+            "no": 5,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/e5Y3xZAJ#ve86LUwfkCcNQ1S7_4LCjssuxhcOmrHsGQZM8H4bWj8",
+            "default": false,
+            "post": "55805",
+            "nume": "6"
+          },
+          {
+            "no": 6,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/eohjWKYC#aHS-W-sae8gwRc9DqHSrGOIc4UcuADWBnl2Z94sKvpA",
+            "default": false,
+            "post": "55805",
+            "nume": "7"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
+        "no": 2,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx-WTxU1ZNjd17hE_cJk9tSBegRIJ0UsEdozjRuxE7jV-0oK30WRGjnlh3o3NVPucXe7QRShVSoNVfgq16aZ3fFRsgfv3hNcGixu4FMkJREji2nVd54nnlcukh6OVkB-lO07iE&origin=sameguru2.blogspot.com",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dz3FXzQVwB7Rc1XLaBuXYxX_NNBVEolJUBJ_GuhhMeOICgaVy1X3msYYCf8RqYRW68j0ffGVUshs0MW-Em68npfCDEpWlkSejgyDEIEx-4MxnM2RDoZ8sKznP9AlRTz5zMMSA&origin=sameguru2.blogspot.com",
+        "default": false,
+        "post": "55805",
+        "nume": "3"
+      },
+      {
+        "no": 1,
+        "server": "vip-hd",
+        "label": "VIP HD",
+        "url": "https://icefile.biz.id/embed/8a544a993c8037c90836b0d752693c3b/1796560450297",
         "default": true,
-        "post": "55653",
+        "post": "55805",
         "nume": "1"
       },
       {
-        "no": 2,
+        "no": 3,
         "server": "vip-streaming",
         "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/7kMfOjySHk",
+        "url": "https://filedon.co/embed/CecEEwID8O",
         "default": false,
-        "post": "55653",
-        "nume": "2"
-      },
-      {
-        "no": 3,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/W9xQzaJI#_3XopUS2ByIxJRNv94zPBzhODCP745cgsOLF2klWIHg",
-        "default": false,
-        "post": "55653",
-        "nume": "3"
+        "post": "55805",
+        "nume": "4"
       },
       {
         "no": 4,
         "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/y0hmzajL#NZsxyJtf13lrXqgcAoUlaRrFYv9GNqJL9KikVsZca5I",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/f1glEJqA#QihhD1gibORCf42FDJxYYBE9kXsmo_nL1fPook6ZQDI",
         "default": false,
-        "post": "55653",
-        "nume": "4"
+        "post": "55805",
+        "nume": "5"
       },
       {
         "no": 5,
         "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/Ts4miRwS#D2-MrSNAzg5iDhZfaSyQlaRlg8hFGj_gScTkElMbBa8",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/e5Y3xZAJ#ve86LUwfkCcNQ1S7_4LCjssuxhcOmrHsGQZM8H4bWj8",
         "default": false,
-        "post": "55653",
-        "nume": "5"
+        "post": "55805",
+        "nume": "6"
+      },
+      {
+        "no": 6,
+        "server": "mega",
+        "label": "Mega 1080p",
+        "url": "https://mega.nz/embed/eohjWKYC#aHS-W-sae8gwRc9DqHSrGOIc4UcuADWBnl2Z94sKvpA",
+        "default": false,
+        "post": "55805",
+        "nume": "7"
       }
     ],
     "id": 22,
@@ -1297373,8 +1297462,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/0ae76453-5d9b-4abe-9c41-9b013e199629.jpg",
     "rating": "",
     "votes": "",
-    "durasi": "21 eps",
-    "episodes_count": 21,
+    "durasi": "22 eps",
+    "episodes_count": 22,
     "genre": [
       "Drama",
       "Shounen",
@@ -1298215,13 +1298304,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 22,
+        "title": "Diamond no Ace Season 4: Act II Part 2 Episode 22",
+        "slug": "diamond-no-ace-season-4-act-ii-part-2-episode-22",
+        "source": "https://aku.oploverz.diy/series/diamond-no-ace-season-4-act-ii-part-2/episode/22",
+        "date": "",
+        "released_at": "2026-12-06T12:59:31.493Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/rmtuN0MEb",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/CYUVJCaKo",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/n9z2NuZBD",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/CLzxngqJV",
+        "url": "https://player.abyssplayer.com/rmtuN0MEb",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1298229,7 +1298352,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/lOufbeAaF",
+        "url": "https://player.abyssplayer.com/CYUVJCaKo",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -1298237,7 +1298360,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/r2As-M8Fp",
+        "url": "https://player.abyssplayer.com/n9z2NuZBD",
         "default": false,
         "source": "oploverz",
         "no": 3
