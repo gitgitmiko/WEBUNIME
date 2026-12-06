@@ -11713,20 +11713,27 @@
             "default": false,
             "post": "55799",
             "nume": "7"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/xzKKNH166",
+            "default": false,
+            "source": "oploverz",
+            "no": 7
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/PZMvjuuJ0",
+            "default": false,
+            "source": "oploverz",
+            "no": 8
           }
         ]
       }
     ],
     "players": [
-      {
-        "no": 2,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzmynis1liuY71H67Qb8_OtvZD3i5UMn31OgGDTpilaGUjurlKyrcQ_qNHkXdk7B4otzANF_wpp7jUE7PetaBha7J2HvlVHo0Cf1cQhSLLdkYCEzW3tohOMo4IJ48lF5pnHYM0&origin=sameguru2.blogspot.com",
-        "default": false,
-        "post": "55799",
-        "nume": "3"
-      },
       {
         "no": 1,
         "server": "vip-hd",
@@ -11735,6 +11742,15 @@
         "default": true,
         "post": "55799",
         "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "blogspot",
+        "label": "Blogspot",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzmynis1liuY71H67Qb8_OtvZD3i5UMn31OgGDTpilaGUjurlKyrcQ_qNHkXdk7B4otzANF_wpp7jUE7PetaBha7J2HvlVHo0Cf1cQhSLLdkYCEzW3tohOMo4IJ48lF5pnHYM0&origin=sameguru2.blogspot.com",
+        "default": false,
+        "post": "55799",
+        "nume": "3"
       },
       {
         "no": 3,
@@ -11771,6 +11787,22 @@
         "default": false,
         "post": "55799",
         "nume": "7"
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Abyss 1080p",
+        "url": "https://player.abyssplayer.com/xzKKNH166",
+        "default": false,
+        "source": "oploverz",
+        "no": 7
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Abyss 480p",
+        "url": "https://player.abyssplayer.com/PZMvjuuJ0",
+        "default": false,
+        "source": "oploverz",
+        "no": 8
       }
     ],
     "id": 21,
@@ -12775,7 +12807,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Yozakura-san%20Chi%20no%20Daisakusen%20Season%202%20Part%202.jpg",
     "rating": "7.6",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "24 Menit",
     "episodes_count": 9,
     "genre": [
       "Action",
@@ -13205,7 +13237,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Aoashi%20Season%202.jpg",
     "rating": "8.1",
     "votes": "",
-    "durasi": "10 eps",
+    "durasi": "24 Menit",
     "episodes_count": 10,
     "genre": [
       "Sports",
@@ -799644,7 +799676,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Pokemon%20(2023).jpg",
     "rating": "7.6",
     "votes": "",
-    "durasi": "54 eps",
+    "durasi": "24 Menit",
     "episodes_count": 54,
     "genre": [
       "Action",

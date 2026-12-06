@@ -1,5 +1,89 @@
 [
   {
+    "nama": "Laundry",
+    "judul": "Laundry (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-laundry-2026-lk21.jpg",
+    "rating": "7.6",
+    "quality": "HD",
+    "durasi": "1j 46m",
+    "genre": [
+      "Drama",
+      "Music"
+    ],
+    "sinopsis": "Johannesburg, 1968. Khuthala benci usaha binatu ayahnya dan tidak ingin meneruskan bisnis keluarga itu. Namun, pemerintah apartheid sedang gencar-gencarnya menindak kepemilikan usaha oleh orang kulit hitam. Khuthala dilanda dilema antara mengejar mimpinya sendiri untuk menjadi musisi dan berjuang melawan ketidakadilan yang mengancam bisnis tersebut.\n\nSubtitle: workkeerr\n\nSutradara: Zamo Mkhwanazi\n\nBintang Film: Ntobeko Sishi, Siyabonga Melongisi Shibe, Bukamina Cebekhulu, Zekhethelo Zondi, Tracy September\n\nNegara: South Africa, Switzerland\n\nVotes: 60\n\nRelease: 13 Aug 2026\n\nUpdated: 06 Dec 2026 12:20:03",
+    "slug": "laundry-2026",
+    "source": "https://tv13.lk21official.cc/laundry-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/lbw7O9XZMTs-2RrwXKGabw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/3KdvQtr1M4OPKwrX9Tn3oQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/2pwCQsfE9c9yCozxsR7Psw",
+        "default": false
+      }
+    ],
+    "id": 624,
+    "is_new": true
+  },
+  {
+    "nama": "I'm Game",
+    "judul": "I'm Game (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-im-game-2026-lk21.jpg",
+    "rating": "5.9",
+    "quality": "HD",
+    "durasi": "2j 52m",
+    "genre": [
+      "Fantasy",
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "sinopsis": "I'm Game - Seorang penjudi tak kenal takut yang lebih mengandalkan keberuntungan daripada nyawanya sendiri tiba-tiba terjebak dalam serangkaian peristiwa gila dan tak terduga yang membalikkan seluruh dunianya.\n\nSubtitle: workkeerr\n\nSutradara: Nahas Hidayath\n\nBintang Film: Dulquer Salmaan, Kayadu Lohar, Antony Varghese, Mysskin, Kathir\n\nNegara: India\n\nVotes: 6.003\n\nRelease: 03 Sep 2026\n\nUpdated: 06 Dec 2026 11:58:03",
+    "slug": "im-game-2026",
+    "source": "https://tv13.lk21official.cc/im-game-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/UXsieoqgtM4Y752O1VEvTQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/xjZYeLmbMjgwzZ45gyOvnw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/bppS1jEHMyyE4LofkSMmzg",
+        "default": false
+      }
+    ],
+    "id": 625,
+    "is_new": true
+  },
+  {
     "nama": "Girl on Edge",
     "judul": "Girl on Edge (2025)",
     "tahun": "2025",
@@ -37,8 +121,7 @@
         "default": false
       }
     ],
-    "id": 623,
-    "is_new": true
+    "id": 623
   },
   {
     "nama": "Tomb Keeper",
