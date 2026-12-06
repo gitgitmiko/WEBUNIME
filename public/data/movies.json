@@ -1,5 +1,45 @@
 [
   {
+    "nama": "The Ballad of Piargy",
+    "judul": "The Ballad of Piargy (2022)",
+    "tahun": "2022",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-ballad-piargy-2022-lk21.jpg",
+    "rating": "7",
+    "quality": "HD",
+    "durasi": "1j 42m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Musim Semi 1939. Uskup Banska Bystrica mendapat kabar bahwa Antikristus lahir di desa Piargy, yang beberapa hari sebelumnya tertimbun longsoran salju.\n\nBudget: $1,997,041\n\nSubtitle: workkeerr\n\nSutradara: Ivo Trajkov\n\nBintang Film: Judit Pechacek, Attila Mokos, Lucia Klein Svoboda, Daniel Fischer, Jana Kvantikova\n\nNegara: Czech Republic\n\nVotes: 216\n\nRelease: 22 Sep 2022\n\nUpdated: 06 Dec 2026 13:15:03",
+    "slug": "ballad-piargy-2022",
+    "source": "https://tv13.lk21official.cc/ballad-piargy-2022",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/gH1XF9FGxWJtvY_BNiAlmA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/eeY9jNFubOq_Imjxe5EiXw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/pU6OQlQUGA74nvsFXVi9Mw",
+        "default": false
+      }
+    ],
+    "id": 627,
+    "is_new": true
+  },
+  {
     "nama": "Lost Land",
     "judul": "Lost Land (2026)",
     "tahun": "2026",
@@ -36,8 +76,7 @@
         "default": false
       }
     ],
-    "id": 626,
-    "is_new": true
+    "id": 626
   },
   {
     "nama": "Laundry",
