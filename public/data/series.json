@@ -11881,8 +11881,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-lost10-2026-lk21.jpg",
     "rating": "8.8",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -11981,6 +11981,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Lost10 - Season 1 Episode 4 (2026)",
+        "slug": "lost10-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/lost10-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/5dijt7kOgAKVlTZRkB1dCg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/dvyNeDhaqPLKO3X1LCIy1A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8bA6Um30NpE6gEdjuYvvcg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -11988,21 +12018,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/o3CNfm97U8kTJxFGLULtnQ",
+        "url": "https://videonode.de/iframe3/p2p/5dijt7kOgAKVlTZRkB1dCg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/wA_91kyjqQ2lpiEHXJERtA",
+        "url": "https://videonode.de/iframe3/cast/dvyNeDhaqPLKO3X1LCIy1A",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/97vHVR-aVu3rm95w0NILEQ",
+        "url": "https://videonode.de/iframe3/hydrax/8bA6Um30NpE6gEdjuYvvcg",
         "default": false
       }
     ],
