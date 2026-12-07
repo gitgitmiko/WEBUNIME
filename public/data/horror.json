@@ -5725,28 +5725,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/6830WzzbY1Y2Uow-qr1LZA",
+        "url": "https://videonode.de/iframe3/p2p/teJG5BE0LFiVOHIWBl8bfQ",
         "default": true
       },
       {
         "no": 2,
-        "server": "turbovip",
-        "label": "GANTI PLAYER TURBOVIP",
-        "url": "https://videonode.de/iframe3/turbovip/qonpbAy2rO3hVGgRuUZZFQ",
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/LwbsBeV205IyUJVi3lA8kg",
         "default": false
       },
       {
         "no": 3,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/R57AulEwL2NRgHVTmcY3bQ",
-        "default": false
-      },
-      {
-        "no": 4,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/fs-dehfvTizisdnT_FjY1A",
+        "url": "https://videonode.de/iframe3/hydrax/mPxdg97_yUhJM9U7rS7jow",
         "default": false
       }
     ],

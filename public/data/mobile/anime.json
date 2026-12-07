@@ -23163,8 +23163,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Psyren.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 6,
+    "durasi": "7 eps",
+    "episodes_count": 7,
     "genre": [
       "Action",
       "Romance",
@@ -23467,6 +23467,34 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 7,
+        "title": "Psyren Episode 7",
+        "slug": "psyren-episode-7",
+        "source": "https://v2.samehadaku.how/psyren-episode-7/",
+        "date": "",
+        "released_at": "2026-12-07T16:03:12.546Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/eSYHyJRA#ITsEUGLpqQXcrfp8pRnHPIKCSwP6eZmrMFm0i0s4Ah4",
+            "default": true,
+            "post": "55847",
+            "nume": "5"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/bSYHSaAa#Kcqd4M6y9fjYgIROtqYF2xImFQQD5PP53XG5OJ1tg_M",
+            "default": false,
+            "post": "55847",
+            "nume": "6"
+          }
+        ]
       }
     ],
     "players": [
@@ -23474,18 +23502,18 @@
         "no": 1,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/VItUWQRQ#axFgpuUnaqEgku2kWlKzlID4WYx5bwIYb6qSZQZQPgU",
+        "url": "https://mega.nz/embed/eSYHyJRA#ITsEUGLpqQXcrfp8pRnHPIKCSwP6eZmrMFm0i0s4Ah4",
         "default": true,
-        "post": "55389",
+        "post": "55847",
         "nume": "5"
       },
       {
         "no": 2,
         "server": "mega",
         "label": "Mega 720p",
-        "url": "https://mega.nz/embed/YZEmVJKT#cGG4xYmkmc8ggWGR-cmz3SdNNkYFjfqW-I8xHSzQxYE",
+        "url": "https://mega.nz/embed/bSYHSaAa#Kcqd4M6y9fjYgIROtqYF2xImFQQD5PP53XG5OJ1tg_M",
         "default": false,
-        "post": "55389",
+        "post": "55847",
         "nume": "6"
       }
     ],
