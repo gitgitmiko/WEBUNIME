@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Raakaasa",
+    "judul": "Raakaasa (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-raakaasa-2026-lk21.jpg",
+    "rating": "6.6",
+    "quality": "HD",
+    "durasi": "2j 10m",
+    "genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "sinopsis": "Kembali ke kampung halamannya setelah sepuluh tahun, seorang warga negara India di luar negeri (NRI) yang sedang mengejar cinta tanpa sengaja membangkitkan kegelapan kuno yang telah lama ditakuti oleh desanya. Seiring ancaman yang semakin memuncak, cinta berubah menjadi mematikan dan nyawa pun berada di ujung tanduk.\n\nSubtitle: workkeerr\n\nSutradara: Manasa Sharma\n\nBintang Film: Sangeeth Shobhan, Nayan Sarika, Vennela Kishore, Getup Srinu, Brahmaji\n\nNegara: India\n\nVotes: 4.200\n\nRelease: 03 Apr 2026\n\nUpdated: 07 Dec 2026 19:40:03",
+    "slug": "raakaasa-2026",
+    "source": "https://tv13.lk21official.cc/raakaasa-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/YROkIxzGmAu0LSAtPXX-wQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/aojDKc4e1VNjM9O7H6O-4A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/ZBMMyEJ2mPpH5oSdlnavlw",
+        "default": false
+      }
+    ],
+    "id": 642,
+    "is_new": true
+  },
+  {
     "nama": "Papa",
     "judul": "Papa (2024)",
     "tahun": "2024",
@@ -37,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 639,
-    "is_new": true
+    "id": 639
   },
   {
     "nama": "My Father's Tracks",
@@ -77,8 +117,7 @@
         "default": false
       }
     ],
-    "id": 640,
-    "is_new": true
+    "id": 640
   },
   {
     "nama": "Heartman: Rock and Love",
@@ -118,8 +157,7 @@
         "default": false
       }
     ],
-    "id": 641,
-    "is_new": true
+    "id": 641
   },
   {
     "nama": "Wildwood",
