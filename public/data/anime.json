@@ -1226310,8 +1226310,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/b07f8565-fab8-4b15-9c22-5ca0254c84a9.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "9 eps",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Fantasy",
@@ -1226486,13 +1226486,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Suikoden: The Anime Episode 10",
+        "slug": "suikoden-the-anime-episode-10",
+        "source": "https://aku.oploverz.diy/series/suikoden-the-anime/episode/10",
+        "date": "",
+        "released_at": "2026-12-08T15:30:16.699Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/mMpbcxfXJ",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/NMUrr8fPg",
+        "url": "https://player.abyssplayer.com/mMpbcxfXJ",
         "default": true,
         "source": "oploverz",
         "no": 1
