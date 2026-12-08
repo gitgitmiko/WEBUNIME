@@ -28098,8 +28098,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Gensou%20Suikoden.jpg",
     "rating": "6.8",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Adventure",
@@ -28483,6 +28483,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/j125VstCy7q3",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "title": "Gensou Suikoden Episode 10",
+        "slug": "gensou-suikoden-episode-10",
+        "source": "https://anoboy.at/2026/12/gensou-suikoden-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw3q61YuGrfjZ9VfgCuD8U4GcPc-DyvX3B6trwyeYoczdq7_q6Oiuwf7a9pyEdMDFwIYjovHEEXKiJmx5OcOVc1U2dwnUdHSJq4SIHN0H40sNrgtNNZ_BLXHBYhysXxzgdyGXA",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzlYzeTaMExAxAX7GjilWPCiEAG0XZqBDdnDrp8vZzneFE65ilYXLTFXcgIdIkghJ2NH-6fCLgtg5Hbv_wa4Y854c3o0YI4sIUKkE44us1NvWpiTocCfZE1rvu5e2pcLOvxLiU",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/IsbNvTM7M530",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/C1MjDM7abvys",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/74M8DpkX4YqJ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/0RU58ic2BNS5",
             "default": false,
             "source": "anoboy"
           }
