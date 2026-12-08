@@ -1,6 +1,83 @@
 [
   {
     "type": "series",
+    "nama": "Sacred Jewel",
+    "judul": "Sacred Jewel (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sacred-jewel-2026-lk21.jpg",
+    "rating": "8.0",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "Action",
+      "Adventure"
+    ],
+    "sinopsis": "Pada tahun 1258, saat kekalahan semakin mendekat setelah hampir tiga dekade berperang melawan bangsa Mongol, Kaisar Goryeo memerintahkan agar Permata Suci Avalokitesvara diambil kembali. Sebuah unit elit Yabyeolcho berangkat dari Gangdo untuk mencari harapan terakhir ini, melintasi tanah-tanah yang hancur dan pegunungan Baekdu-daegan sambil menghindari pasukan Mongol. Setibanya di daratan utama, mereka mendapati Goryeo dalam keadaan hancur lebur dan tak lama kemudian dikejar oleh unit paling mematikan milik Mongol.\n\nSutradara: Jung Dae-yoon\n\nBintang Film: Ahn Bo-hyun, Lee Sung-min, Claudia Kim, Ha Yoon-kyung, Yoon Kyun-sang\n\nNegara: South Korea\n\nVotes: 4",
+    "slug": "sacred-jewel-2026",
+    "source": "https://tv1.nontondrama.vip/sacred-jewel-2026",
+    "list_source": "https://tv13.lk21official.cc/sacred-jewel-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Sacred Jewel - Season 1 Episode 1 (2026)",
+        "slug": "sacred-jewel-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/sacred-jewel-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/4GbCyjfwQDjEAA1i01Aklw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/6KU--FomTYpQOj2WN9HsoQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/GxAlbkXmG4ywY5P7hDHUGw",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/4GbCyjfwQDjEAA1i01Aklw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/6KU--FomTYpQOj2WN9HsoQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/GxAlbkXmG4ywY5P7hDHUGw",
+        "default": false
+      }
+    ],
+    "id": 782,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "A Filipino Christmas",
     "judul": "A Filipino Christmas (2026)",
     "tahun": "2026",
