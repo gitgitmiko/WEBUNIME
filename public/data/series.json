@@ -14742,8 +14742,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-melody-love-2026-lk21.jpg",
     "rating": "8.0",
-    "durasi": "19 eps · S.1",
-    "episodes_count": 19,
+    "durasi": "20 eps · S.1",
+    "episodes_count": 20,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -15325,6 +15325,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 20,
+        "title": "The Melody of Love - Season 1 Episode 20 (2026)",
+        "slug": "melody-love-season-1-episode-20-2026",
+        "source": "https://tv1.nontondrama.vip/melody-love-season-1-episode-20-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/pmi9djelFsaP_Qc6IYhwtA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/RPNuT4YhEnsKKenlX5NyrQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/TjVqqvks1QPJDRLwYfuF-A",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -15332,21 +15362,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/q1_GmoWlbSt_Wnep6Vo6uQ",
+        "url": "https://videonode.de/iframe3/p2p/pmi9djelFsaP_Qc6IYhwtA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/sQj1AFrI7aPkx11dKFnF6Q",
+        "url": "https://videonode.de/iframe3/cast/RPNuT4YhEnsKKenlX5NyrQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/qLgHI90_MXESK7oByu7M7g",
+        "url": "https://videonode.de/iframe3/hydrax/TjVqqvks1QPJDRLwYfuF-A",
         "default": false
       }
     ],
