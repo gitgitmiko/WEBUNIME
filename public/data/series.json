@@ -6,8 +6,8 @@
     "tahun": "2022",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/06/film-the-devils-hour-2022-lk21-d21.jpg",
     "rating": "7.6",
-    "durasi": "14 eps · S.3",
-    "episodes_count": 14,
+    "durasi": "15 eps · S.3",
+    "episodes_count": 15,
     "seasons_count": 3,
     "genre": [
       "Drama",
@@ -437,6 +437,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 4,
+        "title": "The Devil's Hour - Season 3 Episode 4 (2022)",
+        "slug": "devils-hour-season-3-episode-4-2022",
+        "source": "https://tv1.nontondrama.vip/devils-hour-season-3-episode-4-2022",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Ud0OszosYVXc-J1ZaUG_8A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/t9VatBy9I9ume0pRJV5Phw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/fItNRXx2V6xrHpNyEoJ0TQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -444,21 +474,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/VBdX483OnNQfik4OxWBArw",
+        "url": "https://videonode.de/iframe3/p2p/Ud0OszosYVXc-J1ZaUG_8A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/7UsdkQG5y9R9TfF0u314IA",
+        "url": "https://videonode.de/iframe3/cast/t9VatBy9I9ume0pRJV5Phw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/oXMEZlm0M6FsKMi7QczMrg",
+        "url": "https://videonode.de/iframe3/hydrax/fItNRXx2V6xrHpNyEoJ0TQ",
         "default": false
       }
     ],
