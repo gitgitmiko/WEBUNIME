@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sacred-jewel-2026-lk21.jpg",
     "rating": "8.0",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -48,6 +48,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Sacred Jewel - Season 1 Episode 2 (2026)",
+        "slug": "sacred-jewel-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/sacred-jewel-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/W2rTtvULjpw5y7LrV5xv3A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/EFaikH70akNld5LVl3rVnw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/PaQQ8skj8SSA2MClJtqxZA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -55,26 +85,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/4GbCyjfwQDjEAA1i01Aklw",
+        "url": "https://videonode.de/iframe3/p2p/W2rTtvULjpw5y7LrV5xv3A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/6KU--FomTYpQOj2WN9HsoQ",
+        "url": "https://videonode.de/iframe3/cast/EFaikH70akNld5LVl3rVnw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/GxAlbkXmG4ywY5P7hDHUGw",
+        "url": "https://videonode.de/iframe3/hydrax/PaQQ8skj8SSA2MClJtqxZA",
         "default": false
       }
     ],
-    "id": 782,
-    "is_new": true
+    "id": 782
   },
   {
     "type": "series",
