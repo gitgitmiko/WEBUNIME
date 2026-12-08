@@ -112,8 +112,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-filipino-christmas-2026-lk21.jpg",
     "rating": "7.5",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -182,6 +182,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "A Filipino Christmas - Season 1 Episode 3 (2026)",
+        "slug": "filipino-christmas-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/filipino-christmas-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/KVsT-AsoElvggG--XvdS0g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/R-ozDYLKda7RjToY_L3auQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/n6wiTED_Axy90QZTxs2AgQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -189,21 +219,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/LPKRPkUF1MTgcEOI694f6Q",
+        "url": "https://videonode.de/iframe3/p2p/KVsT-AsoElvggG--XvdS0g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/zaE50W_pQantSDlyIEAvtQ",
+        "url": "https://videonode.de/iframe3/cast/R-ozDYLKda7RjToY_L3auQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/phU6Oku0G6e3Hy95YeJNJQ",
+        "url": "https://videonode.de/iframe3/hydrax/n6wiTED_Axy90QZTxs2AgQ",
         "default": false
       }
     ],
