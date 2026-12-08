@@ -15888,8 +15888,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Kyouran%20Reijou%20Nia%20Liston.jpg",
     "rating": "7.6",
     "votes": "",
-    "durasi": "25 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Fantasy"
     ],
@@ -16429,70 +16429,71 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Kyouran Reijou Nia Liston Episode 10",
+        "slug": "kyouran-reijou-nia-liston-episode-10",
+        "source": "https://v2.samehadaku.how/kyouran-reijou-nia-liston-episode-10/",
+        "date": "",
+        "released_at": "2026-12-08T15:03:00.794Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwvIiUxenxeUH1BdA4-6y53rIDra58F2kYqjomR68clvSuRmQE78CCVicGLcANOdzpH79DqZgIlKBOASYTXVk4mY6KJURGKmA0KlWXFle1tRuk3TBNDugQ8-ADnbPKh5-qoLQA&origin=sameguru2.blogspot.com",
+            "default": true,
+            "post": "55851",
+            "nume": "3"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/u1oGULTY#CcfBDWDD1NW0lxphT4SlgGB_ax-QJ54UyqkEqOkrjx8",
+            "default": false,
+            "post": "55851",
+            "nume": "5"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/CwJHWTTS#r4B7-Y2rQmImaLvgtWyuznaomB15ZZDaakQ5MdrUhqU",
+            "default": false,
+            "post": "55851",
+            "nume": "7"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 3,
+        "no": 1,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzlkHgjrnhwwkV0lT2JFl57YjNFjUz3uZIBhknc5lFqDZb2rh194I_UWE-Tvjow-4y1kvNeFPguhV-a9YtmbzUZ233FM_ACQsnUwKvLFyznlinoOsCNASiYZtge14c4z3KxkngI&origin=sameguru2.blogspot.com",
-        "default": false,
-        "post": "55392",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwvIiUxenxeUH1BdA4-6y53rIDra58F2kYqjomR68clvSuRmQE78CCVicGLcANOdzpH79DqZgIlKBOASYTXVk4mY6KJURGKmA0KlWXFle1tRuk3TBNDugQ8-ADnbPKh5-qoLQA&origin=sameguru2.blogspot.com",
+        "default": true,
+        "post": "55851",
         "nume": "3"
       },
       {
-        "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://beta.icefile.my.id/embed/MVRBNEduZ3JwVVpNd0FPRnRhdVdidFRWYnYtc3VyMmZo",
-        "default": true,
-        "post": "55392",
-        "nume": "1"
-      },
-      {
         "no": 2,
-        "server": "vip-x265",
-        "label": "VIP x265",
-        "url": "https://beta.icefile.my.id/embed/MUt3R0R2TS1ydW9XRFAzQ3BxMGdHaUtNVWdDVXpMa2J1",
-        "default": false,
-        "post": "55392",
-        "nume": "2"
-      },
-      {
-        "no": 4,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/0vYdSA1mdx",
-        "default": false,
-        "post": "55392",
-        "nume": "4"
-      },
-      {
-        "no": 5,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/ut5xzLSL#PgoadvmwCjafr2uu9ddBVbiVe7QgZkl206Y3YnpPNfk",
+        "url": "https://mega.nz/embed/u1oGULTY#CcfBDWDD1NW0lxphT4SlgGB_ax-QJ54UyqkEqOkrjx8",
         "default": false,
-        "post": "55392",
+        "post": "55851",
         "nume": "5"
       },
       {
-        "no": 6,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/Osp3gYbD#oyA3H_qVtGH17WgEMFyD9FUQ2i3vjj-pmMtTI3N39x0",
-        "default": false,
-        "post": "55392",
-        "nume": "6"
-      },
-      {
-        "no": 7,
+        "no": 3,
         "server": "mega",
         "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/z44jRCzI#pn9SkErXPXEg3WJPBZn2A9aUGYHhnLOcc1jsVLETYB8",
+        "url": "https://mega.nz/embed/CwJHWTTS#r4B7-Y2rQmImaLvgtWyuznaomB15ZZDaakQ5MdrUhqU",
         "default": false,
-        "post": "55392",
+        "post": "55851",
         "nume": "7"
       }
     ],
