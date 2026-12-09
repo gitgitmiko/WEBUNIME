@@ -102876,8 +102876,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/10/film-rules-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "7 eps · S.1",
-    "episodes_count": 7,
+    "durasi": "8 eps · S.1",
+    "episodes_count": 8,
     "seasons_count": 1,
     "genre": [
       "Short"
@@ -103096,6 +103096,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 8,
+        "title": "The Rules - Season 1 Episode 8 (2026)",
+        "slug": "rules-season-1-episode-8-2026",
+        "source": "https://tv1.nontondrama.vip/rules-season-1-episode-8-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/9mJuiFcxc2i09xAV2SG_tA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/H8XTZia_78YHU22xUSjqhw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/mXMuCF1jYH4yZ0vwmvYNfQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -103103,21 +103133,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/vHwnAtaHYTjvQCQAFu2Lug",
+        "url": "https://videonode.de/iframe3/p2p/9mJuiFcxc2i09xAV2SG_tA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/fI46VRHPjfZ8JDyWAfNHHw",
+        "url": "https://videonode.de/iframe3/cast/H8XTZia_78YHU22xUSjqhw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/u1EMSStpEo_CwGEViVHAEg",
+        "url": "https://videonode.de/iframe3/hydrax/mXMuCF1jYH4yZ0vwmvYNfQ",
         "default": false
       }
     ],
