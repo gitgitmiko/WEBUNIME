@@ -30114,7 +30114,7 @@
     "rating": "7.52",
     "votes": null,
     "durasi": "24 Menit",
-    "episodes_count": 11,
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Adventure",
@@ -30773,6 +30773,24 @@
             "default": false,
             "source": "oploverz",
             "no": 7
+          }
+        ]
+      },
+      {
+        "episode": 11,
+        "title": "Tensei shitara Ken deshita S2 Episode 11",
+        "slug": "tensei-shitara-ken-deshita-s2-episode-11",
+        "source": "https://aku.oploverz.diy/series/tensei-shitara-ken-deshita-s2/episode/11",
+        "date": "",
+        "released_at": "2026-12-09T16:25:33.545Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/A4_O1YUwN",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
           }
         ]
       },
