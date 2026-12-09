@@ -1388,8 +1388,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/image-4-1-300x169.jpg",
     "rating": "7.8",
     "votes": null,
-    "durasi": "24 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Mystery",
       "Comedy",
@@ -2002,6 +2002,63 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Tantei wa Mou, Shindeiru S2 Episode 10",
+        "slug": "tantei-wa-mou-shindeiru-s2-episode-10",
+        "source": "https://anoboy.at/2026/12/tantei-wa-mou-shindeiru-season-2-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxkKJgJMd7odX_Pc80YHq8fgOtAHH36xzGYJ8jx-pnxEXUFzhvLDywaQSsPfHzNA_wlYVqzOBTYw-JE37cWoF-kF7lvpimeo_9fkuI4va-sfEDE9Il1tZHPhoF7XZwFUey3Ayc",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzb5Eyz74nJYb9DqkPnw2xMrfYmMYD7lSL0uappyRfLKnle3o-BGZ8wBVcpXLKYhdhC23DBusJ2PWFK9kuVqlz1PHBU1Nc5Muo6jOQBoRmVE-VgxbZcJccANCFilpbtxxUARks",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/NJXE1gex8k7X",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/bW4Dj8tmDywH",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/05skSCEUEiEF",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/2cKk22kFje20",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
       }
     ],
     "players": [
@@ -2081,7 +2138,7 @@
     "rating": "7.3",
     "votes": null,
     "durasi": "24 Menit",
-    "episodes_count": 9,
+    "episodes_count": 10,
     "genre": [
       "Adventure",
       "Comedy",
@@ -2876,80 +2933,66 @@
             "no": 9
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Sasaki to Pii-chan Season 2 Episode 10",
+        "slug": "sasaki-to-pii-chan-season-2-episode-10",
+        "source": "https://aku.oploverz.diy/series/sasaki-to-pii-chan-s2/episode/10",
+        "date": "",
+        "released_at": "2026-12-09T14:32:24.134Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 720p",
+            "url": "https://player.abyssplayer.com/cXNYNbA08",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 1080p",
+            "url": "https://player.abyssplayer.com/MPvCTkh5_",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss 480p",
+            "url": "https://player.abyssplayer.com/uQ12KPeVL",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzpfdxyh6g0zQyMu4EJpv01KFSF7kyrtR2G7s5adhOFKYaEwIupokeM8JupThJRxIsd3Xau4EBXuW1bU4dLIPE2WFZZfWJBSeA8cHyUJBY2kd5_KSteOepLMp6kV33Nod6l7kk",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwQq_vW36xCtO7ike-nBkazdvNHFZxzJbOh1VO-_WUXvM5BS2HBrIiiNr0ERsiVoh34lASbkG2FsUPlmctwYJsSDcksHvTovSYsEwQGJgepqOIicuMAKR0ZNq_ZOXziVQgbPifE",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/Jt3W121B1iyp",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/uVq8V81rOPn4",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/u70I2N2N8k2Y",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/tIWPq74PK5nw",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/xkkTvq4M_",
-        "default": false,
+        "url": "https://player.abyssplayer.com/cXNYNbA08",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       },
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/baBGEksOg",
+        "url": "https://player.abyssplayer.com/MPvCTkh5_",
         "default": false,
         "source": "oploverz",
-        "no": 8
+        "no": 2
       },
       {
         "server": "oploverz",
         "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/JNSwp4Zl2",
+        "url": "https://player.abyssplayer.com/uQ12KPeVL",
         "default": false,
         "source": "oploverz",
-        "no": 9
+        "no": 3
       }
     ],
     "id": 7,
