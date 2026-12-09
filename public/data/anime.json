@@ -144930,8 +144930,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/07/158138.jpg",
     "rating": "6.57",
     "votes": 193,
-    "durasi": "21 eps",
-    "episodes_count": 21,
+    "durasi": "22 eps",
+    "episodes_count": 22,
     "genre": [
       "Action",
       "Adventure",
@@ -146138,17 +146138,90 @@
             "nume": "1"
           }
         ]
+      },
+      {
+        "episode": 23,
+        "title": "Sora wa Akai Kawa no Hotori Episode 23",
+        "slug": "sora-wa-akai-kawa-no-hotori-episode-23",
+        "source": "https://v2.samehadaku.how/sora-wa-akai-kawa-no-hotori-episode-23/",
+        "date": "",
+        "released_at": "2026-12-09T02:03:17.100Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/tklFpOTwL9",
+            "default": true,
+            "post": "55862",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/UUYAHQZK#waZuypjLAcIabqie8IWgvUHxqbedcVUUUyKBCA__rpo",
+            "default": false,
+            "post": "55862",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/ZdAlAaAK#K5FcFdBczTkhKQenye_YoMqBpHsq-G-wh5AnNrT9VQk",
+            "default": false,
+            "post": "55862",
+            "nume": "3"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/wUgwnDpA#K8iHsUl4_5o4Y3mM54AScRPsKL2uAo_0FaaESitObAc",
+            "default": false,
+            "post": "55862",
+            "nume": "4"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
+        "server": "vip-streaming",
+        "label": "VIP STREAMING",
+        "url": "https://filedon.co/embed/tklFpOTwL9",
+        "default": true,
+        "post": "55862",
+        "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "mega",
+        "label": "Mega 480p",
+        "url": "https://mega.nz/embed/UUYAHQZK#waZuypjLAcIabqie8IWgvUHxqbedcVUUUyKBCA__rpo",
+        "default": false,
+        "post": "55862",
+        "nume": "2"
+      },
+      {
+        "no": 3,
         "server": "mega",
         "label": "Mega 720p",
-        "url": "https://mega.nz/embed/MU4DVIiZ#TSWHpWnWc4nHdmnj1a8fjRVOx5oK8jJzHtt2nD2jaoM",
-        "default": true,
-        "post": "55695",
-        "nume": "1"
+        "url": "https://mega.nz/embed/ZdAlAaAK#K5FcFdBczTkhKQenye_YoMqBpHsq-G-wh5AnNrT9VQk",
+        "default": false,
+        "post": "55862",
+        "nume": "3"
+      },
+      {
+        "no": 4,
+        "server": "mega",
+        "label": "Mega 1080p",
+        "url": "https://mega.nz/embed/wUgwnDpA#K8iHsUl4_5o4Y3mM54AScRPsKL2uAo_0FaaESitObAc",
+        "default": false,
+        "post": "55862",
+        "nume": "4"
       }
     ],
     "id": 125,

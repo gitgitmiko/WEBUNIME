@@ -131,8 +131,7 @@
         "default": false
       }
     ],
-    "id": 787,
-    "is_new": true
+    "id": 787
   },
   {
     "type": "series",
@@ -1206,8 +1205,8 @@
     "tahun": "2023",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/05/film-love-village-2023-lk21-d21.jpg",
     "rating": "7.0",
-    "durasi": "39 eps · S.3",
-    "episodes_count": 39,
+    "durasi": "41 eps · S.3",
+    "episodes_count": 41,
     "seasons_count": 2,
     "genre": [
       "Romance",
@@ -2296,6 +2295,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 2,
+        "title": "Love Village - Season 3 Episode 2 (2023)",
+        "slug": "love-village-season-3-episode-2-2023",
+        "source": "https://tv1.nontondrama.vip/love-village-season-3-episode-2-2023",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/bwtUdzYIKBKfKrQ1ovNXhA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/fxFoT9neGRIhDfhvcZEj_w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/2alNzk8UBNCV6kv2-4bsjw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episode": 3,
+        "title": "Love Village - Season 3 Episode 3 (2023)",
+        "slug": "love-village-season-3-episode-3-2023",
+        "source": "https://tv1.nontondrama.vip/love-village-season-3-episode-3-2023",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Y7PyG2mdrZ7TpvEXCsnXNg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/9DsuM2AIWmUsNdTzTpNmjw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/tgAZ3OedpwRgj5ZUS4G1zA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -2303,21 +2362,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/z_4J3AGOPJIdG4wKDPMRbw",
+        "url": "https://videonode.de/iframe3/p2p/Y7PyG2mdrZ7TpvEXCsnXNg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/Tq1MmXZep5OImTB4huLhWg",
+        "url": "https://videonode.de/iframe3/cast/9DsuM2AIWmUsNdTzTpNmjw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/EZu4VmxI1h7NMN0lfWWVew",
+        "url": "https://videonode.de/iframe3/hydrax/tgAZ3OedpwRgj5ZUS4G1zA",
         "default": false
       }
     ],
