@@ -1,6 +1,141 @@
 [
   {
     "type": "series",
+    "nama": "Alice",
+    "judul": "Alice (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-alice-2026-lk21.jpg",
+    "rating": "7.0",
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Dari era Belle Epoque di Paris hingga New York dan Hollywood pada masa awalnya, ikuti perjalanan luar biasa seorang seniman visioner yang menentang konvensi dan ekspektasi sebagai pembuat film, pengusaha, istri, dan ibu. Kisah cintanya, perjuangannya, serta upayanya yang tak kenal lelah untuk meraih pengakuan terungkap di tengah kelahiran sinema modern.\n\nSutradara: Claire Lemarechal, Tim Loane\n\nBintang Film: Berenice Bejo, Thibaut Evrard, Oscar Lesage, Irene Jacob, Yannick Choirat\n\nNegara: France, Belgium, Canada\n\nVotes: 19",
+    "slug": "alice-2026",
+    "source": "https://tv1.nontondrama.vip/alice-2026",
+    "list_source": "https://tv13.lk21official.cc/alice-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Alice - Season 1 Episode 1 (2026)",
+        "slug": "alice-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/alice-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/BEJUyC2an6rMS4XyG9pb1A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/vghGBhDM1RdlE-o1tPoZdA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Fm_JnEfo-h6PBg4VU-OF2g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Alice - Season 1 Episode 2 (2026)",
+        "slug": "alice-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/alice-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ANBiMvWibQ6VMtJtlfhzlw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Qz8qx9m2f5WFhKuKWsrgDw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/6wg_hZiXd2cDHHZ9v8xWRA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Alice - Season 1 Episode 3 (2026)",
+        "slug": "alice-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/alice-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/OLZX0VIfSvvTZasTEcDQ2Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/G9h3OSBvfXoJYbrmsLfQbw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/UcXMf5HuGLWdrwJMam-aQw",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/OLZX0VIfSvvTZasTEcDQ2Q",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/G9h3OSBvfXoJYbrmsLfQbw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/UcXMf5HuGLWdrwJMam-aQw",
+        "default": false
+      }
+    ],
+    "id": 787,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Art Detectives",
     "judul": "Art Detectives (2025)",
     "tahun": "2025",
@@ -1071,8 +1206,8 @@
     "tahun": "2023",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/05/film-love-village-2023-lk21-d21.jpg",
     "rating": "7.0",
-    "durasi": "38 eps · S.2",
-    "episodes_count": 38,
+    "durasi": "39 eps · S.3",
+    "episodes_count": 39,
     "seasons_count": 2,
     "genre": [
       "Romance",
@@ -2131,6 +2266,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 1,
+        "title": "Love Village - Season 3 Episode 1 (2023)",
+        "slug": "love-village-season-3-episode-1-2023",
+        "source": "https://tv1.nontondrama.vip/love-village-season-3-episode-1-2023",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/z_4J3AGOPJIdG4wKDPMRbw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Tq1MmXZep5OImTB4huLhWg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/EZu4VmxI1h7NMN0lfWWVew",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -2138,21 +2303,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/KfBqa6WRNf-MOE2hW2uQVA",
+        "url": "https://videonode.de/iframe3/p2p/z_4J3AGOPJIdG4wKDPMRbw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/E9yxxeWvo4LrFGTB7Dh5Yw",
+        "url": "https://videonode.de/iframe3/cast/Tq1MmXZep5OImTB4huLhWg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/r-12iycp4hKKwlshDZ3Vqw",
+        "url": "https://videonode.de/iframe3/hydrax/EZu4VmxI1h7NMN0lfWWVew",
         "default": false
       }
     ],
