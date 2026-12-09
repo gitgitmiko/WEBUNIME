@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-good-boss-2026-lk21.jpg",
     "rating": "6.2",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -77,6 +77,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "The Good Boss - Season 1 Episode 3 (2026)",
+        "slug": "good-boss-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/good-boss-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ZKdE9A1W0jrIyWiraFcsXg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/udejTALj4lqgktO6T8RCIQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/qsEcs8trI_tSpg42qziPEg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "The Good Boss - Season 1 Episode 4 (2026)",
+        "slug": "good-boss-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/good-boss-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/1M9hBOckoy0N6fvpDgoDGQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/F_1LvR9YfhnKatKgfQyTHg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/j7ssllXB3t1ZBnyvUyZuOA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -84,21 +144,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/D37eR9BhEf56zll1B0sQsg",
+        "url": "https://videonode.de/iframe3/p2p/1M9hBOckoy0N6fvpDgoDGQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/jZIz6VS6qg2HJHfqq2uEjQ",
+        "url": "https://videonode.de/iframe3/cast/F_1LvR9YfhnKatKgfQyTHg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/CrrTICVLAh9vzVBup9T2oQ",
+        "url": "https://videonode.de/iframe3/hydrax/j7ssllXB3t1ZBnyvUyZuOA",
         "default": false
       }
     ],

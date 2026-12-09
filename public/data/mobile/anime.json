@@ -3155,7 +3155,7 @@
     "rating": "6.8",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 9,
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Fantasy",
@@ -3834,64 +3834,34 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Kikansha no Mahou wa Tokubetsu desu Season 2 Episode 10",
+        "slug": "kikansha-no-mahou-wa-tokubetsu-desu-season-2-episode-10",
+        "source": "https://aku.oploverz.diy/series/kikansha-no-mahou-wa-tokubetsu-desu-s2/episode/10",
+        "date": "",
+        "released_at": "2026-12-09T18:13:50.701Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Abyss",
+            "url": "https://player.abyssplayer.com/MRcOK0xYt",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxFcNb5ph0X32FMBhPnL8qLALOapvx6CIxJlvm-MBw_SQee4kHN4YKFGYQPxrfkCCXXQI0y8NZBS-YpIvueHeAG78ufn1YVd_glDlYZ3bml5djElDEGHmnNCO5eXaJt0cE0BpVn",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxn7GUbOoqtvTU3k7T0OSiBWSzG2n35jEaNS0ObDEikNHtHXVOmDDGeNEIJgiOXc1gE40JgdMwP6UHP-nJpJrjnM-lq3zPcqIf7cN0y-JWLIBq-f1ozA_xdda68cETYVkj_0l0",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/s4QNynKwldyx",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/85872O8svwAK",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/4a6yqyYfcO2M",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/U27GcdYJjw56",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/onx7I0GEE",
-        "default": false,
+        "url": "https://player.abyssplayer.com/MRcOK0xYt",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 8,
@@ -19201,7 +19171,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Magic%20Knight%20Rayearth%20(2026).jpg",
     "rating": "7.3",
     "votes": "",
-    "durasi": "10 eps",
+    "durasi": "23 Menit",
     "episodes_count": 10,
     "genre": [
       "Adventure",
@@ -19669,6 +19639,14 @@
             "url": "https://www.yourupload.com/embed/8go115g8tU5q",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzz6vxcWbuXb15XNQR-jtddq9klAFIY5rBWyC0wpXB7VaDJjQWa7M4-fStuHTT7--I0yTo12axj-M3rycnEfyotSF8i6A9rh1DYQldLNxtopzMXXgVh6hC-ZCWEl7SsIfWYE9mM",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -19705,8 +19683,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Juuou%20Mujin%20Dandivine.jpg",
     "rating": "5.6",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Mecha"
     ],
@@ -20128,6 +20106,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/bd4d80j42yF7",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "title": "Juuou Mujin Dandivine Episode 10",
+        "slug": "juuou-mujin-dandivine-episode-10",
+        "source": "https://anoboy.at/2026/12/juuou-mujin-dandivine-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwBLZJw4tnmNgSWHaRKIQtpQwFGfnkyXehp_De9FYBhtOKRlz8GSbZAF0T6jjIDjc6IQvAlNNrvycxKMOdVOI7k2qjTPAGdRTwr-eRXI6Kkby0IkplcPJG1qa6lOkNKzX5MeVE",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dz4GaFn4MV2uOx__HO-ftFYhgHiOnhQzu-v_vhLTg2i4QpzCoP73H-WY1ra8Lk3DXcIIka8_PHwDcY6P81qfrtZB-V8bqe3lK7PVl4gq_tCkww4QjkujkKev59beuMFN1gieWQ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/W42N47ar6kcc",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/DJ1nbA5o735T",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/mpNO2WfW562J",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/40D4pYFyJBbD",
             "default": false,
             "source": "anoboy"
           }
@@ -30929,12 +30964,20 @@
             "source": "anoboy"
           },
           {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxmFlAKtnOk3gmnzOHEXmNSIy-oNw6RsXB-poIPixLAmK9p6EIeVqUKaf_6LNffmJKosGVghY6hasF8yV_AWr0hlKGAWdyFVa0BznmaFWlklid7hCEDfY7htBeAX1zPGW6ioww",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Abyss",
             "url": "https://player.abyssplayer.com/A4_O1YUwN",
             "default": false,
             "source": "oploverz",
-            "no": 6
+            "no": 7
           }
         ]
       },
