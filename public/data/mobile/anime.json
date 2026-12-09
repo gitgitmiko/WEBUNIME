@@ -3844,24 +3844,120 @@
         "released_at": "2026-12-09T18:13:50.701Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzBwaKe115VS2RQNh3pnmUM7ttnl7r14_ohoNm1s668zGUQ8d5k9VlBTlNmVG8L9ufgWBRoSpkcQ7_PiWd8HnaP2riUvwJgFNyBKYTdetQ7bzDoXt2yXGsDpNJUIAt4DPCzJ2TI",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzmdDASbd0W9tTXkQsNP8PU9vVx5o0ys2TfmDx5bwZCPyOKas4UBxkZGPwTOJ1MYw8lQiMOEkCQQDTUXFu5_xw7FWNgh2ZEG9lFF1wEkryjv3xqJrTWIUFi4EZGPWiuuTJKLIU",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/hOK1wkW86222",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/300ewU1WmR1M",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/DN7AS5rpY52S",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/CSy5tIhfypDb",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Abyss",
             "url": "https://player.abyssplayer.com/MRcOK0xYt",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzBwaKe115VS2RQNh3pnmUM7ttnl7r14_ohoNm1s668zGUQ8d5k9VlBTlNmVG8L9ufgWBRoSpkcQ7_PiWd8HnaP2riUvwJgFNyBKYTdetQ7bzDoXt2yXGsDpNJUIAt4DPCzJ2TI",
+        "default": true,
+        "source": "anoboy"
+      },
+      {
+        "no": 2,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzmdDASbd0W9tTXkQsNP8PU9vVx5o0ys2TfmDx5bwZCPyOKas4UBxkZGPwTOJ1MYw8lQiMOEkCQQDTUXFu5_xw7FWNgh2ZEG9lFF1wEkryjv3xqJrTWIUFi4EZGPWiuuTJKLIU",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/hOK1wkW86222",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/300ewU1WmR1M",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/DN7AS5rpY52S",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/CSy5tIhfypDb",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Abyss",
         "url": "https://player.abyssplayer.com/MRcOK0xYt",
-        "default": true,
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 7
       }
     ],
     "id": 8,
@@ -19683,7 +19779,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Juuou%20Mujin%20Dandivine.jpg",
     "rating": "5.6",
     "votes": "",
-    "durasi": "10 eps",
+    "durasi": "23 Menit",
     "episodes_count": 10,
     "genre": [
       "Mecha"
