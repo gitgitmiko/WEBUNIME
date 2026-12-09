@@ -54992,8 +54992,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-countess-monte-cristo-2026-lk21.jpg",
     "rating": "4.4",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "7 eps · S.1",
+    "episodes_count": 7,
     "seasons_count": 1,
     "genre": [
       "Action",
@@ -55186,6 +55186,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "The Countess of Monte Cristo - Season 1 Episode 7 (2026)",
+        "slug": "countess-monte-cristo-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/countess-monte-cristo-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/F9B6W-pR4PZRlgw85aSS5Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/RyezPnOeD2tqYffkopdeGg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/DfTs7zyuoxyLBGBYo7pBNw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -55193,21 +55223,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/9yUQAnIWpkB51SJtYBda4Q",
+        "url": "https://videonode.de/iframe3/p2p/F9B6W-pR4PZRlgw85aSS5Q",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/8LJM8ZBserlye0JKF26_ig",
+        "url": "https://videonode.de/iframe3/cast/RyezPnOeD2tqYffkopdeGg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/E0A-vB6s1r4UlPgBcXeg2Q",
+        "url": "https://videonode.de/iframe3/hydrax/DfTs7zyuoxyLBGBYo7pBNw",
         "default": false
       }
     ],
