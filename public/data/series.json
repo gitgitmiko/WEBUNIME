@@ -77550,8 +77550,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-scarlet-heart-ullavee-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "10 eps · S.1",
-    "episodes_count": 10,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -77863,6 +77863,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "Scarlet Heart Ullavee - Season 1 Episode 11 (2026)",
+        "slug": "scarlet-heart-ullavee-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/scarlet-heart-ullavee-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/pYcGSJaPCYDwU6BXEiJO5g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/bdcgFmHZa7JVW5Lu4UMCdA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/3yI_lNuSN1TmEvx5clSrbw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -77870,21 +77900,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/g5bSbugfHbBnp1x92Ika5A",
+        "url": "https://videonode.de/iframe3/p2p/pYcGSJaPCYDwU6BXEiJO5g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/rX_jVisZrTb6vVME1iJw7Q",
+        "url": "https://videonode.de/iframe3/cast/bdcgFmHZa7JVW5Lu4UMCdA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/iZ_mjVSn8DFMtqhtEqXPAw",
+        "url": "https://videonode.de/iframe3/hydrax/3yI_lNuSN1TmEvx5clSrbw",
         "default": false
       }
     ],
