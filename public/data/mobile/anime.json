@@ -19201,8 +19201,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Magic%20Knight%20Rayearth%20(2026).jpg",
     "rating": "7.3",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Adventure",
       "Fantasy",
@@ -19618,6 +19618,55 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/HiM7J0xdRvOv",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "title": "Magic Knight Rayearth (2026) Episode 10",
+        "slug": "magic-knight-rayearth-2026-episode-10",
+        "source": "https://anoboy.at/2026/12/magic-knight-rayearth-2026-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw9hyrrYGcBL-hskQPGNaVn0MQS5Ktfx1JgWyL2kY51jg12N1GJIAw5vzkcg2-59To8Qq59aomev4bNmwUnkE8ZX4wValn4Y9ANbHC3Ti4ku7Lq4KONNSm-2XbUWG-8dkUMP3A",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/TBcyNlMEqqpY",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/0y5a6Q2Uvs32",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/0ank2kv0h48Y",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/8go115g8tU5q",
             "default": false,
             "source": "anoboy"
           }
@@ -30840,12 +30889,52 @@
         "released_at": "2026-12-09T16:25:33.545Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyMsu97Nw51XjSQaV_-d-WcO3VtGPrm000NG50huYCNhHXVyRaQXkhYAIb4doavCSQLY_gfttfDihQvbLzDrobT1Nj_KUC4DTGwehtbZ0IunmWjyTQhadjwI5GppszDzZkC4XvI",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/LSNe0B783Im5",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/LPRHKhNpI5sV",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/iP4Fl0XOXDo7",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/nqQS0c5UGm43",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Abyss",
             "url": "https://player.abyssplayer.com/A4_O1YUwN",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 6
           }
         ]
       },
@@ -30878,8 +30967,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/Shin-Tennis-no-Oujisama-Kesshou-Member-Ketteisen.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "10 eps",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "School",
       "Shounen",
@@ -31314,6 +31403,43 @@
             "nume": "4"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen Episode 11",
+        "slug": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen-episode-11",
+        "source": "https://v2.samehadaku.how/shin-tennis-no-oujisama-kesshou-member-ketteisen-episode-11/",
+        "date": "",
+        "released_at": "2026-12-09T17:32:39.590Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzKZqFJOIfvx2UtkUwOJ8lfohlOqy2p8O48Y7nj6IPxZoZA8Jqi8m-Dg2IdNc81q-7tFuMnolf0b8JwsdHwQ7oIYrYkCJZ-YwpfwzMudNiRixNhQmwcib7ukLsabLYxoniCVfGI",
+            "default": true,
+            "post": "55880",
+            "nume": "3"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/6DgRGL7B#BPez7q53i_b8FVQuXIHDgSWPWZo3USnEn2cXlREZsI0",
+            "default": false,
+            "post": "55880",
+            "nume": "5"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/fSoGCDSC#lr56DyU6TcpFn7ya14y397YJdH3EEb96v3EA-6QFItw",
+            "default": false,
+            "post": "55880",
+            "nume": "6"
+          }
+        ]
       }
     ],
     "players": [
@@ -31321,28 +31447,28 @@
         "no": 1,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwCz1FUti0OQHHyD-c5bVrVHociCz25ocQbifv2rvpslilm8NMqbHLrP8mQv0Fw_ncMW7Gt834zWWk1kY9w5JnuuFeizYvWZeC6837fCXkZkzg100gsNDaAIR3dcX_4uWNXhB2_",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzKZqFJOIfvx2UtkUwOJ8lfohlOqy2p8O48Y7nj6IPxZoZA8Jqi8m-Dg2IdNc81q-7tFuMnolf0b8JwsdHwQ7oIYrYkCJZ-YwpfwzMudNiRixNhQmwcib7ukLsabLYxoniCVfGI",
         "default": true,
-        "post": "55719",
-        "nume": "1"
+        "post": "55880",
+        "nume": "3"
       },
       {
         "no": 2,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/U2ZCjJ5J#bmMe8CPAai0o3AfWyFePg0Q3KTdqQXq_MAhvs8xsvSg",
+        "url": "https://mega.nz/embed/6DgRGL7B#BPez7q53i_b8FVQuXIHDgSWPWZo3USnEn2cXlREZsI0",
         "default": false,
-        "post": "55719",
-        "nume": "3"
+        "post": "55880",
+        "nume": "5"
       },
       {
         "no": 3,
         "server": "mega",
         "label": "Mega 720p",
-        "url": "https://mega.nz/embed/pmY2QJbL#Vl0wpg4uHO9BvfkdS9GPHoP9w5m-R-FF5nTP8gEjyXw",
+        "url": "https://mega.nz/embed/fSoGCDSC#lr56DyU6TcpFn7ya14y397YJdH3EEb96v3EA-6QFItw",
         "default": false,
-        "post": "55719",
-        "nume": "4"
+        "post": "55880",
+        "nume": "6"
       }
     ],
     "id": 57,

@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-good-boss-2026-lk21.jpg",
     "rating": "6.2",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -47,6 +47,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "The Good Boss - Season 1 Episode 2 (2026)",
+        "slug": "good-boss-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/good-boss-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/D37eR9BhEf56zll1B0sQsg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/jZIz6VS6qg2HJHfqq2uEjQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/CrrTICVLAh9vzVBup9T2oQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -54,26 +84,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/LFJ3ekB8KChIS9obZkRQyw",
+        "url": "https://videonode.de/iframe3/p2p/D37eR9BhEf56zll1B0sQsg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/rZxU9ywLZbGl_t6hy2rKZQ",
+        "url": "https://videonode.de/iframe3/cast/jZIz6VS6qg2HJHfqq2uEjQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/_mEc7UuOOJg7VjBSwwzPaA",
+        "url": "https://videonode.de/iframe3/hydrax/CrrTICVLAh9vzVBup9T2oQ",
         "default": false
       }
     ],
-    "id": 790,
-    "is_new": true
+    "id": 790
   },
   {
     "type": "series",
