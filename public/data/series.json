@@ -6,8 +6,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-just-makeup-2025-lk21.jpg",
     "rating": "0.0",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Reality-TV"
@@ -46,6 +46,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "JUST MAKEUP - Season 1 Episode 2 (2025)",
+        "slug": "just-makeup-season-1-episode-2-2025",
+        "source": "https://tv1.nontondrama.vip/just-makeup-season-1-episode-2-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/A4_UOYLMZUIFoEG3quvsMQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/EGZBB7Oaomq0LSTxYaO0cA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8jsxw8fllWin8T47W-LbiQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "JUST MAKEUP - Season 1 Episode 3 (2025)",
+        "slug": "just-makeup-season-1-episode-3-2025",
+        "source": "https://tv1.nontondrama.vip/just-makeup-season-1-episode-3-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ZAoxflFAJGFl8OZVavvxGQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/HcZtkBjJADMhXQ8kc1kyYA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/lDjOFU6_VP6HiA2lJjgqww",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -53,26 +113,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/x94InRFIRKaLklfp--r7Cw",
+        "url": "https://videonode.de/iframe3/p2p/ZAoxflFAJGFl8OZVavvxGQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/fB8PLeQjXo2jsCGA_RCUvA",
+        "url": "https://videonode.de/iframe3/cast/HcZtkBjJADMhXQ8kc1kyYA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/UBVMvjIZp6-pRaMv-SkqcA",
+        "url": "https://videonode.de/iframe3/hydrax/lDjOFU6_VP6HiA2lJjgqww",
         "default": false
       }
     ],
-    "id": 796,
-    "is_new": true
+    "id": 796
   },
   {
     "type": "series",
