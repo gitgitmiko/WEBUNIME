@@ -134164,7 +134164,7 @@
     "rating": "6.84",
     "votes": 9079,
     "durasi": "23 Menit",
-    "episodes_count": 23,
+    "episodes_count": 24,
     "genre": [
       "Action",
       "Adventure",
@@ -135853,92 +135853,34 @@
             "no": 10
           }
         ]
+      },
+      {
+        "episode": 24,
+        "title": "Tsuihou sareta Tensei Juukishi wa Game Episode 24",
+        "slug": "tsuihou-sareta-tensei-juukishi-wa-game-episode-24",
+        "source": "https://aku.oploverz.diy/series/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/episode/24",
+        "date": "",
+        "released_at": "2026-12-10T16:23:18.319Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/Su6Wtsjwkc",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/LuTcAId8H9",
-        "default": true,
-        "post": "55731",
-        "nume": "2"
-      },
-      {
-        "no": 2,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/pzJjWCpQ#2nyqK1qNYlc3DYe79CZGeDTTb4-7dkHqFCSFlSXdTLE",
-        "default": false,
-        "post": "55731",
-        "nume": "3"
-      },
-      {
-        "no": 3,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/cignjboC#FWPTjt6yBSY33EvQxySZGhB9FUqhxU8QmY875aF_264",
-        "default": false,
-        "post": "55731",
-        "nume": "4"
-      },
-      {
-        "no": 4,
-        "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/IrJxQK5K#2pLgTxdj1pDqK3ErHmHv5YmcrmPh5VHCt_rxXMehWm8",
-        "default": false,
-        "post": "55731",
-        "nume": "5"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyz0nyje0beW2llN-khDpEXG_84RJDiwc2YdejYTD0fExvFDZF5VGkdrKbPfz54VZTId0AaHTJKQ8LqpUjEABojrKA9Ha2zUfZUTxaNQe8-32Zvs1J8Ur7bXsieB1mcYrDz9Rwz",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/65YAfhv7FaD8",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 7,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/7yVvFNG6ywLx",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 8,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/7gL7Ik82Cuho",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 9,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/vRrsse40Gq0l",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
-        "label": "Oploverz Upbolt",
-        "url": "https://upbolt.to/e/hu4q9uoyuw0r",
-        "default": false,
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/Su6Wtsjwkc",
+        "default": true,
         "source": "oploverz",
-        "no": 10
+        "no": 1
       }
     ],
     "id": 114,
@@ -1217874,12 +1217816,44 @@
             "source": "anoboy"
           },
           {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/wQ6323R3W5K6",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/0x3r53852LBG",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/Gdm20S0gC740",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/YYuDBXV3Mi5H",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/embed/0YFVfhPogm",
             "default": false,
             "source": "oploverz",
-            "no": 3
+            "no": 7
           }
         ]
       },
