@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-shadows-ten-ninja-2026-lk21.jpg",
     "rating": "5.3",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Action",
@@ -108,6 +108,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Shadows of the Ten Ninja - Season 1 Episode 4 (2026)",
+        "slug": "shadows-ten-ninja-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/shadows-ten-ninja-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/w7SiFXUUrzBAHX1E1Of6pw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/3YXp3V80Ouuk7Q12rFchag",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/nadC0oDpeMg_F61-xZVb6Q",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Shadows of the Ten Ninja - Season 1 Episode 5 (2026)",
+        "slug": "shadows-ten-ninja-season-1-episode-5-2026",
+        "source": "https://tv1.nontondrama.vip/shadows-ten-ninja-season-1-episode-5-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/LKpmIv29npgZS8eEOPEgdg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/tIL-3L-zo7sZgI8vdKZcfw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/DmPsUp8avrPKclEhg67JQg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -115,21 +175,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/eo3JfJQxTchI3rtzXpfFUQ",
+        "url": "https://videonode.de/iframe3/p2p/LKpmIv29npgZS8eEOPEgdg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/rlEl74J0O5hAOhV1vMltpQ",
+        "url": "https://videonode.de/iframe3/cast/tIL-3L-zo7sZgI8vdKZcfw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/m5At8_PwWkdfuxWDZcElfQ",
+        "url": "https://videonode.de/iframe3/hydrax/DmPsUp8avrPKclEhg67JQg",
         "default": false
       }
     ],
