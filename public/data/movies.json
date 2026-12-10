@@ -1,5 +1,47 @@
 [
   {
+    "nama": "Permafrost",
+    "judul": "Permafrost (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-permafrost-2026-lk21.jpg",
+    "rating": "7",
+    "quality": "HD",
+    "durasi": "1j 46m",
+    "genre": [
+      "Drama",
+      "Comedy",
+      "Action"
+    ],
+    "sinopsis": "Cerita ini mengisahkan Marcus Tell dan Ann Wilding, duo paling tak terduga di kepolisian Swedia, yang terpaksa bekerja sama ketika penyelidikan mereka yang tampaknya sangat berbeda-beda itu mengarah pada kesimpulan dramatis yang sama: sebuah serangan selama Pekan Nobel di Stockholm.\n\nSubtitle: retail\n\nSutradara: Patrik Eklund\n\nBintang Film: Bjorn Gustafsson, Aliette Opheim, Bahador Foladi, Marie Richardson, Vera Vitali\n\nNegara: Sweden\n\nVotes: 1\n\nRelease: 10 Dec 2026\n\nUpdated: 10 Dec 2026 14:14:02",
+    "slug": "permafrost-2026",
+    "source": "https://tv13.lk21official.cc/permafrost-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/tuXBs8-G-T-XYsq5FN0XdQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/u1c3VWSZ5rI8lVsvWgwSrQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/Qx-EygYunHLFxzbymBpWDQ",
+        "default": false
+      }
+    ],
+    "id": 666,
+    "is_new": true
+  },
+  {
     "nama": "Life After You",
     "judul": "Life After You (2026)",
     "tahun": "2026",
@@ -36,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 665,
-    "is_new": true
+    "id": 665
   },
   {
     "nama": "How to Rob a Bank",
