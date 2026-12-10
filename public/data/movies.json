@@ -1,5 +1,85 @@
 [
   {
+    "nama": "The Vicious",
+    "judul": "The Vicious (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-vicious-2025-1-lk21.jpg",
+    "rating": "7",
+    "quality": "HD",
+    "durasi": "30m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "The Vicious - Memenangkan sebuah unit apartemen melalui proses lelang seharusnya menjadi jalan keluar yang mengakhiri hidupnya sebagai penyewa—dengan satu syarat: ia harus berhasil mengusir penghuni lama apartemen tersebut yang sangat keras kepala.\n\nSubtitle: workkeerr\n\nSutradara: Jo Yang-ho\n\nBintang Film: Geum Hannah, Ji-hun Jang, Ahn Ye-rim, Park Jong-hwan\n\nNegara: South Korea\n\nVotes: 1\n\nRelease: 25 Apr 2025\n\nUpdated: 10 Dec 2026 04:26:03",
+    "slug": "vicious-2025-1",
+    "source": "https://tv13.lk21official.cc/vicious-2025-1",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/OKE_RXZuiyXoVcQEhjW9kw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/UyCu51kcslbMyUUOD6trfw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/mAEUiPXsGat3OFwnV0pBpg",
+        "default": false
+      }
+    ],
+    "id": 658,
+    "is_new": true
+  },
+  {
+    "nama": "The Sinking of the Lisbon Maru",
+    "judul": "The Sinking of the Lisbon Maru (2024)",
+    "tahun": "2024",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sinking-lisbon-maru-2024-lk21.jpg",
+    "rating": "8.3",
+    "quality": "HD",
+    "durasi": "2j 2m",
+    "genre": [
+      "Documentary"
+    ],
+    "sinopsis": "Sutradara Fang Li dan kru-nya melakukan penyelidikan sejarah yang mendalam, sejauh mungkin untuk menggali inti dari pihak-pihak Inggris, Amerika, Jepang, dan Tiongkok serta keturunan mereka, dalam upaya mendekati kebenaran seakurat mungkin mengenai \"Kapal Kematian\" Perang Dunia II — “Lisbon Maru”, yang terletak 30 meter di bawah permukaan laut di lepas pantai Pulau Polar Timur di Zhoushan, Tiongkok.\n\nSubtitle: workkeerr\n\nSutradara: Fang Li\n\nBintang Film: Fang Li, Tony Banham, Lin Agen, Dennis Morley, William Beningfield\n\nNegara: China\n\nVotes: 871\n\nRelease: 31 Aug 2024\n\nUpdated: 10 Dec 2026 04:25:03",
+    "slug": "sinking-lisbon-maru-2024",
+    "source": "https://tv13.lk21official.cc/sinking-lisbon-maru-2024",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/l0OC4gdHad-kN7HNEGGxAw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/9c1xpseXCUGThRBGNg86pg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/xbgi66BDGNDxHX9Mt86O6w",
+        "default": false
+      }
+    ],
+    "id": 659,
+    "is_new": true
+  },
+  {
     "nama": "Fish Bone",
     "judul": "Fish Bone (2025)",
     "tahun": "2025",
@@ -36,8 +116,7 @@
         "default": false
       }
     ],
-    "id": 657,
-    "is_new": true
+    "id": 657
   },
   {
     "nama": "Drummer Boy",
