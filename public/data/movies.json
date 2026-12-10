@@ -1,5 +1,45 @@
 [
   {
+    "nama": "The Hermit of Treig",
+    "judul": "The Hermit of Treig (2022)",
+    "tahun": "2022",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-hermit-treig-2022-lk21.jpg",
+    "rating": "7.2",
+    "quality": "HD",
+    "durasi": "1j 20m",
+    "genre": [
+      "Documentary"
+    ],
+    "sinopsis": "Setelah 40 tahun hidup dalam kesendirian, seorang pertapa lanjut usia yang penuh semangat harus menghadapi masalah kesehatan, daya ingat yang semakin menurun, serta pertanyaan apakah ia dapat menghabiskan sisa hidupnya di hutan belantara yang ia anggap sebagai rumahnya.\n\nSubtitle: workkeerr\n\nSutradara: Lizzie MacKenzie\n\nBintang Film: Ken Smith\n\nNegara: United Kingdom\n\nVotes: 305\n\nRelease: 25 Mar 2022\n\nUpdated: 10 Dec 2026 01:16:03",
+    "slug": "hermit-treig-2022",
+    "source": "https://tv13.lk21official.cc/hermit-treig-2022",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/mgOgMAY-ovWQmPlKam8MTw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/gskQMDAdeyzv5uphG14HeA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/LPRgZvnJIwvLyK2_l51mkQ",
+        "default": false
+      }
+    ],
+    "id": 652,
+    "is_new": true
+  },
+  {
     "nama": "NAZA",
     "judul": "NAZA (2026)",
     "tahun": "2026",
@@ -36,8 +76,7 @@
         "default": false
       }
     ],
-    "id": 651,
-    "is_new": true
+    "id": 651
   },
   {
     "nama": "Terrestrial",

@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-yunchus-vengeance-2026-lk21.jpg",
     "rating": "7.0",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -46,6 +46,82 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Yunchu's Vengeance - Season 1 Episode 2 (2026)",
+        "slug": "yunchus-vengeance-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/yunchus-vengeance-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Qm2Q4fIZlubao4BehvxfOQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Ve16CDy3pmxbccsVrDWL7g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Yunchu's Vengeance - Season 1 Episode 3 (2026)",
+        "slug": "yunchus-vengeance-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/yunchus-vengeance-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/GSZLDxiIUpOQa4Me7_hKNQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/U9ZKrmsNfWSdk8QLpCXzpw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Yunchu's Vengeance - Season 1 Episode 4 (2026)",
+        "slug": "yunchus-vengeance-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/yunchus-vengeance-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/jbuvhjoaNsmpIKq68zv-Ug",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/IIULFFtxWQ1lmWzZCYnABg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/JLWl1ZcHs8KwfZ-4C5WJKw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -53,26 +129,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/ZCNjncSjD4m1Y7g8J04RWw",
+        "url": "https://videonode.de/iframe3/p2p/jbuvhjoaNsmpIKq68zv-Ug",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/l4fQmyrf0ODCCu8bJH1N4Q",
+        "url": "https://videonode.de/iframe3/cast/IIULFFtxWQ1lmWzZCYnABg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/ZM6nQo4adtYS0HWF1v5WuA",
+        "url": "https://videonode.de/iframe3/hydrax/JLWl1ZcHs8KwfZ-4C5WJKw",
         "default": false
       }
     ],
-    "id": 793,
-    "is_new": true
+    "id": 793
   },
   {
     "type": "series",
