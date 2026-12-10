@@ -6,8 +6,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-just-makeup-2025-lk21.jpg",
     "rating": "0.0",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "7 eps · S.1",
+    "episodes_count": 7,
     "seasons_count": 1,
     "genre": [
       "Reality-TV"
@@ -196,6 +196,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "JUST MAKEUP - Season 1 Episode 7 (2025)",
+        "slug": "just-makeup-season-1-episode-7-2025",
+        "source": "https://tv1.nontondrama.vip/just-makeup-season-1-episode-7-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/KeBUaPEJZRi10KcJFZXFww",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/bjprzaK_pcYyeZ061LGPJg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/-Iq5v1V3XMpT2xFS5oaoJQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -203,21 +233,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/UGo88_ZN_duqCdPELSlX0Q",
+        "url": "https://videonode.de/iframe3/p2p/KeBUaPEJZRi10KcJFZXFww",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/2IvvxVdD2ic2tTfiRc-4Ag",
+        "url": "https://videonode.de/iframe3/cast/bjprzaK_pcYyeZ061LGPJg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/RoarZ3LtAA1hQUiN4AdnnA",
+        "url": "https://videonode.de/iframe3/hydrax/-Iq5v1V3XMpT2xFS5oaoJQ",
         "default": false
       }
     ],
