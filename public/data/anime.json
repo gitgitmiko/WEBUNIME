@@ -17433,8 +17433,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Chii%20Fuyo.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Comedy",
@@ -17826,6 +17826,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/155p4Ny46Vkt",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "title": "Chii Fuyo Episode 10",
+        "slug": "chii-fuyo-episode-10",
+        "source": "https://anoboy.at/2026/12/chii-fuyo-episode-10/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyYnXnQRvrZEGpuxI4PG4WJ6xsiFB2Lirdg2lrsvowaMoETGxHJxJY9Eel4EIkPOP3572sAurxNhZSzyaiMokvokRpmY7vYWMkc1LD-QnSWFb3tLXuhbPFDb9GUvqwz3IVLsUk",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyYiQFxXSW0puvfH7yoCLOe-hZze9iZyXTdtFED6ZwgtPfJH7BVRnYiZJhIITEODl_rmw0gUHB_YeI8McUNo8s2E2d0LwrR10AomDs1sewL2CclnQUf2DkAuajFq6o4wAXJevpl",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/NyC2ovBwLbT4",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/n0IMKDB8vQvv",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/dKOLu41IVWn7",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/K6rtu1iMg5O4",
             "default": false,
             "source": "anoboy"
           }
