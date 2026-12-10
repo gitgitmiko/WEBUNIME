@@ -1,5 +1,45 @@
 [
   {
+    "nama": "The Dream of the Red Chamber",
+    "judul": "The Dream of the Red Chamber (2024)",
+    "tahun": "2024",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-dream-red-chamber-2024-lk21.jpg",
+    "rating": "6",
+    "quality": "HD",
+    "durasi": "1j 57m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Jia Baoyu dan Lin Daiyu berkenalan dengan Xue Baochai di Kediaman Keluarga Jia. Ketiga pemuda dan pemudi ini mengalami berbagai macam perasaan manusia di dunia ini, serta menyaksikan serangkaian pergulatan—baik yang terbuka maupun tersembunyi—seputar naik-turunnya sebuah keluarga besar.\n\nSubtitle: workkeerr\n\nSutradara: Hu Mei\n\nBintang Film: Bian Cheng, Zhang Miaoyi, Guan Xiaotong, Huang Jiarong, Yang Qiru\n\nNegara: China\n\nVotes: 78\n\nRelease: 16 Aug 2024\n\nUpdated: 10 Dec 2026 02:17:03",
+    "slug": "dream-red-chamber-2024",
+    "source": "https://tv13.lk21official.cc/dream-red-chamber-2024",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/L3fqmqw-K7gW1r_DTB0tjg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/hnElnDnJpM07u6ZI_LBU1A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/ciBL4yIbvN9qMwyloYwgtw",
+        "default": false
+      }
+    ],
+    "id": 654,
+    "is_new": true
+  },
+  {
     "nama": "I Know Who You Are",
     "judul": "I Know Who You Are (2026)",
     "tahun": "2026",
@@ -37,8 +77,7 @@
         "default": false
       }
     ],
-    "id": 653,
-    "is_new": true
+    "id": 653
   },
   {
     "nama": "The Hermit of Treig",
