@@ -11795,8 +11795,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-loveless-heroine-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -11865,6 +11865,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Loveless Heroine - Season 1 Episode 3 (2026)",
+        "slug": "loveless-heroine-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/loveless-heroine-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/fCoHb4f66tdjjV39RFTAYA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/oARqA3vfJlhBcOeNZq8Elg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8hAAaR1AtYvwUjN_tAfsWA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -11872,21 +11902,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/fZJLJGPKArRFTRXvyWaV8Q",
+        "url": "https://videonode.de/iframe3/p2p/fCoHb4f66tdjjV39RFTAYA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/_YeMeI3xVSZdEGWt65RuHw",
+        "url": "https://videonode.de/iframe3/cast/oARqA3vfJlhBcOeNZq8Elg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Tw2TW1bcWAZH5KXDJkK-AQ",
+        "url": "https://videonode.de/iframe3/hydrax/8hAAaR1AtYvwUjN_tAfsWA",
         "default": false
       }
     ],
