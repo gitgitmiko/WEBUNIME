@@ -513,7 +513,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Shin%20Tennis%20no%20Ouji-sama%20U-17%20World%20Cup%20Kesshou%20Member%20Ketteisen.jpg",
     "rating": "6.7",
     "votes": "",
-    "durasi": "10 eps",
+    "durasi": "23 Menit",
     "episodes_count": 10,
     "genre": [
       "Sports",
@@ -32419,24 +32419,120 @@
         "released_at": "2026-12-10T13:19:24.062Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyRiJOo5npEv42lwowLeh4ZA0Tmj94xhqu6x7tv5kHoS-r97V_dOku1x3DtXUZJKrScLPvf2n8vr8dqINXX7u2iHAem4i7-iFSou46ZzriDZ7JLJmHmxHixnMkuLZ1W8cEzbeg",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyTgK8tm-xUO-KC-_srNGdRNaIQyMNegggmSZiPS7LrquEtV_QbIzQc6bZNpISWVpyEFoEZClvfylhsUVCsSjies5B3tqGyG8qwtPajTD_CMMj-pEai2_TYboOS4YzK_ruuspc",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/5Tayk7ABbqUT",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/OMbveGxPrhNV",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/8MUGu3A0PogX",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/020r3lB1047r",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/view/CfqQxxM131",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dyRiJOo5npEv42lwowLeh4ZA0Tmj94xhqu6x7tv5kHoS-r97V_dOku1x3DtXUZJKrScLPvf2n8vr8dqINXX7u2iHAem4i7-iFSou46ZzriDZ7JLJmHmxHixnMkuLZ1W8cEzbeg",
+        "default": true,
+        "source": "anoboy"
+      },
+      {
+        "no": 2,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dyTgK8tm-xUO-KC-_srNGdRNaIQyMNegggmSZiPS7LrquEtV_QbIzQc6bZNpISWVpyEFoEZClvfylhsUVCsSjies5B3tqGyG8qwtPajTD_CMMj-pEai2_TYboOS4YzK_ruuspc",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/5Tayk7ABbqUT",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/OMbveGxPrhNV",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/8MUGu3A0PogX",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/020r3lB1047r",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
         "url": "https://filedon.co/view/CfqQxxM131",
-        "default": true,
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 7
       }
     ],
     "id": 58,
