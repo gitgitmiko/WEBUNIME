@@ -1,5 +1,47 @@
 [
   {
+    "nama": "Back to the Past",
+    "judul": "Back to the Past (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-back-past-2025-lk21.jpg",
+    "rating": "6",
+    "quality": "HD",
+    "durasi": "1j 47m",
+    "genre": [
+      "Sci-fi",
+      "Action",
+      "Comedy"
+    ],
+    "sinopsis": "Pada masa Dinasti Qin, Hong Siu-lung—seorang pelancong waktu—telah hidup mengasingkan diri bersama keluarganya selama dua puluh tahun. Namun, setiap langkah yang ia ambil tetap berada di bawah pengawasan ketat mantan muridnya, yang kini menjadi Kaisar Qin. Di ambang kekuasaan tertinggi setelah menaklukkan enam negara yang saling berperang, kaisar tiba-tiba disergap oleh sebuah tim misterius yang menggunakan senjata canggih yang jelas berasal dari zaman Hong. Dipersatukan kembali oleh takdir, Hong dan Kaisar Qin terpaksa menghadapi konflik yang telah lama terkubur di antara mereka, karena masa depan kini bergantung pada bagaimana mereka menyelesaikan masa lalu mereka.\n\nBudget: $45,000,000\nWorldwide Gross: $38,946,463\n\nSubtitle: workkeerr\n\nSutradara: Jack Lai Jan-Lung, Ng Yuen-Fai\n\nBintang Film: Louis Koo, Raymond Lam, Bai Baihe, Jessica Hsuan Huen, Sonija Kwok Sin-Nae\n\nNegara: Hong Kong, China\n\nVotes: 1.300\n\nRelease: 31 Dec 2025\n\nUpdated: 10 Dec 2026 02:50:03",
+    "slug": "back-past-2025",
+    "source": "https://tv13.lk21official.cc/back-past-2025",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/pvZHX0VYhqlwXMY_JtT2vg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/GQr4LWITBG0cD8P_BZTYXA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/wRjdsZHjfzoquqGgb6gTtA",
+        "default": false
+      }
+    ],
+    "id": 655,
+    "is_new": true
+  },
+  {
     "nama": "The Dream of the Red Chamber",
     "judul": "The Dream of the Red Chamber (2024)",
     "tahun": "2024",
@@ -36,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 654,
-    "is_new": true
+    "id": 654
   },
   {
     "nama": "I Know Who You Are",
