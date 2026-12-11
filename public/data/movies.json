@@ -1,5 +1,89 @@
 [
   {
+    "nama": "Chronovisor",
+    "judul": "Chronovisor (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-chronovisor-2026-lk21.jpg",
+    "rating": "7",
+    "quality": "HD",
+    "durasi": "1j 40m",
+    "genre": [
+      "Mystery",
+      "Sci-fi",
+      "Thriller"
+    ],
+    "sinopsis": "Seorang akademisi Prancis terjerumus ke dalam dunia kisah-kisah yang tak terungkap dalam upayanya mengungkap misteri sebuah mesin mirip kamera yang mampu merekam sejarah, yang diciptakan oleh para biarawan Benediktin yang beroperasi secara rahasia.\n\nBudget: $55,000\nWorldwide Gross: $138,955\n\nSubtitle: workkeerr\n\nSutradara: Kevin Walker, Jack Auen\n\nBintang Film: Anne Laure Sellier, Nicholas Tebben, Nicole Dombrowski Risser, Alex Kolodkin, Jose Pacheco de Almeida\n\nNegara: United States\n\nVotes: 362\n\nRelease: 04 Sep 2026\n\nUpdated: 11 Dec 2026 16:17:03",
+    "slug": "chronovisor-2026",
+    "source": "https://tv13.lk21official.cc/chronovisor-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/bkhf0xnXNv9vKrzfM7JHTQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/556Im9oAodwV44XSHWuc8Q",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/nD1ifRBVAUPdpK1sGwnkhg",
+        "default": false
+      }
+    ],
+    "id": 671,
+    "is_new": true
+  },
+  {
+    "nama": "JINX",
+    "judul": "JINX (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-jinx-2026-lk21.jpg",
+    "rating": "6.4",
+    "quality": "HD",
+    "durasi": "1j 30m",
+    "genre": [
+      "Horror",
+      "Mystery",
+      "Family"
+    ],
+    "sinopsis": "Setelah pindah ke rumah barunya, Mia, seorang gadis yang bisu, menemukan sebuah rumah boneka terkutuk yang tersembunyi di loteng. Ketika adik laki-lakinya menghilang tanpa jejak, ia harus mengungkap misteri gelap peninggalan itu sebelum kutukan kuno itu merenggut jiwanya selamanya.\n\nSubtitle: workkeerr\n\nSutradara: Richard Oakes\n\nBintang Film: Alyssa Haymor, Anto Sharp, Christopher Mulvin, Chloe Hews, Eli Oakes\n\nNegara: United States, United Kingdom\n\nVotes: 47\n\nRelease: 06 Oct 2026\n\nUpdated: 11 Dec 2026 16:13:03",
+    "slug": "jinx-2026",
+    "source": "https://tv13.lk21official.cc/jinx-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/-tfGmiCCIl_jnmMLvDu-Qg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/oRARk8UGjMwImNNYG0ACMw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/BrZq6mA6WvXdiyBzkfpjwQ",
+        "default": false
+      }
+    ],
+    "id": 672,
+    "is_new": true
+  },
+  {
     "nama": "Sabaton: The Tour to End All Tours",
     "judul": "Sabaton: The Tour to End All Tours (2024)",
     "tahun": "2024",
@@ -36,8 +120,7 @@
         "default": false
       }
     ],
-    "id": 670,
-    "is_new": true
+    "id": 670
   },
   {
     "nama": "Kill the Jockey",

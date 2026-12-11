@@ -1174,7 +1174,7 @@
     "film": "Salmokji: Whispering Water (2026)",
     "source": "https://tv13.lk21official.cc/salmokji-whispering-water-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:07:53.171Z",
+    "scraped_at": "2026-12-11T16:37:26.949Z",
     "players": [
       {
         "no": 1,
@@ -11614,7 +11614,7 @@
     "film": "Bad Ass Bear (2026)",
     "source": "https://tv13.lk21official.cc/bad-ass-bear-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:19.031Z",
+    "scraped_at": "2026-12-11T16:37:52.545Z",
     "players": [
       {
         "no": 1,
@@ -11644,7 +11644,7 @@
     "film": "Valentines Lake (2026)",
     "source": "https://tv13.lk21official.cc/valentines-lake-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:18.702Z",
+    "scraped_at": "2026-12-11T16:37:52.220Z",
     "players": [
       {
         "no": 1,
@@ -11674,7 +11674,7 @@
     "film": "Clayface (2026)",
     "source": "https://tv13.lk21official.cc/clayface-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:03.006Z",
+    "scraped_at": "2026-12-11T16:37:36.630Z",
     "players": [
       {
         "no": 1,
@@ -11704,7 +11704,7 @@
     "film": "It Feeds (2026)",
     "source": "https://tv13.lk21official.cc/it-feeds-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:17.384Z",
+    "scraped_at": "2026-12-11T16:37:50.941Z",
     "players": [
       {
         "no": 1,
@@ -11734,7 +11734,7 @@
     "film": "The Cycle (2026)",
     "source": "https://tv13.lk21official.cc/cycle-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:15.754Z",
+    "scraped_at": "2026-12-11T16:37:49.319Z",
     "players": [
       {
         "no": 1,
@@ -11764,7 +11764,7 @@
     "film": "The Night Driver (2026)",
     "source": "https://tv13.lk21official.cc/night-driver-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:13.463Z",
+    "scraped_at": "2026-12-11T16:37:47.009Z",
     "players": [
       {
         "no": 1,
@@ -11794,7 +11794,7 @@
     "film": "Christmas at the Kringles (2026)",
     "source": "https://tv13.lk21official.cc/christmas-kringles-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:11.811Z",
+    "scraped_at": "2026-12-11T16:37:45.403Z",
     "players": [
       {
         "no": 1,
@@ -11824,7 +11824,7 @@
     "film": "Unholy Night (2026)",
     "source": "https://tv13.lk21official.cc/unholy-night-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:08:01.705Z",
+    "scraped_at": "2026-12-11T16:37:35.336Z",
     "players": [
       {
         "no": 1,
@@ -11854,7 +11854,7 @@
     "film": "The Designer (2026)",
     "source": "https://tv13.lk21official.cc/designer-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-11T16:07:50.554Z",
+    "scraped_at": "2026-12-11T16:37:24.384Z",
     "players": [
       {
         "no": 1,
@@ -11875,6 +11875,36 @@
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
         "url": "https://videonode.de/iframe3/hydrax/KDx_NCQ4SkQPjMTbXS4-TQ",
+        "default": false
+      }
+    ]
+  },
+  "jinx-2026": {
+    "slug": "jinx-2026",
+    "film": "JINX (2026)",
+    "source": "https://tv13.lk21official.cc/jinx-2026",
+    "catalog": "horror",
+    "scraped_at": "2026-12-11T16:37:15.319Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/-tfGmiCCIl_jnmMLvDu-Qg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/oRARk8UGjMwImNNYG0ACMw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/BrZq6mA6WvXdiyBzkfpjwQ",
         "default": false
       }
     ]
