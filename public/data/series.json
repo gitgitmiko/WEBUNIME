@@ -264428,8 +264428,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/05/film-elsbeth-2024-lk21.jpg",
     "rating": "6.8",
-    "durasi": "57 eps · S.4",
-    "episodes_count": 57,
+    "durasi": "58 eps · S.4",
+    "episodes_count": 58,
     "seasons_count": 4,
     "genre": [
       "Comedy",
@@ -266487,6 +266487,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 4,
+        "episode": 8,
+        "title": "Elsbeth - Season 4 Episode 8 (2024)",
+        "slug": "elsbeth-season-4-episode-8-2024",
+        "source": "https://tv1.nontondrama.vip/elsbeth-season-4-episode-8-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/F1Qa2gsdGlbiKQW-q9Scwg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/8UEGFD6Ulqo1iMlSdeV0XA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/7LUbMhCIVG5JkV0r3OcmqQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -266494,21 +266524,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/52vpP3pUuhDjK9soIYACOw",
+        "url": "https://videonode.de/iframe3/p2p/F1Qa2gsdGlbiKQW-q9Scwg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/-LTTvjCR-2vmXzwzon0Ijw",
+        "url": "https://videonode.de/iframe3/cast/8UEGFD6Ulqo1iMlSdeV0XA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/CQmVxbfzTcx5uaIzn4OfbQ",
+        "url": "https://videonode.de/iframe3/hydrax/7LUbMhCIVG5JkV0r3OcmqQ",
         "default": false
       }
     ],

@@ -4757,8 +4757,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/image-8-1-300x169.jpg",
     "rating": "7.5",
     "votes": null,
-    "durasi": "10 eps",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Action",
       "Drama",
@@ -5458,77 +5458,90 @@
             "no": 8
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Tokyo Revengers S4 Episode 11",
+        "slug": "tokyo-revengers-s4-episode-11",
+        "source": "https://v2.samehadaku.how/tokyo-revengers-s4-episode-11/",
+        "date": "",
+        "released_at": "2026-12-11T18:32:41.970Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-hd",
+            "label": "VIP HD",
+            "url": "https://sametv.online/embed/50bd9cce2f3467251c3172adae0a76c1",
+            "default": true,
+            "post": "55913",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "blogspot",
+            "label": "Blogspot",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwb61U9lC7WGjdKpf6ipPF0hb78FdBdn8o3cI3g7jGaitRVyJEQ44F9vUOSSZ3cSpdqavgzCpASKjYhZNf01cFICv8IAykrw5j48XgAyCyS2JcEtp23E_cwvunfImcSUQPbW2s&origin=sameguru2.blogspot.com",
+            "default": false,
+            "post": "55913",
+            "nume": "3"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/LhY2ABiT#yB7gfO7uqIuc-WNustSIdmFBtyLUW-S4CrVYvmyeUgg",
+            "default": false,
+            "post": "55913",
+            "nume": "5"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/WlxQTI6I#LLZWZXzIC4biU8NLQeLLPVxaiThO_nYpw5cdGIVNLRA",
+            "default": false,
+            "post": "55913",
+            "nume": "7"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
+        "no": 2,
         "server": "blogspot",
         "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwkpE3W5KOqBb3BDBoIFmqkK4CPc2Apv696BFxErnKWKqkp2b8vl8jLFeTUjwZsP8X1jihKg40jPxx2SpFtGYzFu2vYffuKQ0FF4Xp6d-zuzjHl55rV27iRgtC5uKtr9OOy2tZV&origin=sameguru2.blogspot.com",
-        "default": true,
-        "post": "55742",
-        "nume": "1"
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwb61U9lC7WGjdKpf6ipPF0hb78FdBdn8o3cI3g7jGaitRVyJEQ44F9vUOSSZ3cSpdqavgzCpASKjYhZNf01cFICv8IAykrw5j48XgAyCyS2JcEtp23E_cwvunfImcSUQPbW2s&origin=sameguru2.blogspot.com",
+        "default": false,
+        "post": "55913",
+        "nume": "3"
       },
       {
-        "no": 2,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/ivmliWtaLP",
-        "default": false,
-        "post": "55742",
-        "nume": "2"
+        "no": 1,
+        "server": "vip-hd",
+        "label": "VIP HD",
+        "url": "https://sametv.online/embed/50bd9cce2f3467251c3172adae0a76c1",
+        "default": true,
+        "post": "55913",
+        "nume": "1"
       },
       {
         "no": 3,
         "server": "mega",
         "label": "Mega 480p",
-        "url": "https://mega.nz/embed/vhAUyRbB#vuBhPnuSF0oAj5JaI2ta4-YVorRtOPo9hA0DZD7dAII",
+        "url": "https://mega.nz/embed/LhY2ABiT#yB7gfO7uqIuc-WNustSIdmFBtyLUW-S4CrVYvmyeUgg",
         "default": false,
-        "post": "55742",
-        "nume": "3"
+        "post": "55913",
+        "nume": "5"
       },
       {
         "no": 4,
         "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/BBEkzTJT#79cldfOPwX_j2ivyFYk6qQMaspat65aU6vnrlHHxLYw",
-        "default": false,
-        "post": "55742",
-        "nume": "4"
-      },
-      {
-        "no": 5,
-        "server": "mega",
         "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/TgZTGJJS#aO17A3vOsY8LZPWgv7QADNJhalYqIPoRAsDWPGcE57M",
+        "url": "https://mega.nz/embed/WlxQTI6I#LLZWZXzIC4biU8NLQeLLPVxaiThO_nYpw5cdGIVNLRA",
         "default": false,
-        "post": "55742",
-        "nume": "5"
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/fLUw_OUFJs",
-        "default": false,
-        "source": "oploverz",
-        "no": 6
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/Urp7Q8AUr",
-        "default": false,
-        "source": "oploverz",
-        "no": 7
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/Vifso_n0w",
-        "default": false,
-        "source": "oploverz",
-        "no": 8
+        "post": "55913",
+        "nume": "7"
       }
     ],
     "id": 10,
@@ -30202,8 +30215,8 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Tokyo%20Revengers%20Season%204.jpg",
     "rating": "7.8",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Action",
       "Drama",
@@ -30653,6 +30666,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/78uTS03D7sKD",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 11,
+        "title": "Tokyo Revengers Season 4 Episode 11",
+        "slug": "tokyo-revengers-season-4-episode-11",
+        "source": "https://anoboy.at/2026/12/tokyo-revengers-season-4-episode-11/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dymyjaoTKvNC2HAH1mjZlpBh08HRKIKDHVYFO8jmOWGXTtrCk62-u-H9OQMVVhfKXNWuiaMGmwcacfhrsO-WZQrf58PKVg0agr6nlFubzXPiZsQj5ffCTSlCTJpFPgtMmM6nAM",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dy2Juyzgg0uZIBnE3YwxDaXhH1ZHvVaE6wgsvNqg1QvgkxRn3cW_Ery7KfiriOo9SimZGigM5JdA_G8Hm9zGz9WryvNPDEhrFw0Uma1rNNl7UIVtYTGqqbdzdspF07Lpsq96xZ3",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/cExIUeSTdPth",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/gVh3n185Vv0s",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/LQ5VYTnh23v8",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/y0QQL3hgEf5y",
             "default": false,
             "source": "anoboy"
           }
@@ -40333,7 +40403,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Uchi%20no%20Otouto-domo%20ga%20Sumimasen.jpg",
     "rating": "7",
     "votes": "",
-    "durasi": "22 eps",
+    "durasi": "23 Menit",
     "episodes_count": 22,
     "genre": [
       "Comedy",

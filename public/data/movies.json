@@ -1,5 +1,87 @@
 [
   {
+    "nama": "DNK",
+    "judul": "DNK (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-dnk-2026-lk21.jpg",
+    "rating": "9.3",
+    "quality": "HD",
+    "durasi": "2j 8m",
+    "genre": [
+      "Comedy",
+      "Crime"
+    ],
+    "sinopsis": "Seorang pemuda yang memiliki kebiasaan mencuri secara kompulsif menimbulkan masalah bagi keluarganya, yang harus menghadapi konsekuensi dari perbuatannya.\n\nSubtitle: workkeerr\n\nSutradara: Sreenu Kambala\n\nBintang Film: Mouli, Sushmita Shetty, Ali, Raghu Babu, Rajitha\n\nNegara: India\n\nVotes: 2.300\n\nRelease: 12 Nov 2026\n\nUpdated: 11 Dec 2026 18:16:03",
+    "slug": "dnk-2026",
+    "source": "https://tv13.lk21official.cc/dnk-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/CSKy2pYjK2lbwJ-AvB4FWA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/PlxGeN8AwPC94jaij3z3cw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/6Lh-VmCpvkr596CEYUveYA",
+        "default": false
+      }
+    ],
+    "id": 675,
+    "is_new": true
+  },
+  {
+    "nama": "Prahaar: The Untold Story of Ujjwal Nikam",
+    "judul": "Prahaar: The Untold Story of Ujjwal Nikam (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-prahaar-untold-story-ujjwal-nikam-2026-lk21.jpg",
+    "rating": "8.5",
+    "quality": "HD",
+    "durasi": "2j 20m",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "sinopsis": "Jaksa penuntut umum Ujjwal Nikam menangani salah satu kasus pidana paling menonjol dalam sejarah India, memimpin tim penuntut dalam persidangan Ajmal Kasab pasca serangan teror Mumbai 26/11. Sambil berjuang untuk mengungkap kebenaran dan menegakkan keadilan, Nikam harus menghadapi beban pribadi dan profesional yang sangat berat dari kasus yang akan menentukan warisannya.\n\nSubtitle: workkeerr\n\nSutradara: Avinash Arun\n\nBintang Film: Rajkummar Rao, Wamiqa Gabbi, Jaideep Ahlawat, Sikandar Kher, Ashish Vidhyarthi\n\nNegara: India\n\nVotes: 3.900\n\nRelease: 16 Oct 2026\n\nUpdated: 11 Dec 2026 18:13:03",
+    "slug": "prahaar-untold-story-ujjwal-nikam-2026",
+    "source": "https://tv13.lk21official.cc/prahaar-untold-story-ujjwal-nikam-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/VSXOyV_NslBtbniaXrpXDw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/Z-4MSqDaW9VNLy4hNgEMQQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/0JFcKDPxpR8j6c8CTJKQMA",
+        "default": false
+      }
+    ],
+    "id": 676,
+    "is_new": true
+  },
+  {
     "nama": "John Doe",
     "judul": "John Doe (2026)",
     "tahun": "2026",
@@ -38,8 +120,7 @@
         "default": false
       }
     ],
-    "id": 673,
-    "is_new": true
+    "id": 673
   },
   {
     "nama": "O Jacare",
@@ -78,8 +159,7 @@
         "default": false
       }
     ],
-    "id": 674,
-    "is_new": true
+    "id": 674
   },
   {
     "nama": "Chronovisor",
