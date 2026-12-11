@@ -11697,8 +11697,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-dead-love-2025-lk21.jpg",
     "rating": "5.0",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -11768,6 +11768,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Dead or Love - Season 1 Episode 3 (2025)",
+        "slug": "dead-love-season-1-episode-3-2025",
+        "source": "https://tv1.nontondrama.vip/dead-love-season-1-episode-3-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/PdX_s3yrkEhnU0fNLKD2tw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/G2AFeWfRB2HZbuc0lsP0Zw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/o4lQXyNUC_s90WnkMxlp0g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Dead or Love - Season 1 Episode 4 (2025)",
+        "slug": "dead-love-season-1-episode-4-2025",
+        "source": "https://tv1.nontondrama.vip/dead-love-season-1-episode-4-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/vf9C58NrJXnmyhyPAC8rpg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/C-W1DFG9hT_Y0-krDC8gbQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/nncw_v9rYkg4kD-_dHUgLQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -11775,21 +11835,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/yFxrgo3n0qOpmc1Ry85zmQ",
+        "url": "https://videonode.de/iframe3/p2p/vf9C58NrJXnmyhyPAC8rpg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/1tTVUTM5cFQJjo1Lc7uxdg",
+        "url": "https://videonode.de/iframe3/cast/C-W1DFG9hT_Y0-krDC8gbQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/11ujYgsATuw9I6eASgpzJA",
+        "url": "https://videonode.de/iframe3/hydrax/nncw_v9rYkg4kD-_dHUgLQ",
         "default": false
       }
     ],
