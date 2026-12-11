@@ -1,5 +1,87 @@
 [
   {
+    "nama": "John Doe",
+    "judul": "John Doe (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-john-doe-2026-lk21.jpg",
+    "rating": "8.7",
+    "quality": "HD",
+    "durasi": "2j 26m",
+    "genre": [
+      "Action",
+      "Mystery",
+      "Thriller"
+    ],
+    "sinopsis": "Seorang petugas polisi menyelidiki kasus hilangnya seorang anak laki-laki dan mengungkap kasus pembunuhan berantai yang melibatkan 17 anak hilang lainnya di sebuah kota di Tamil Nadu.\n\nSubtitle: workkeerr\n\nSutradara: Madhumita\n\nBintang Film: Arjun Das, Sanchana Natarajan, Srishti, Zaara Vineet, Anupama Kumar\n\nNegara: India\n\nVotes: 2.300\n\nRelease: 13 Nov 2026\n\nUpdated: 11 Dec 2026 17:22:03",
+    "slug": "john-doe-2026",
+    "source": "https://tv13.lk21official.cc/john-doe-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/tyF1XenOrhtcXaXkrcjKqg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/aklRNNw_hjF_LiK4KpQu6g",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/cwP51lOpxwppB6IbJpBK7A",
+        "default": false
+      }
+    ],
+    "id": 673,
+    "is_new": true
+  },
+  {
+    "nama": "O Jacare",
+    "judul": "O Jacare (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-o-jacare-2026-lk21.jpg",
+    "rating": "6.1",
+    "quality": "HD",
+    "durasi": "1j 32m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Reboleira, sebuah pinggiran kota Lisbon. Setelah sebuah perampokan yang gagal, sebuah mobil akhirnya menabrak dan terhenti tepat di tengah-tengah lingkungan tersebut. Pengemudinya ditangkap, tetapi uang sebesar €180.000 yang dicuri telah lenyap. Di dalam area yang disegel oleh polisi, rumor beredar dan spekulasi pun merebak. Di antara para warga, sekelompok tokoh yang beragam bermimpi untuk mendapatkan hasil rampokan tersebut. Siapa yang akan menjadi orang pertama yang mendapatkannya?\n\nSubtitle: workkeerr\n\nSutradara: Basil da Cunha\n\nBintang Film: Alexandra Sena, Alexandre da Costa Fonseca, Paulo Cesar Lima Fonseca, Nelson Carvalho, Pedro Diniz\n\nNegara: Switzerland, Portugal\n\nVotes: 64\n\nRelease: 03 Sep 2026\n\nUpdated: 11 Dec 2026 17:19:03",
+    "slug": "o-jacare-2026",
+    "source": "https://tv13.lk21official.cc/o-jacare-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/ERYmfuh7vMZ5UyN-DxGRlw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/9CFW9TaHj5oU1URLUHDnyw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/fPbV1PxTq_32AzaFRClJAw",
+        "default": false
+      }
+    ],
+    "id": 674,
+    "is_new": true
+  },
+  {
     "nama": "Chronovisor",
     "judul": "Chronovisor (2026)",
     "tahun": "2026",
@@ -38,8 +120,7 @@
         "default": false
       }
     ],
-    "id": 671,
-    "is_new": true
+    "id": 671
   },
   {
     "nama": "JINX",
@@ -80,8 +161,7 @@
         "default": false
       }
     ],
-    "id": 672,
-    "is_new": true
+    "id": 672
   },
   {
     "nama": "Sabaton: The Tour to End All Tours",
