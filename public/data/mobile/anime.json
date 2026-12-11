@@ -5557,8 +5557,8 @@
     "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/10/web-1-8-300x170.jpg",
     "rating": "8.7",
     "votes": null,
-    "durasi": "22 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Drama",
       "Mystery",
@@ -6334,6 +6334,63 @@
             "default": false,
             "source": "oploverz",
             "no": 9
+          }
+        ]
+      },
+      {
+        "episode": 11,
+        "title": "Kusuriya no Hitorigoto Season 3 Episode 11",
+        "slug": "kusuriya-no-hitorigoto-season-3-episode-11",
+        "source": "https://anoboy.at/2026/12/kusuriya-no-hitorigoto-season-3-episode-11/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dznBRKnaTpmn88dMtcl34Ky39_1-j4uKJqDntaI4jQuDIDe5c0SmEBVrBbzFRkaC3oyAbCh3rNT95H39a0bZTgSHTxI716hCBHZlbTLm0vBu_zLAs4BcKjVhoNCZbRXRBOhrcyf",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzq5x1Uo2FaWNwrMK59ZClA0LuzBqtZPuWM69axjVI3nKlM7iPl4F4ip0D41mk3AuVjPo0ulSbDNQUH3NpuUcYEmG51iSXtfph8b6b_a9RQ1tqo_n6QuUVmN2XkBgA724IH7h1O",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/54Y6o71C7V13",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/qD2sUuW67p7h",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/5Em23Qj3I4yl",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/QB1Kr4Vm3Jq0",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
