@@ -5511,20 +5511,35 @@
             "default": false,
             "post": "55913",
             "nume": "7"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/zWIG9A6L7i",
+            "default": false,
+            "source": "oploverz",
+            "no": 5
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/SIvzJUcaOV",
+            "default": false,
+            "source": "oploverz",
+            "no": 6
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/4SMfl3D7jl",
+            "default": false,
+            "source": "oploverz",
+            "no": 7
           }
         ]
       }
     ],
     "players": [
-      {
-        "no": 2,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwb61U9lC7WGjdKpf6ipPF0hb78FdBdn8o3cI3g7jGaitRVyJEQ44F9vUOSSZ3cSpdqavgzCpASKjYhZNf01cFICv8IAykrw5j48XgAyCyS2JcEtp23E_cwvunfImcSUQPbW2s&origin=sameguru2.blogspot.com",
-        "default": false,
-        "post": "55913",
-        "nume": "3"
-      },
       {
         "no": 1,
         "server": "vip-hd",
@@ -5533,6 +5548,15 @@
         "default": true,
         "post": "55913",
         "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "blogspot",
+        "label": "Blogspot",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwb61U9lC7WGjdKpf6ipPF0hb78FdBdn8o3cI3g7jGaitRVyJEQ44F9vUOSSZ3cSpdqavgzCpASKjYhZNf01cFICv8IAykrw5j48XgAyCyS2JcEtp23E_cwvunfImcSUQPbW2s&origin=sameguru2.blogspot.com",
+        "default": false,
+        "post": "55913",
+        "nume": "3"
       },
       {
         "no": 3,
@@ -5551,6 +5575,30 @@
         "default": false,
         "post": "55913",
         "nume": "7"
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Filedon 720p",
+        "url": "https://filedon.co/embed/zWIG9A6L7i",
+        "default": false,
+        "source": "oploverz",
+        "no": 5
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Filedon 1080p",
+        "url": "https://filedon.co/embed/SIvzJUcaOV",
+        "default": false,
+        "source": "oploverz",
+        "no": 6
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Filedon 480p",
+        "url": "https://filedon.co/embed/4SMfl3D7jl",
+        "default": false,
+        "source": "oploverz",
+        "no": 7
       }
     ],
     "id": 10,
@@ -30269,7 +30317,7 @@
     "thumbnail": "https://anoboy.at/img/upload/01as-Tokyo%20Revengers%20Season%204.jpg",
     "rating": "7.8",
     "votes": "",
-    "durasi": "11 eps",
+    "durasi": "23 Menit",
     "episodes_count": 11,
     "genre": [
       "Action",

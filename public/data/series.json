@@ -45653,8 +45653,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-infamia-2026-lk21.jpg",
     "rating": "7.3",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -45785,6 +45785,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Infamia - Season 1 Episode 5 (2026)",
+        "slug": "infamia-season-1-episode-5-2026",
+        "source": "https://tv1.nontondrama.vip/infamia-season-1-episode-5-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/_DYaslGuQbwyGTQlUWmecQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/0qzE9OsY3B5L7cRCoTbvTA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/18sgKWIyqDv3wTArDJ_bhA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -45792,21 +45822,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/x2VqVcIFJ276Q2VnxJEq7A",
+        "url": "https://videonode.de/iframe3/p2p/_DYaslGuQbwyGTQlUWmecQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/afveXf_5rf-MuOiSo9lcVA",
+        "url": "https://videonode.de/iframe3/cast/0qzE9OsY3B5L7cRCoTbvTA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/2vbcZR4My9ZeOIxDBL1Y2Q",
+        "url": "https://videonode.de/iframe3/hydrax/18sgKWIyqDv3wTArDJ_bhA",
         "default": false
       }
     ],
