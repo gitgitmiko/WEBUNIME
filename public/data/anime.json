@@ -22416,7 +22416,7 @@
     "rating": "7.1",
     "votes": "",
     "durasi": "23 Menit",
-    "episodes_count": 9,
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Fantasy",
@@ -23120,64 +23120,34 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Shuiro no Kamen Episode 10",
+        "slug": "shuiro-no-kamen-episode-10",
+        "source": "https://aku.oploverz.diy/series/the-vermilion-mask-shuiro-no-kamen/episode/10",
+        "date": "",
+        "released_at": "2026-12-12T09:57:22.756Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/v8C2iyKt1q",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzV7-wTJ8R1RKxidoK3M-LwAPU5JH4mA15HWUIOo7JwxEiFDqkGL0HMDIyPPA0rThbhqo6WDfee_xhDAZX0RD6NK1dl-X6B3ayxAxJhfV8QUHA6na--hVLRb8aPEHlChziDNpA",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dySub4xSgAhoxLRR1xSOCJnsv-Tx0b5Hz_gdP9mt0PcTImrOobG-VfbaWKlaHYrVT4ITxOHuYCEHnDONfgb8cKAgOMngWzX7h3GEkydpM8nWisqJgSa9sFlXLrQXrIx6bWBUNi0",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/qY8hvR8WW7ig",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/W60wXu51M4qr",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/86FgtdgS25en",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/2jaK0sx52h3s",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/eCPnnX7LnI",
-        "default": false,
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/v8C2iyKt1q",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 41,
