@@ -1,5 +1,47 @@
 [
   {
+    "nama": "Slow Light",
+    "judul": "Slow Light (2022)",
+    "tahun": "2022",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-slow-light-2022-lk21.jpg",
+    "rating": "6.8",
+    "quality": "HD",
+    "durasi": "11m",
+    "genre": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "sinopsis": "Kisah tentang seorang pria dengan penglihatan yang sangat kabur yang baru dapat melihat seluruh realitas di sekelilingnya setelah tujuh tahun. Dampak dari kelainan penglihatan tersebut tercermin dalam ketidakdewasaan mental pria tersebut, kurangnya pemahaman terhadap masa kini, serta refleksi yang terlambat atas peristiwa-peristiwa yang telah lama berlalu. Pria tersebut tak pernah cukup dewasa untuk usianya dan terus-menerus terlarut dalam masa lalu.\n\nSubtitle: workkeerr\n\nSutradara: Przemyslaw Adamski, Katarzyna Kijek\n\nBintang Film: Philip Lenkowsky\n\nNegara: Poland, Portugal\n\nVotes: 156\n\nRelease: 26 Sep 2022\n\nUpdated: 12 Dec 2026 15:21:02",
+    "slug": "slow-light-2022",
+    "source": "https://tv13.lk21official.cc/slow-light-2022",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/IPqd0V11I2KpCVYDmeCXsg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/0rhJ5HC7SUfDrQzIRJka2w",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/LS752bvnYvR60nH2SPtDbg",
+        "default": false
+      }
+    ],
+    "id": 680,
+    "is_new": true
+  },
+  {
     "nama": "Bad Day",
     "judul": "Bad Day (2026)",
     "tahun": "2026",
@@ -36,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 679,
-    "is_new": true
+    "id": 679
   },
   {
     "nama": "Sense and Sensibility",
