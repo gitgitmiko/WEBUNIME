@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tantara-2026-lk21.jpg",
     "rating": "8.0",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -137,6 +137,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Tantara - Season 1 Episode 5 (2026)",
+        "slug": "tantara-season-1-episode-5-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-5-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/GjDJQEUUmNss5BUv8EKv2g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/IWWSRQKmrZtl_bRymeUlTg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/74CxOCUSwvjiO5p10V6AWQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -144,21 +174,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/YoQdz6Z2tX_dSEInYjNk2g",
+        "url": "https://videonode.de/iframe3/p2p/GjDJQEUUmNss5BUv8EKv2g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/BfOzU87At0HrQDsYQ4qm1A",
+        "url": "https://videonode.de/iframe3/cast/IWWSRQKmrZtl_bRymeUlTg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/B4Joc-VYfdQ1IunVPEs_xQ",
+        "url": "https://videonode.de/iframe3/hydrax/74CxOCUSwvjiO5p10V6AWQ",
         "default": false
       }
     ],
