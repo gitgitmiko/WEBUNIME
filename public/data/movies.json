@@ -1,5 +1,49 @@
 [
   {
+    "nama": "Christmas on Cherry Lane",
+    "judul": "Christmas on Cherry Lane (2023)",
+    "tahun": "2023",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-christmas-cherry-lane-2023-lk21.jpg",
+    "rating": "6",
+    "quality": "HD",
+    "durasi": "1j 23m",
+    "genre": [
+      "TV Movie",
+      "Comedy",
+      "Romance",
+      "Drama"
+    ],
+    "sinopsis": "Tiga pasangan yang berada di fase kehidupan yang berbeda-beda menghadapi titik balik penting dalam hidup mereka selama liburan.\n\nSubtitle: workkeerr\n\nSutradara: Gail Harvey\n\nBintang Film: Catherine Bell, Jonathan Bennett, John Brotherton, Erin Cahill, James Denton\n\nNegara: Canada\n\nVotes: 2.000\n\nRelease: 09 Dec 2023\n\nUpdated: 12 Dec 2026 16:04:02",
+    "slug": "christmas-cherry-lane-2023",
+    "source": "https://tv13.lk21official.cc/christmas-cherry-lane-2023",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/4DqUxiULezkdrQ2FexrU6w",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/SA3iXVHKRWSQSFdr0QbRnQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/1bDoFPC2nGA5Ccs9aBSSXA",
+        "default": false
+      }
+    ],
+    "thumbnail_landscape": "https://poster.assetsy.de/wp-content/uploads/2020/12/film-chocolate-covered-christmas-2020-lk21.jpg",
+    "id": 682,
+    "is_new": true
+  },
+  {
     "nama": "Proxies",
     "judul": "Proxies (2026)",
     "tahun": "2026",
@@ -38,8 +82,7 @@
         "default": false
       }
     ],
-    "id": 681,
-    "is_new": true
+    "id": 681
   },
   {
     "nama": "Slow Light",
