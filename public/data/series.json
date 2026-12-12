@@ -1,6 +1,112 @@
 [
   {
     "type": "series",
+    "nama": "Tantara",
+    "judul": "Tantara (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tantara-2026-lk21.jpg",
+    "rating": "8.0",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "War"
+    ],
+    "sinopsis": "Di tengah tahun-tahun penindasan dan ketakutan, dunia hiburan Korea tetap bersinar dan menjaga mimpi tetap hidup — berjuang demi panggung di mana ketabahan dapat berubah menjadi kejayaan.\n\nSutradara: Lee Yoon-jung\n\nBintang Film: Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won, Lee Hanee\n\nNegara: South Korea\n\nVotes: 2",
+    "slug": "tantara-2026",
+    "source": "https://tv1.nontondrama.vip/tantara-2026",
+    "list_source": "https://tv13.lk21official.cc/tantara-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Tantara - Season 1 Episode 1 (2026)",
+        "slug": "tantara-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/5s59lxk8HwSu6FeyiSauDw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/S7Fk5JnFD5Zi7b2-LrdA2w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/XQPOwfdQp9eOCfDEuy_AfQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Tantara - Season 1 Episode 2 (2026)",
+        "slug": "tantara-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/jA6QcEnO7bxDaDRCIKi3Vg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/oKOD4vzwRoyFswSTfd_ILg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Qo3gOoAKJrZQdqYUHtuL9A",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/jA6QcEnO7bxDaDRCIKi3Vg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/oKOD4vzwRoyFswSTfd_ILg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/Qo3gOoAKJrZQdqYUHtuL9A",
+        "default": false
+      }
+    ],
+    "id": 802,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Empress of Flames",
     "judul": "Empress of Flames (2026)",
     "tahun": "2026",
@@ -71,8 +177,7 @@
         "default": false
       }
     ],
-    "id": 801,
-    "is_new": true
+    "id": 801
   },
   {
     "type": "series",
