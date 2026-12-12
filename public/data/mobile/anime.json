@@ -34948,7 +34948,7 @@
     "rating": "7.09",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 11,
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Adventure",
@@ -35590,64 +35590,34 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Yasei no Last Boss ga Arawareta! S2 Episode 12",
+        "slug": "yasei-no-last-boss-ga-arawareta-s2-episode-12",
+        "source": "https://aku.oploverz.diy/series/yasei-no-last-boss-ga-arawareta-s2/episode/12",
+        "date": "",
+        "released_at": "2026-12-12T14:01:19.437Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/EEOPxAOJs6",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzCggfy3G757W5hgUrIDlVtsNdSi9MGxbpJ7vVeT7ZAWAEHJhSuiaaSTEsZK4mVrruPkhCkcp-AymQp-rMuxLh5tVxPEn29JW0MGvOKMbK0WoDqYtjawVe1-zbvyp_JFjjKb-w",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyEdsqitIMAxLLbRQtmPUBHOJDTkbZpmihkmTwEqd1EZDjicUoDvO6XmZgvweB7JpvwHZ1K_F5E10dIWw8MUeHsnQiYrOIzUGo8XoWu7SQ8liAUPFdSrhoquQqZBYQBLqkBOLQC",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/24aG5hCRo8jw",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/JxV2yTDmKx4Y",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/X6o7Jk1ip7NV",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/N06Dd5ChPlIs",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/bj6xz1DgW",
-        "default": false,
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/EEOPxAOJs6",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 62,
