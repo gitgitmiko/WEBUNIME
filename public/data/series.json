@@ -1,6 +1,81 @@
 [
   {
     "type": "series",
+    "nama": "Empress of Flames",
+    "judul": "Empress of Flames (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-empress-flames-2026-lk21.jpg",
+    "rating": "5.8",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Lahir dari keturunan bangsawan, seorang putri yang terbuang berjuang melewati intrik dan pengkhianatan, menukar kesuciannya demi balas dendam dalam upaya merebut kembali takhtanya.\n\nBintang Film: Pimchanok Luevisadpaibul, Narilya Gulmongkolpech, Khemanit Jamikorn, Prin Suparat, Pakorn Chatborirak\n\nNegara: Thailand\n\nVotes: 5",
+    "slug": "empress-flames-2026",
+    "source": "https://tv1.nontondrama.vip/empress-flames-2026",
+    "list_source": "https://tv13.lk21official.cc/empress-flames-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Empress of Flames - Season 1 Episode 1 (2026)",
+        "slug": "empress-flames-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/empress-flames-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Ji66HVt4RkU76g1C-9g37g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/UTNptRk2d-dFvemI35qhrg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/m78WxpcONFRhIf_ppfIOAQ",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/Ji66HVt4RkU76g1C-9g37g",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/UTNptRk2d-dFvemI35qhrg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/m78WxpcONFRhIf_ppfIOAQ",
+        "default": false
+      }
+    ],
+    "id": 801,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Flying Bride",
     "judul": "Flying Bride (2026)",
     "tahun": "2026",
