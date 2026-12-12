@@ -291,8 +291,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-empress-flames-2026-lk21.jpg",
     "rating": "5.8",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -331,6 +331,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Empress of Flames - Season 1 Episode 2 (2026)",
+        "slug": "empress-flames-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/empress-flames-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/p-Z3oTw-T3Bv5BoWmkP6hA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/kiLfJmQR7-MIqzPsP_6NGg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/lQ-Trse0oKGBuTFuF-q07A",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Empress of Flames - Season 1 Episode 3 (2026)",
+        "slug": "empress-flames-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/empress-flames-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/6uGSf_rVX-tGlQznJJ4cmw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/wdUeat48hb0Hj9S0gyxi8g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/78LwKKqlp0jtj4gsPoXe2w",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -338,21 +398,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Ji66HVt4RkU76g1C-9g37g",
+        "url": "https://videonode.de/iframe3/p2p/6uGSf_rVX-tGlQznJJ4cmw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/UTNptRk2d-dFvemI35qhrg",
+        "url": "https://videonode.de/iframe3/cast/wdUeat48hb0Hj9S0gyxi8g",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/m78WxpcONFRhIf_ppfIOAQ",
+        "url": "https://videonode.de/iframe3/hydrax/78LwKKqlp0jtj4gsPoXe2w",
         "default": false
       }
     ],
