@@ -1,5 +1,47 @@
 [
   {
+    "nama": "Proxies",
+    "judul": "Proxies (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-proxies-2026-lk21.jpg",
+    "rating": "7.5",
+    "quality": "HD",
+    "durasi": "2j 9m",
+    "genre": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "sinopsis": "Seorang pria masuk ke kantor polisi untuk memberikan pengakuan, namun tak lama kemudian ia mengungkap sebuah rencana besar yang memicu permainan rumit yang terkait dengan sebuah pembunuhan yang mustahil.\n\nSubtitle: workkeerr\n\nSutradara: Oriol Paulo\n\nBintang Film: Eduard Fernandez, Mario Casas, Blanca Suarez, Nicolas Francella, Alexandra Jimenez\n\nNegara: Spain\n\nVotes: 832\n\nRelease: 11 Dec 2026\n\nUpdated: 12 Dec 2026 15:37:02",
+    "slug": "proxies-2026",
+    "source": "https://tv13.lk21official.cc/proxies-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/NVSwjmYdAj0qGF0o8HKN_Q",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/m2wEPBYlSJvYQpI1uiZmKQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/rjUeLB7gBPbNHBI3xjeObw",
+        "default": false
+      }
+    ],
+    "id": 681,
+    "is_new": true
+  },
+  {
     "nama": "Slow Light",
     "judul": "Slow Light (2022)",
     "tahun": "2022",
@@ -38,8 +80,7 @@
         "default": false
       }
     ],
-    "id": 680,
-    "is_new": true
+    "id": 680
   },
   {
     "nama": "Bad Day",
