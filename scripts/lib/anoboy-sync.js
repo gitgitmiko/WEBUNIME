@@ -1268,6 +1268,7 @@ export async function syncAnoboyLatest(dataDir, extraDirs = [], opts = {}) {
     addedPlayers: 0,
     slugs: [],
   };
+  const newSeries = [];
 
   try {
     const listings = [];
@@ -1310,6 +1311,7 @@ export async function syncAnoboyLatest(dataDir, extraDirs = [], opts = {}) {
           });
           if (stats.matched) totals.matched += 1;
           totals.added += stats.addedAnime;
+          if (stats.addedAnime) newSeries.push(seriesSlug);
           totals.addedEps += stats.addedEps;
           totals.addedPlayers += stats.addedPlayers;
           if (stats.addedAnime || stats.addedPlayers || stats.addedEps) {
@@ -1324,6 +1326,15 @@ export async function syncAnoboyLatest(dataDir, extraDirs = [], opts = {}) {
     }
 
     await saveAll(loaded);
+    // Seri baru terlacak di tengah musim: halaman terbaru cuma memuat episode terakhir → ambil semua dari kategori.
+    for (const slug of new Set(newSeries)) {
+      try {
+        const r = await syncAnoboySeries(dataDir, extraDirs, slug);
+        totals.addedEps += r.addedEps;
+      } catch (err) {
+        console.warn(`[anoboy-sync] backfill ${slug}:`, err.message);
+      }
+    }
     console.log("[anoboy-sync] selesai", {
       checked: totals.checked,
       matched: totals.matched,
