@@ -1353,7 +1353,7 @@ async function scrapeSeriesCategoryPage(page, slug, n) {
   const url = n <= 1 ? `${anoboyBase()}/${slug}/` : `${anoboyBase()}/${slug}/page/${n}/`;
   await page.goto(url, { waitUntil: "domcontentloaded", timeout: 90000 });
   await page.waitForTimeout(1200);
-  return page.evaluate(() => {
+  return page.evaluate((slug) => {
     const items = [];
     const seen = new Set();
     for (const a of document.querySelectorAll(".column-content a")) {
@@ -1368,9 +1368,10 @@ async function scrapeSeriesCategoryPage(page, slug, n) {
         thumbnail: img?.src || "",
       });
     }
-    const max = (document.body?.innerText || "").match(/Page\s+\d+\s+of\s+(\d+)/i);
-    return { items, maxPages: max ? Number(max[1]) : 1 };
-  });
+    // Jangan pakai teks "Page 1 of N": angka tombol halaman menempel ("Page 1 of 41234").
+    const nums = [...document.querySelectorAll(`a[href*='/${slug}/page/']`)].map((a) => Number(a.href.match(/\/page\/(\d+)\/?$/)?.[1]) || 0);
+    return { items, maxPages: Math.max(1, ...nums) };
+  }, slug);
 }
 
 /**
