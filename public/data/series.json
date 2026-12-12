@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tantara-2026-lk21.jpg",
     "rating": "8.0",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -77,6 +77,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Tantara - Season 1 Episode 3 (2026)",
+        "slug": "tantara-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/J8uTGKewO4_iat7iQEe0NA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/EGfFs17pt3YTMFKThWQqHg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/1So4MaZtcws08Q_E_4N4kg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Tantara - Season 1 Episode 4 (2026)",
+        "slug": "tantara-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/YoQdz6Z2tX_dSEInYjNk2g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/BfOzU87At0HrQDsYQ4qm1A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/B4Joc-VYfdQ1IunVPEs_xQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -84,26 +144,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/jA6QcEnO7bxDaDRCIKi3Vg",
+        "url": "https://videonode.de/iframe3/p2p/YoQdz6Z2tX_dSEInYjNk2g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/oKOD4vzwRoyFswSTfd_ILg",
+        "url": "https://videonode.de/iframe3/cast/BfOzU87At0HrQDsYQ4qm1A",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Qo3gOoAKJrZQdqYUHtuL9A",
+        "url": "https://videonode.de/iframe3/hydrax/B4Joc-VYfdQ1IunVPEs_xQ",
         "default": false
       }
     ],
-    "id": 802,
-    "is_new": true
+    "id": 802
   },
   {
     "type": "series",
