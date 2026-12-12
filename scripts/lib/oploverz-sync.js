@@ -217,7 +217,10 @@ export async function fetchSeries(slug, opts = {}) {
   const meta = metaFromSeries(data.series);
   const list = [...(data.episodes || [])];
   const byNewest = [...list].sort((a, b) => (episodeNumber(b.episodeNumber) ?? 0) - (episodeNumber(a.episodeNumber) ?? 0));
-  const wanted = new Set(opts.recent ? byNewest.slice(0, opts.recent) : list);
+  // Episode yang belum punya server Oploverz di katalog (opts.have) tetap diambil, agar seri baru tidak cuma N episode terakhir.
+  const wanted = new Set(
+    opts.recent ? [...byNewest.slice(0, opts.recent), ...list.filter((e) => !opts.have?.has(episodeNumber(e.episodeNumber)))] : list,
+  );
   for (const e of list) {
     if (e.streamUrl || !wanted.has(e) || e.episodeNumber == null) continue;
     try {
@@ -662,11 +665,30 @@ export async function syncOploverz(dirs, opts = {}) {
   if (opts.limit) targets = targets.slice(0, opts.limit);
   console.log(`[oploverz] ${targets.length} seri akan diambil`);
 
+  const animePacks = await Promise.all(
+    dirs.map(async (dir) => {
+      const file = join(dir, "anime.json");
+      return { file, items: await readArray(file) };
+    }),
+  );
+  const haveOploverz = (slug) => {
+    const have = new Set();
+    for (const pack of animePacks) {
+      for (const row of pack.items) {
+        if (!row?.oploverz_slugs?.includes(slug)) continue;
+        for (const ep of row.episodes || []) {
+          if (ep.players?.some((p) => p.source === "oploverz")) have.add(Number(ep.episode));
+        }
+      }
+    }
+    return have;
+  };
+
   const failed = [];
   let done = 0;
   const fetched = await mapPool(targets, CONCURRENCY, async (t) => {
     try {
-      const s = await fetchSeries(t.slug, { recent: opts.recentEpisodes });
+      const s = await fetchSeries(t.slug, { recent: opts.recentEpisodes, have: haveOploverz(t.slug) });
       done += 1;
       if (done % 25 === 0 || done === targets.length) {
         console.log(`[oploverz] ${done}/${targets.length} seri terambil`);
@@ -685,12 +707,6 @@ export async function syncOploverz(dirs, opts = {}) {
   const series = ok.filter((s) => !isMovie(s));
   const movies = opts.movies === false ? [] : ok.filter(isMovie);
 
-  const animePacks = await Promise.all(
-    dirs.map(async (dir) => {
-      const file = join(dir, "anime.json");
-      return { file, items: await readArray(file) };
-    }),
-  );
   const result = {
     domain: base(),
     fetched: ok.length,
