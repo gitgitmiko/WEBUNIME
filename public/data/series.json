@@ -1,13 +1,89 @@
 [
   {
     "type": "series",
+    "nama": "Grifters",
+    "judul": "Grifters (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-grifters-2026-lk21.jpg",
+    "rating": "7.0",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "Crime"
+    ],
+    "sinopsis": "Lelah karena selalu kehabisan uang dan terbebani utang keluarga, Gabriel tergoda untuk bergabung dengan teman-temannya yang penipu, yang melakukan penipuan daring dan menikmati hidup mewah.\n\nSutradara: Kaique Alves\n\nBintang Film: Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika\n\nNegara: Brazil\n\nVotes: 100",
+    "slug": "grifters-2026",
+    "source": "https://tv1.nontondrama.vip/grifters-2026",
+    "list_source": "https://tv13.lk21official.cc/grifters-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Grifters - Season 1 Episode 1 (2026)",
+        "slug": "grifters-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/grifters-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/wZk7s_CSGCeC9ETekisXWw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-QIdBz4mVnkrUTudaWiymA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/qyjFUfrzC_5gU1vcDIN7IA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/wZk7s_CSGCeC9ETekisXWw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/-QIdBz4mVnkrUTudaWiymA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/qyjFUfrzC_5gU1vcDIN7IA",
+        "default": false
+      }
+    ],
+    "id": 806,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "One of a Kind Romance",
     "judul": "One of a Kind Romance (2026)",
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-one-kind-romance-2026-lk21.jpg",
     "rating": "5.0",
-    "durasi": "9 eps · S.1",
-    "episodes_count": 9,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -287,6 +363,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "One of a Kind Romance - Season 1 Episode 10 (2026)",
+        "slug": "one-kind-romance-season-1-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/one-kind-romance-season-1-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/SD0RXaP1YLK957b6r29Owg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-Dcv-Gg2Cct5i1TyrDiDZg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/XuYA1oxDyBJaSy7FV-L5nQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -294,21 +400,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/avR1w0BMubpoYnjpunkpUg",
+        "url": "https://videonode.de/iframe3/p2p/SD0RXaP1YLK957b6r29Owg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/DnDEn1tBVt-JIGmVZ9b9tg",
+        "url": "https://videonode.de/iframe3/cast/-Dcv-Gg2Cct5i1TyrDiDZg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/JFgtOzSsY2E0TdSHf93S3A",
+        "url": "https://videonode.de/iframe3/hydrax/XuYA1oxDyBJaSy7FV-L5nQ",
         "default": false
       }
     ],
@@ -546,8 +652,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-i-kept-lying-until-sunflowers-withered-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "5 eps · S.1",
-    "episodes_count": 5,
+    "durasi": "20 eps · S.1",
+    "episodes_count": 20,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -706,28 +812,464 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 6 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-6-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-6-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/DyJbfpyXB4oTQUkerqwP_g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/qM0Bjnea2H75HklZTiU2XA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/O8_TUC94OkP16PH5wt2O6w",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 7 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ZgVahIGQJW02mMWCfoxqMA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/lucE2NqkfzxsBgj_tT6ZTQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/EoL3Mm5Dl6vtz4ZybElp9Q",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 8,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 8 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-8-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-8-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/FN78Ae5ozRc3gMLT4G674w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ZicM-t0jXaTVaRnkTJw3bg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/4IgIKDo13oZNZWoBlvg2LA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 9 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Cp_7C1i-Ww96RDftsWvX1w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/INKLXYSQoAdDTry0Wc2MGg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ze4JFpgnDuUKMO4RdtVrTw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 10 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/72aycehZxbI0-cYlTLBpRg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/r0ZVIJRGHKztaL5O_FVJZg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/3qqLONhgxwzyetRhW0YJZg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 11 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/hzjT9Xkfw7YH9Iyr49iq7A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/H-Vv9STNuDEroxKdFVtyWg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/zyxTokQgPJGN9L9n3SWz3g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 12,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 12 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-12-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-12-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/0xU3kn7R17fSQVneU8KbuA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/fUQDl_udqXl6151oUWI0hA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/GdRI7tMQof7kURDSWwiEWw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 13,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 13 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-13-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-13-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/_8CjJ0jAcbDoDHY_M0t8mg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/tz-U3xhwmPXInCSrkAXbkw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/lKmydCkLNt_bRO0ZEH6xHQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 14,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 14 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-14-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-14-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/mBENxhIoZ5GYXjHK4At4AA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/SA8tu11gTHbT0vqbgQtD9w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/cz-1GLAVbhY7TU9nRVJ-VQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 15,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 15 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-15-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-15-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/wfYc2hI-hX4erCneaH4j5Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/WUYze_MRMIUvFTup6TqK4Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/BHhiL8T1YKYrE8-GvKiVfw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 16,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 16 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-16-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-16-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/HTDxhtCF8SoSSz8W_PxO8g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/4QEba-5KCpoto5HBkz4IYg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/h-KX6IqVu1loupTidEBg-w",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 17,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 17 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-17-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-17-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/B1Ka-HPcZTXBvT2OZMUO8w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Dj4ZLldp2yrH1SETo3R8_g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/N_RjUP7A6oldvuzuVhShlg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 18,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 18 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-18-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-18-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/6Ux6kRfqv5aqIjsTqXskYA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/8vhLaGeYB_PlQUdtl09Ezw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/HUuC57rV6ARfujvP67BfMA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 19,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 19 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-19-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-19-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/gWMFDqUr3dSqmTCJ87inEA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/lxyj2KHpqf9dlTq_RWSuAw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/H7rWiJbPoszuDu9m53a3oQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 20,
+        "title": "I Kept Lying Until the Sunflowers Withered - Season 1 Episode 20 (2026)",
+        "slug": "i-kept-lying-until-sunflowers-withered-season-1-episode-20-2026",
+        "source": "https://tv1.nontondrama.vip/i-kept-lying-until-sunflowers-withered-season-1-episode-20-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/6MZnBlZmuZZA4I4AKl5Thw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/4v288nGrKO35x6-f5uGpuQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "p2p",
-        "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/v4oST9ww7184pr6qWEZBWw",
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/6MZnBlZmuZZA4I4AKl5Thw",
         "default": true
       },
       {
         "no": 2,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/k4NlQ3AQE7iu_ozxeQ0JQw",
-        "default": false
-      },
-      {
-        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/ZGEfh1gfCwOspXryiVCb2w",
+        "url": "https://videonode.de/iframe3/hydrax/4v288nGrKO35x6-f5uGpuQ",
         "default": false
       }
     ],
