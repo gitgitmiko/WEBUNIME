@@ -373,13 +373,30 @@ async function mergeAnimeLatestFeed(dataDir, listings) {
       feed_rank: rank.has(`${row.anime_slug}#${row.episode}`)
         ? rank.get(`${row.anime_slug}#${row.episode}`)
         : 9999, // tidak ada di scrape ini → peringkat lama basi, urutkan by released_at saja
-    }))
+    }));
+  const out = finalizeFeed(merged);
+  await writeFile(file, JSON.stringify(out, null, 2) + "\n", "utf8");
+  return out;
+}
+
+/**
+ * Buang episode yang tercatat lebih baru dari episode berikutnya judul yang sama: itu episode lama
+ * yang terbaca ulang dari halaman 2 setelah terpotong batas 80 (released_at = waktu scrape, bukan rilis).
+ */
+function finalizeFeed(rows) {
+  const keep = rows.filter(
+    (r) =>
+      !rows.some(
+        (x) =>
+          x.anime_slug === r.anime_slug &&
+          Number(x.episode) > Number(r.episode) &&
+          String(x.released_at || "") < String(r.released_at || ""),
+      ),
+  );
+  return keep
     .sort(feedOrder)
     .slice(0, 80)
     .map((row, idx) => ({ ...row, id: idx + 1 }));
-
-  await writeFile(file, JSON.stringify(merged, null, 2) + "\n", "utf8");
-  return merged;
 }
 
 /** Terbaru dulu (released_at); rilis bersamaan (satu scrape) → posisi di feed sumber. */
@@ -438,8 +455,7 @@ export async function addCatalogEpisodesToFeed(dataDir, before) {
     added += 1;
   }
   if (!added) return 0;
-  const merged = feed.sort(feedOrder).slice(0, 80).map((r, idx) => ({ ...r, id: idx + 1 }));
-  await writeFile(file, JSON.stringify(merged, null, 2) + "\n", "utf8");
+  await writeFile(file, JSON.stringify(finalizeFeed(feed), null, 2) + "\n", "utf8");
   return added;
 }
 
