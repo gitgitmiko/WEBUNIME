@@ -1323457,8 +1323457,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/0ae76453-5d9b-4abe-9c41-9b013e199629.jpg",
     "rating": "",
     "votes": "",
-    "durasi": "22 eps",
-    "episodes_count": 22,
+    "durasi": "23 eps",
+    "episodes_count": 23,
     "genre": [
       "Drama",
       "Shounen",
@@ -1324333,29 +1324333,63 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 23,
+        "title": "Diamond no Ace Season 4: Act II Part 2 Episode 23",
+        "slug": "diamond-no-ace-season-4-act-ii-part-2-episode-23",
+        "source": "https://aku.oploverz.diy/series/diamond-no-ace-season-4-act-ii-part-2/episode/23",
+        "date": "",
+        "released_at": "2026-12-13T12:35:49.097Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/QIHvIIs5as",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/QdYVG1xxSQ",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/HXUhK7EoJR",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/rmtuN0MEb",
+        "label": "Oploverz Filedon 720p",
+        "url": "https://filedon.co/embed/QIHvIIs5as",
         "default": true,
         "source": "oploverz",
         "no": 1
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/CYUVJCaKo",
+        "label": "Oploverz Filedon 1080p",
+        "url": "https://filedon.co/embed/QdYVG1xxSQ",
         "default": false,
         "source": "oploverz",
         "no": 2
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/n9z2NuZBD",
+        "label": "Oploverz Filedon 480p",
+        "url": "https://filedon.co/embed/HXUhK7EoJR",
         "default": false,
         "source": "oploverz",
         "no": 3
