@@ -184801,8 +184801,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/10/film-squall-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "9 eps · S.1",
+    "episodes_count": 9,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -185051,6 +185051,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "SQUALL - Season 1 Episode 9 (2026)",
+        "slug": "squall-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/squall-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Ng4IjkeiTxQXrmELuwM7mw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Hs9AKX8suYpImQYeK-CfAw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/pLn4_FYmMCVjysujrSypWQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -185058,21 +185088,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/9ZMo4wrU5IDlgZ9veX3geA",
+        "url": "https://videonode.de/iframe3/p2p/Ng4IjkeiTxQXrmELuwM7mw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/vnwKjIutEjBv47kSwx3ylQ",
+        "url": "https://videonode.de/iframe3/cast/Hs9AKX8suYpImQYeK-CfAw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/qshw8sY1Z4h4a0EA9KyJiQ",
+        "url": "https://videonode.de/iframe3/hydrax/pLn4_FYmMCVjysujrSypWQ",
         "default": false
       }
     ],
