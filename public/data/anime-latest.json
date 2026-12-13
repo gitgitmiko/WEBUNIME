@@ -11,7 +11,6 @@
     "released_on": "",
     "released_at": "2026-12-13T11:02:49.337Z",
     "feed_rank": 0,
-    "is_new": true,
     "id": 1
   },
   {
@@ -26,7 +25,6 @@
     "released_on": "",
     "released_at": "2026-12-13T11:02:49.337Z",
     "feed_rank": 1,
-    "is_new": true,
     "id": 2
   },
   {
@@ -1038,20 +1036,6 @@
     "id": 74
   },
   {
-    "anime_slug": "kashita-maryoku",
-    "nama": "Kashita Maryoku",
-    "judul": "Kashita Maryoku",
-    "episode": 10,
-    "episode_slug": "kashita-maryoku-episode-10",
-    "episode_source": "https://v2.samehadaku.how/kashita-maryoku-episode-10/",
-    "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-5-300x169.jpg",
-    "source": "https://v2.samehadaku.how/anime/kashita-maryoku/",
-    "released_on": "",
-    "released_at": "2026-12-06T06:03:07.560Z",
-    "feed_rank": 40,
-    "id": 75
-  },
-  {
     "anime_slug": "ao-no-hako-season-2",
     "nama": "Ao no Hako Season 2",
     "judul": "Ao no Hako Season 2",
@@ -1063,6 +1047,20 @@
     "released_on": "",
     "released_at": "2026-12-06T10:02:45.277Z",
     "feed_rank": 41,
+    "id": 75
+  },
+  {
+    "anime_slug": "kashita-maryoku",
+    "nama": "Kashita Maryoku",
+    "judul": "Kashita Maryoku",
+    "episode": 10,
+    "episode_slug": "kashita-maryoku-episode-10",
+    "episode_source": "https://v2.samehadaku.how/kashita-maryoku-episode-10/",
+    "thumbnail": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-5-300x169.jpg",
+    "source": "https://v2.samehadaku.how/anime/kashita-maryoku/",
+    "released_on": "",
+    "released_at": "2026-12-06T06:03:07.560Z",
+    "feed_rank": 42,
     "id": 76
   },
   {
@@ -1076,7 +1074,7 @@
     "source": "https://v2.samehadaku.how/anime/magical%e2%98%85explorer/",
     "released_on": "",
     "released_at": "2026-12-05T19:02:47.930Z",
-    "feed_rank": 41,
+    "feed_rank": 43,
     "id": 77
   },
   {
@@ -1090,7 +1088,7 @@
     "source": "https://v2.samehadaku.how/anime/zombie-sagashitemasu/",
     "released_on": "",
     "released_at": "2026-12-05T17:32:56.546Z",
-    "feed_rank": 42,
+    "feed_rank": 44,
     "id": 78
   },
   {
@@ -1104,7 +1102,7 @@
     "source": "https://v2.samehadaku.how/anime/romelia-senki/",
     "released_on": "",
     "released_at": "2026-12-05T16:33:12.624Z",
-    "feed_rank": 43,
+    "feed_rank": 45,
     "id": 79
   },
   {
@@ -1118,7 +1116,7 @@
     "source": "https://v2.samehadaku.how/anime/black-clover-season-2/",
     "released_on": "",
     "released_at": "2026-12-05T16:33:12.624Z",
-    "feed_rank": 44,
+    "feed_rank": 46,
     "id": 80
   }
 ]

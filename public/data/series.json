@@ -6722,8 +6722,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-yunchus-vengeance-2026-lk21.jpg",
     "rating": "7.0",
-    "durasi": "11 eps · S.1",
-    "episodes_count": 11,
+    "durasi": "13 eps · S.1",
+    "episodes_count": 13,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -7048,6 +7048,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 12,
+        "title": "Yunchu's Vengeance - Season 1 Episode 12 (2026)",
+        "slug": "yunchus-vengeance-season-1-episode-12-2026",
+        "source": "https://tv1.nontondrama.vip/yunchus-vengeance-season-1-episode-12-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/3KxR63_cNsNNI5wwqFaktw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/e9m5z9b9OmuN3r9J38H01w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/N2IghMcJN3tylbANC7rByg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 13,
+        "title": "Yunchu's Vengeance - Season 1 Episode 13 (2026)",
+        "slug": "yunchus-vengeance-season-1-episode-13-2026",
+        "source": "https://tv1.nontondrama.vip/yunchus-vengeance-season-1-episode-13-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/T1_1rySv9cIcgCMSx-WcoA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/1Xz0rMfPZdQbHD8CRu0rng",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/1v0buDUD-kJ8BupDur6LMA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -7055,21 +7115,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/yVwm1mOpFiO-pnjfmPK7zw",
+        "url": "https://videonode.de/iframe3/p2p/T1_1rySv9cIcgCMSx-WcoA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/V6IC180J1B3wcTXUj_rz4A",
+        "url": "https://videonode.de/iframe3/cast/1Xz0rMfPZdQbHD8CRu0rng",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/5ZA--UlvXZamIJUXYs8hiQ",
+        "url": "https://videonode.de/iframe3/hydrax/1v0buDUD-kJ8BupDur6LMA",
         "default": false
       }
     ],
