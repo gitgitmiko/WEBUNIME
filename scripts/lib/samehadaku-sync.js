@@ -374,18 +374,73 @@ async function mergeAnimeLatestFeed(dataDir, listings) {
         ? rank.get(`${row.anime_slug}#${row.episode}`)
         : 9999, // tidak ada di scrape ini → peringkat lama basi, urutkan by released_at saja
     }))
-    .sort((a, b) => {
-      // Prioritas: posisi di scrape terbaru, lalu released_at
-      const ra = a.feed_rank ?? 9999;
-      const rb = b.feed_rank ?? 9999;
-      if (ra !== rb && (ra < 9000 || rb < 9000)) return ra - rb;
-      return String(b.released_at || "").localeCompare(String(a.released_at || ""));
-    })
+    .sort(feedOrder)
     .slice(0, 80)
     .map((row, idx) => ({ ...row, id: idx + 1 }));
 
   await writeFile(file, JSON.stringify(merged, null, 2) + "\n", "utf8");
   return merged;
+}
+
+/** Terbaru dulu (released_at); rilis bersamaan (satu scrape) → posisi di feed sumber. */
+function feedOrder(a, b) {
+  const t = String(b.released_at || "").localeCompare(String(a.released_at || ""));
+  return t || (a.feed_rank ?? 9999) - (b.feed_rank ?? 9999);
+}
+
+/** Episode terakhir per judul di anime.json: Map<slug, nomor tertinggi>. */
+export async function snapshotLatestEpisodes(dataDir) {
+  const out = new Map();
+  for (const row of await readJsonArray(join(dataDir, "anime.json"))) {
+    const nums = (row.episodes || []).map((e) => Number(e.episode)).filter(Number.isFinite);
+    out.set(row.slug, nums.length ? Math.max(...nums) : 0);
+  }
+  return out;
+}
+
+/**
+ * Episode baru dari sumber selain Samehadaku (Oploverz/Anoboy) → feed "Anime Terbaru".
+ * Hanya episode di atas episode terakhir sebelum sync (backfill episode lama tidak masuk feed),
+ * satu baris per judul (episode tertinggi).
+ */
+export async function addCatalogEpisodesToFeed(dataDir, before) {
+  const now = new Date().toISOString();
+  const fresh = [];
+  for (const row of await readJsonArray(join(dataDir, "anime.json"))) {
+    if (!row?.slug) continue;
+    const prevMax = before.get(row.slug) ?? 0; // judul baru dari sync terbaru: episode tertingginya saja
+    const ep = (row.episodes || [])
+      .filter((e) => Number(e.episode) > prevMax && e.players?.length)
+      .sort((a, b) => Number(b.episode) - Number(a.episode))[0];
+    if (ep) fresh.push({ row, ep });
+  }
+  if (!fresh.length) return 0;
+  const file = join(dataDir, "anime-latest.json");
+  const feed = await readJsonArray(file);
+  const have = new Set(feed.map((r) => `${r.anime_slug}#${Number(r.episode)}`));
+  let added = 0;
+  for (const { row, ep } of fresh) {
+    if (have.has(`${row.slug}#${Number(ep.episode)}`)) continue;
+    feed.push({
+      anime_slug: row.slug,
+      nama: row.nama || row.judul,
+      judul: row.judul || row.nama,
+      episode: Number(ep.episode),
+      episode_slug: ep.slug || `${row.slug}-episode-${ep.episode}`,
+      episode_source: ep.source || "",
+      thumbnail: row.thumbnail || "",
+      source: row.source || "",
+      released_on: "",
+      released_at: now,
+      feed_rank: 9999,
+      is_new: true,
+    });
+    added += 1;
+  }
+  if (!added) return 0;
+  const merged = feed.sort(feedOrder).slice(0, 80).map((r, idx) => ({ ...r, id: idx + 1 }));
+  await writeFile(file, JSON.stringify(merged, null, 2) + "\n", "utf8");
+  return added;
 }
 
 /** Daftar anime-movie (sama pola animpost). */

@@ -10,7 +10,12 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import { chromium } from "playwright";
-import { syncSamehadakuCatalog, checkSamehadakuFirstPage } from "./samehadaku-sync.js";
+import {
+  addCatalogEpisodesToFeed,
+  checkSamehadakuFirstPage,
+  snapshotLatestEpisodes,
+  syncSamehadakuCatalog,
+} from "./samehadaku-sync.js";
 import { syncAnoboyLatest } from "./anoboy-sync.js";
 import { checkAnoboyMoviesFirstPage, syncAnoboyMovies } from "./anoboy-movies.js";
 import { migrateAnoboyHosts, resolveAnoboyBase } from "./anoboy-domain.js";
@@ -1594,6 +1599,12 @@ export async function syncCatalogIncremental(rootDir, opts = {}) {
       };
     }
 
+    // Patokan episode terakhir sebelum Anoboy/Oploverz → episode baru mereka ikut feed terbaru.
+    const feedBefore = new Map();
+    for (const dir of [dataDir, mobileDir]) {
+      feedBefore.set(dir, await snapshotLatestEpisodes(dir).catch(() => new Map()));
+    }
+
     try {
       // Domain Anoboy sering pindah: cari yang aktif + pindahkan URL lama di katalog.
       await resolveAnoboyBase();
@@ -1634,6 +1645,15 @@ export async function syncCatalogIncremental(rootDir, opts = {}) {
     } catch (err) {
       console.warn("[sync] oploverz:", err.message);
       results.oploverz = { fetched: 0, matched: 0, added: 0, error: err.message };
+    }
+
+    for (const dir of [dataDir, mobileDir]) {
+      try {
+        const n = await addCatalogEpisodesToFeed(dir, feedBefore.get(dir));
+        if (n) console.log(`[catalog-sync] feed terbaru +${n} episode Anoboy/Oploverz (${dir})`);
+      } catch (err) {
+        console.warn("[sync] feed terbaru:", err.message);
+      }
     }
 
     // Rewrite host player lama → baru di seluruh JSON (alias map).
