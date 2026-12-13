@@ -1193,7 +1193,7 @@ async function mergeSeriesLatestFeed(dataDir, listings) {
       const key = `${row.series_slug}#${row.season || 1}#${row.episode}`;
       return {
         ...row,
-        feed_rank: rank.has(key) ? rank.get(key) : (row.feed_rank ?? 9999),
+        feed_rank: rank.has(key) ? rank.get(key) : 9999, // tidak ada di scrape ini → peringkat lama basi
       };
     })
     .sort((a, b) => {

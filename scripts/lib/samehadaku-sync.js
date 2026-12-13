@@ -372,7 +372,7 @@ async function mergeAnimeLatestFeed(dataDir, listings) {
       ...row,
       feed_rank: rank.has(`${row.anime_slug}#${row.episode}`)
         ? rank.get(`${row.anime_slug}#${row.episode}`)
-        : row.feed_rank ?? 9999,
+        : 9999, // tidak ada di scrape ini → peringkat lama basi, urutkan by released_at saja
     }))
     .sort((a, b) => {
       // Prioritas: posisi di scrape terbaru, lalu released_at
