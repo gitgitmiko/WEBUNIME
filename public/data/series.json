@@ -172365,8 +172365,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/10/film-rainmaker-2025-lk21.jpg",
     "rating": "7.1",
-    "durasi": "17 eps · S.2",
-    "episodes_count": 17,
+    "durasi": "18 eps · S.2",
+    "episodes_count": 18,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -172880,6 +172880,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "The Rainmaker - Season 2 Episode 8 (2025)",
+        "slug": "rainmaker-season-2-episode-8-2025",
+        "source": "https://tv1.nontondrama.vip/rainmaker-season-2-episode-8-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/6ntXMThfNqIYP1BflSvNqQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/JtAbiRqhNp1kI_Py8xKbqg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/GrM97wTJ57wrBPqj03z-cQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -172887,21 +172917,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/axyGpkX3fk3xFCdGjV2mDA",
+        "url": "https://videonode.de/iframe3/p2p/6ntXMThfNqIYP1BflSvNqQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/r_YXDnxGsaEYSYse6RrQeg",
+        "url": "https://videonode.de/iframe3/cast/JtAbiRqhNp1kI_Py8xKbqg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/pRnNowr-IFNsFEoHf05n0w",
+        "url": "https://videonode.de/iframe3/hydrax/GrM97wTJ57wrBPqj03z-cQ",
         "default": false
       }
     ],
