@@ -74543,8 +74543,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-still-family-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "16 eps · S.1",
-    "episodes_count": 16,
+    "durasi": "17 eps · S.1",
+    "episodes_count": 17,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -75034,6 +75034,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 17,
+        "title": "Still a Family - Season 1 Episode 17 (2026)",
+        "slug": "still-family-season-1-episode-17-2026",
+        "source": "https://tv1.nontondrama.vip/still-family-season-1-episode-17-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/EqlSg-ASZY2IbK2Dof4img",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/pmt0nvaonF0-RWeZe6iqrg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/SDQT_X1Wyy71ESqMfJE9Dg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -75041,21 +75071,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/nPKuoYyDpeeHunn_qRP8yw",
+        "url": "https://videonode.de/iframe3/p2p/EqlSg-ASZY2IbK2Dof4img",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/2WNnk_lraXrzn0YoXi9jqg",
+        "url": "https://videonode.de/iframe3/cast/pmt0nvaonF0-RWeZe6iqrg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/PgKe9OIrrbv8v-XZVb4EBQ",
+        "url": "https://videonode.de/iframe3/hydrax/SDQT_X1Wyy71ESqMfJE9Dg",
         "default": false
       }
     ],
