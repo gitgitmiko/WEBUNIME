@@ -1,5 +1,45 @@
 [
   {
+    "nama": "Sink",
+    "judul": "Sink (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sink-2026-lk21.jpg",
+    "rating": "6.9",
+    "quality": "HD",
+    "durasi": "1j 28m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Ketika putranya yang masih remaja dan sedang menempuh tahun terakhir sekolahnya diskors akibat ledakan emosi yang mengkhawatirkan, ibunya, Nadia, bertekad untuk membantunya sambil meyakinkan diri sendiri bahwa sang anak hanya membutuhkan bimbingan. Namun, seiring kondisi mental Basil yang perlahan-lahan memburuk, ia mengabaikan tanda-tanda peringatan dan semakin tenggelam dalam penyangkalan saat bencana semakin mendekat.\n\nSubtitle: workkeerr\n\nSutradara: Zain Duraie\n\nBintang Film: Clara Khoury, Mohammad Nizar, Wissam tobelieh, Anton Qasir, Tara Al Rifai\n\nNegara: France\n\nVotes: 67\n\nRelease: 28 Aug 2026\n\nUpdated: 14 Dec 2026 18:08:02",
+    "slug": "sink-2026",
+    "source": "https://tv13.lk21official.cc/sink-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/XYnyaGVbsQAw3pehekZiBg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/0t4JnJL63Qn7ZP2BkwDdQw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/jOLDtf22OPaoAZ2vwmizbw",
+        "default": false
+      }
+    ],
+    "id": 692,
+    "is_new": true
+  },
+  {
     "nama": "Derek vs Derek",
     "judul": "Derek vs Derek (2026)",
     "tahun": "2026",
@@ -36,8 +76,7 @@
         "default": false
       }
     ],
-    "id": 691,
-    "is_new": true
+    "id": 691
   },
   {
     "nama": "A Light That Never Goes Out",
