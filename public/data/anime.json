@@ -27561,8 +27561,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Doumo,%20Suki%20na%20Hito%20ni%20Horegusuri%20wo%20Irai%20sareta%20Majo%20desu.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "24 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Fantasy",
       "Romance Josei"
@@ -28200,17 +28200,54 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 11",
+        "slug": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-episode-11",
+        "source": "https://samehadaku.ba/2026/12/14/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-14T13:30:28.131Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/tr791x1xh2u3",
+            "default": true,
+            "post": "11114",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/tr791x1xh2u3",
+            "default": false,
+            "post": "11114",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/2To2mQwK#4uag5W_ClCIUnNPB2cqACctbVloEkBfWy3mIHoMPHAw",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/tr791x1xh2u3",
         "default": true,
-        "post": "55843",
-        "nume": "5"
+        "post": "11114",
+        "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/tr791x1xh2u3",
+        "default": false,
+        "post": "11114",
+        "nume": "2"
       }
     ],
     "id": 68,
@@ -28642,7 +28679,7 @@
     "rating": "6.8",
     "votes": "",
     "durasi": "23 Menit",
-    "episodes_count": 10,
+    "episodes_count": 11,
     "genre": [
       "Fantasy",
       "Seinen"
@@ -29219,79 +29256,40 @@
             "no": 8
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Tensei Goblin dakedo Shitsumon Aru? Episode 11",
+        "slug": "tensei-goblin-dakedo-shitsumon-aru-episode-11",
+        "source": "https://oploverz.xin/series/tensei-goblin-dakedo-shitsumon-aru/episode/11",
+        "date": "",
+        "released_at": "2026-12-14T13:26:39.759Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/ioPsLbgunJ",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/3CZ3VbTI#Xcrtj_XjT5tlULntnf4Xx2R4ORYNu601LAZ8IR5NvTo",
-        "default": true,
-        "post": "55840",
-        "nume": "5"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzgPwoUrcMfPQYBwL2-d-a64P0BmLGwgiMAfjJH8FaPS3ZuqUoZ_X0X9h_1YBenxiNciWCgahcdcDMs4KWC3dppjlv9Hjseb90FV3vL3jtg1xBMG_QXsJNKpekuG4SPC3r_KPY",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dy3JdiIYKMT_z9mOyPTsmVfJYQB5JTlkquaoZDH8hjgBZM_TE47M5hd072J1fx1u5XJl5VhlNdLhtq9ggKii-YYhwG5UV7IPJ5c8HCkCzLJJsq_d0J9j8Lu_oQUagLcU9ZZy_k",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/bhgLeqso618P",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/u2FN8iO6RQPg",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/SIEFgmUEp3M1",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 7,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/8CtAWR1kiAPj",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/SMvAnHCOT",
-        "default": false,
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/ioPsLbgunJ",
+        "default": true,
         "source": "oploverz",
-        "no": 8
+        "no": 1
       }
     ],
     "id": 70,
     "studio": "Bakkka",
     "sumber": "Web Manga",
-    "oploverz_source": "https://aku.oploverz.diy/series/tensei-goblin-dakedo-shitsumon-aru",
+    "oploverz_source": "https://oploverz.xin/series/tensei-goblin-dakedo-shitsumon-aru",
     "oploverz_slugs": [
       "tensei-goblin-dakedo-shitsumon-aru"
     ]
