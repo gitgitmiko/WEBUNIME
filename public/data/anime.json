@@ -27076,8 +27076,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Mahou%20Shoujo%20Ikusei%20Keikaku%20Restart.jpg",
     "rating": "6.7",
     "votes": "",
-    "durasi": "24 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Action"
     ],
@@ -27528,24 +27528,54 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Mahou Shoujo Ikusei Keikaku: Restart Episode 11",
+        "slug": "mahou-shoujo-ikusei-keikaku-restart-episode-11",
+        "source": "https://samehadaku.ba/2026/12/14/mahou-shoujo-ikusei-keikaku-restart-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-14T19:00:23.461Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/7tbn4jzc0y2v",
+            "default": true,
+            "post": "11117",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/7tbn4jzc0y2v",
+            "default": false,
+            "post": "11117",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzEZZW7ySX4rOFI2uzsxJYoB3VGcfc3nw9a0CMWxJsIAvirMTlVbttzKv5yoha-fuHrC35E6HM_3W01MDQXfP9qFQqwESyDrgO8TWyYuJzzbxa9rI5PZ6CZ4bbTREScxUyR0SVZ",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/7tbn4jzc0y2v",
         "default": true,
-        "source": "anoboy"
+        "post": "11117",
+        "nume": "1"
       },
       {
         "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzvq9c73eczrRvX6QsnqLeavuUqCI5kMtyNXrCz-6SkQ28rgo9XgE2CT0JJkLAiYeBzQ7WBwZOY4qRRM9jvA9FuwD3SbPtdN8XLYsfS6Pci7NmIHgwhagCfCAphFCqyk84QQz4-",
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/7tbn4jzc0y2v",
         "default": false,
-        "source": "anoboy"
+        "post": "11117",
+        "nume": "2"
       }
     ],
     "id": 67,
