@@ -28311,8 +28311,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Psyren.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 7,
+    "durasi": "8 eps",
+    "episodes_count": 8,
     "genre": [
       "Action",
       "Romance",
@@ -28687,6 +28687,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/5fFQdGx5ISn6",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 8,
+        "title": "Psyren Episode 8",
+        "slug": "psyren-episode-8",
+        "source": "https://anoboy.art/2026/12/psyren-episode-8/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzAmeDo1nX5LjgoltxIY3Hb-h8Hr-tAEMA4T-RiZP2YTsQ12l542jp0AGaeC3g59hEfW-3pvlEQYx2us4ZD_MxUn1vbiYOjECLPx2QdC-59eTzpToqkZCep_M_wkKYR-CcIoAgr",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxKaETXyi6VgU6mWHw1mMmF0iSGBrioodbx0I7XmyfYkOiDsobJ6LZBICHeWui2-ATqxxe3TAr6oWDUDHbd8FgOFZgIOWztqq3xKuAYuMDTMWTB0RtWmycqEFyIQF6OG6TmqRmZ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/Mm7v3t1scJHN",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/Ba71DBriF8h1",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/r21mDv8UH3O0",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/2FPAB0LfnC13",
             "default": false,
             "source": "anoboy"
           }
