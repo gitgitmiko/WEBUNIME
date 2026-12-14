@@ -27628,7 +27628,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Doumo,%20Suki%20na%20Hito%20ni%20Horegusuri%20wo%20Irai%20sareta%20Majo%20desu.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "11 eps",
+    "durasi": "24 Menit",
     "episodes_count": 11,
     "genre": [
       "Fantasy",
@@ -28293,6 +28293,54 @@
             "default": false,
             "post": "11114",
             "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyWTD6p-CZrR0OWVuCrhQuF7GnOOnV5AnJGsIAvXlqV_UtsmydzT4a85ilWGCYqBbCcJ9bROG9tCCC3TiQ21BiItIwTZboOO-Ic9KW3ADsDoN26Q0wtoDGSL5W81ut9lR1UQQY",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzokU_8y0cDDK91KEZMrc4AmcT3MWGmwUZqbACfI7vd5tv4DEVCS8nfADlXGD6xOZx_Fa9LLPcGjHA-ugbLAm_RWh58dA7ysH8TNt87DpHPRgmtd4Jbt5ujisM1fI9fjNVYz4c",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/2eFkY0HAMdX5",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/G7p33DcbqHhW",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 7,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/J5g0a0QXydfl",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 8,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/45XU8TfSFc5s",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -29335,24 +29383,120 @@
         "released_at": "2026-12-14T13:26:39.759Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxdfP6fZqT0uMNN41wyivDSYxCGmFXUEbrafJW-oP7APLeMDfjjyaO13yUIcL7LFxHVmmwmCSBhwPpNJzOnnfvpyE4ICLAbsE1U4ms8-R0OnJFJB6oi6Se-FiXMlUqq2SIjyR8o",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzSjcY0D9yJaAYzXFFHX6af6vbUpR1Rw4Mo5oTGFaNnjL6o2Yy_LB00ieyXmnKVF2diM4iDuvvwXO7EhXBp6jjJAx2EzJ6gIHrhuZEpyazT5ZUrdnDaio1D7qipzTeUuz5aXG5f",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/38e6IdDE4x02",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/25YEn67uh163",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/7yep5oHg4Rxt",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/8v8WgF6370mh",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/embed/ioPsLbgunJ",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxdfP6fZqT0uMNN41wyivDSYxCGmFXUEbrafJW-oP7APLeMDfjjyaO13yUIcL7LFxHVmmwmCSBhwPpNJzOnnfvpyE4ICLAbsE1U4ms8-R0OnJFJB6oi6Se-FiXMlUqq2SIjyR8o",
+        "default": true,
+        "source": "anoboy"
+      },
+      {
+        "no": 2,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzSjcY0D9yJaAYzXFFHX6af6vbUpR1Rw4Mo5oTGFaNnjL6o2Yy_LB00ieyXmnKVF2diM4iDuvvwXO7EhXBp6jjJAx2EzJ6gIHrhuZEpyazT5ZUrdnDaio1D7qipzTeUuz5aXG5f",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/38e6IdDE4x02",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/25YEn67uh163",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/7yep5oHg4Rxt",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/8v8WgF6370mh",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
         "url": "https://filedon.co/embed/ioPsLbgunJ",
-        "default": true,
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 7
       }
     ],
     "id": 70,
