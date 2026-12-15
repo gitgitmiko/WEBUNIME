@@ -1900,8 +1900,8 @@ async function resolveEmbedPath(sourceUrl) {
     const u = new URL(sourceUrl);
     const host = u.hostname;
 
-    // Anoboy/Blogspot + Mega: wajib direct (proxy → not found / layar hitam)
-    if (ANIME_DIRECT_EMBED_RE.test(host)) {
+    // Anoboy/Blogspot + Mega + Bstation: wajib direct (proxy → not found / layar hitam)
+    if (ANIME_DIRECT_EMBED_RE.test(host) || BILIBILI_RE.test(host)) {
       return sourceUrl;
     }
 
@@ -1966,9 +1966,65 @@ async function resolveEmbedPath(sourceUrl) {
   return data.embed || toProxyPath(play);
 }
 
+/**
+ * Bstation tidak punya player embed: halaman /id/play|video dirender 1280×800 lalu diperkecil
+ * dan dipotong ke kotak videonya. Posisi kotak beda antara layout HP & desktop Bstation;
+ * deteksi HP disamakan dengan regex isMobile milik Bstation (UA yang sama dibaca keduanya).
+ * Fullscreen aman: UA stylesheet :fullscreen membuang transform.
+ */
+const BILIBILI_RE = /(^|\.)bilibili\.tv$/i;
+const BILIBILI_FRAME = { w: 1280, h: 800 };
+const BILIBILI_CROP = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)
+  ? { x: 0, y: 64, w: 1280, h: 720 }
+  : { x: 32, y: 88, w: 840, h: 473 };
+let bilibiliResize = null;
+
+function isBilibiliUrl(url) {
+  try {
+    return BILIBILI_RE.test(new URL(url).hostname);
+  } catch {
+    return false;
+  }
+}
+
+function fitBilibiliFrame() {
+  const frame = $("#playerFrame");
+  const stage = frame?.parentElement;
+  if (!stage) return;
+  const c = BILIBILI_CROP;
+  const sw = stage.clientWidth;
+  const sh = stage.clientHeight;
+  const k = Math.min(sw / c.w, sh / c.h);
+  const tx = (sw - c.w * k) / 2 - c.x * k;
+  const ty = (sh - c.h * k) / 2 - c.y * k;
+  Object.assign(frame.style, {
+    inset: "0 auto auto 0",
+    width: `${BILIBILI_FRAME.w}px`,
+    height: `${BILIBILI_FRAME.h}px`,
+    transformOrigin: "0 0",
+    transform: `translate(${tx}px, ${ty}px) scale(${k})`,
+  });
+}
+
+/** Pasang/lepas mode potong Bstation sesuai server yang sedang diputar. */
+function applyBilibiliCrop(on) {
+  const frame = $("#playerFrame");
+  if (!frame) return;
+  bilibiliResize?.disconnect();
+  bilibiliResize = null;
+  if (!on) {
+    for (const k of ["inset", "width", "height", "transformOrigin", "transform"]) frame.style[k] = "";
+    return;
+  }
+  fitBilibiliFrame();
+  bilibiliResize = new ResizeObserver(fitBilibiliFrame);
+  bilibiliResize.observe(frame.parentElement);
+}
+
 function clearEmbed() {
   const frame = $("#playerFrame");
   if (!frame) return;
+  applyBilibiliCrop(false);
   frame.src = "about:blank";
   frame.classList.add("hidden");
 }
@@ -2000,6 +2056,7 @@ async function showEmbed(url) {
     if (reqId !== embedRequestId || currentServerUrl !== url) return;
 
     applyPlayerFramePolicy(embedPath);
+    applyBilibiliCrop(isBilibiliUrl(embedPath));
     frame.src = embedPath;
     frame.classList.remove("hidden");
     $("#playerPoster").classList.add("hidden");
