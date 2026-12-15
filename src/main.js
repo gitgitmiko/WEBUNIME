@@ -2042,6 +2042,11 @@ function applyBilibiliCrop(on, url = "") {
   frame.removeEventListener("load", onBilibiliFrameLoad);
   bilibiliGuard = on ? { url, loads: 0, restores: 0 } : null;
   if (on) frame.addEventListener("load", onBilibiliFrameLoad);
+  // Halaman HP Bstation otomatis membuka bstar://… 0,7 detik setelah dimuat; di Chrome Android tanpa
+  // aplikasinya, iframe berganti halaman error. Sandbox tanpa allow-popups/allow-top-navigation*
+  // memblokir navigasi ke skema aplikasi; script, cookie, dan fullscreen (atribut allow) tetap jalan.
+  if (on) frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-forms allow-presentation allow-orientation-lock");
+  else frame.removeAttribute("sandbox");
   // Navigasi yang diblokir X-Frame-Options (Google Play) tidak memicu event apa pun di halaman induk,
   // jadi pemulihan otomatis tidak mungkin → tombol muat ulang manual.
   $("#playerReloadBtn")?.classList.toggle("hidden", !on);
