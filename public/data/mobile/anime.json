@@ -106,8 +106,8 @@
     "thumbnail": "https://i3.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791303844-5053-160339.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni “Kyouka Point” wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?.",
     "related": [],
@@ -142,6 +142,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni “Kyouka Point” wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Episode 11",
+        "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaij-episode-11",
+        "source": "https://samehadaku.ba/2026/12/15/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-w-3/",
+        "date": "",
+        "released_at": "2026-12-15T16:30:24.309Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/k97jjeb4sx4a",
+            "default": true,
+            "post": "11122",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/k97jjeb4sx4a",
+            "default": false,
+            "post": "11122",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -149,18 +177,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://upbolt.to/e/a2hjpntbi99i",
+        "url": "https://upbolt.to/e/k97jjeb4sx4a",
         "default": true,
-        "post": "11061",
+        "post": "11122",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://upbolt.to/e/a2hjpntbi99i",
+        "url": "https://upbolt.to/e/k97jjeb4sx4a",
         "default": false,
-        "post": "11061",
+        "post": "11122",
         "nume": "2"
       }
     ],
@@ -234177,7 +234205,7 @@
     "rating": "7.41",
     "votes": 15243,
     "durasi": "25 Menit",
-    "episodes_count": 22,
+    "episodes_count": 23,
     "genre": [
       "Comedy",
       "Romance",
@@ -236495,24 +236523,34 @@
             "no": 2
           }
         ]
+      },
+      {
+        "episode": 23,
+        "title": "Chitose-kun wa Ramune Bin no Naka Episode 23",
+        "slug": "chitose-kun-wa-ramune-bin-no-naka-episode-23",
+        "source": "https://www.bilibili.tv/id/play/2247268/31534294",
+        "date": "",
+        "released_at": "2026-12-09T00:30:00+08:00",
+        "players": [
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2247268/31534294",
+            "default": true,
+            "source": "bilibili",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/4yIHA38NF",
-        "default": true,
-        "source": "oploverz",
-        "no": 1
-      },
-      {
         "server": "bilibili",
         "label": "Bstation",
-        "url": "https://www.bilibili.tv/id/play/2247268/31534176",
-        "default": false,
+        "url": "https://www.bilibili.tv/id/play/2247268/31534294",
+        "default": true,
         "source": "bilibili",
-        "no": 2
+        "no": 1
       }
     ],
     "id": 203,

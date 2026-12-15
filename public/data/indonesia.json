@@ -1,5 +1,43 @@
 [
   {
+    "id": 323,
+    "nama": "Mudik",
+    "judul": "Mudik (2019)",
+    "tahun": "2019",
+    "thumbnail": "https://pic.bstarstatic.com/ugc/abb56bc8c692bfa7c1750dbf41833ed9.jpg",
+    "rating": null,
+    "quality": null,
+    "durasi": "1j 30m",
+    "genre": [
+      "Indonesia"
+    ],
+    "sinopsis": "",
+    "slug": "mudik-2019",
+    "source": "https://www.bilibili.tv/id/video/4793096793494016",
+    "catalog": "indonesia",
+    "rilis": "",
+    "rilis_iso": "",
+    "negara": "Indonesia",
+    "bahasa": "",
+    "direksi": "",
+    "pemain": "",
+    "content_rating": "",
+    "anggaran": "",
+    "pendapatan": "",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4793096793494016",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "source_site": "bilibili",
+    "is_new": true
+  },
+  {
     "id": 1,
     "nama": "Aku Sebelum Aku",
     "judul": "Aku Sebelum Aku (2026)",
@@ -325,6 +363,14 @@
         "default": false,
         "source": "bilibili",
         "no": 5
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation 5",
+        "url": "https://www.bilibili.tv/id/video/4800268166633984",
+        "default": false,
+        "source": "bilibili",
+        "no": 6
       }
     ]
   },

@@ -260,7 +260,7 @@
     "film": "Senin Harga Naik",
     "source": "https://otherindia.org/senin-harga-naik/",
     "catalog": "indonesia",
-    "scraped_at": "2026-12-15T16:28:21.018Z",
+    "scraped_at": "2026-12-15T16:36:59.530Z",
     "players": [
       {
         "no": 1,
@@ -300,6 +300,14 @@
         "default": false,
         "source": "bilibili",
         "no": 5
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation 5",
+        "url": "https://www.bilibili.tv/id/video/4800268166633984",
+        "default": false,
+        "source": "bilibili",
+        "no": 6
       }
     ]
   },
@@ -5312,5 +5320,22 @@
       }
     ],
     "scraped_at": "2026-12-15T16:28:21.018Z"
+  },
+  "mudik-2019": {
+    "slug": "mudik-2019",
+    "film": "Mudik (2019)",
+    "source": "https://www.bilibili.tv/id/video/4793096793494016",
+    "catalog": "indonesia",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4793096793494016",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "scraped_at": "2026-12-15T16:36:59.530Z"
   }
 }
