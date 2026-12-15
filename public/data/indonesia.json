@@ -293,6 +293,14 @@
         "label": "Server 1",
         "url": "https://edo.p2pstream.vip/#wi3swy",
         "default": true
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4800281159408128",
+        "default": false,
+        "source": "bilibili",
+        "no": 2
       }
     ]
   },
@@ -668,6 +676,14 @@
         "label": "Server 1",
         "url": "https://edo.p2pstream.vip/#un6umv",
         "default": true
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4801928736938496",
+        "default": false,
+        "source": "bilibili",
+        "no": 2
       }
     ]
   },
@@ -11336,5 +11352,118 @@
         "default": true
       }
     ]
+  },
+  {
+    "id": 305,
+    "nama": "Anak Kunti",
+    "judul": "Anak Kunti (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://pic.bstarstatic.com/ugc/68137f6566b69171a69ec67dc8a70ff5.jpg",
+    "rating": null,
+    "quality": null,
+    "durasi": "1j 33m",
+    "genre": [
+      "Horror",
+      "Indonesia"
+    ],
+    "sinopsis": "",
+    "slug": "anak-kunti-2025",
+    "source": "https://www.bilibili.tv/id/video/4797594731419648",
+    "catalog": "indonesia",
+    "rilis": "",
+    "rilis_iso": "",
+    "negara": "Indonesia",
+    "bahasa": "",
+    "direksi": "",
+    "pemain": "",
+    "content_rating": "",
+    "anggaran": "",
+    "pendapatan": "",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4797594731419648",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "source_site": "bilibili"
+  },
+  {
+    "id": 306,
+    "nama": "(Janji Darah",
+    "judul": "(Janji Darah (2024)",
+    "tahun": "2024",
+    "thumbnail": "https://pic.bstarstatic.com/ugc/234b2ba60b2da9ac7642760a9617443e.jpg",
+    "rating": null,
+    "quality": null,
+    "durasi": "1j 44m",
+    "genre": [
+      "Horror",
+      "Indonesia"
+    ],
+    "sinopsis": "",
+    "slug": "janji-darah-2024",
+    "source": "https://www.bilibili.tv/id/video/4793669175611904",
+    "catalog": "indonesia",
+    "rilis": "",
+    "rilis_iso": "",
+    "negara": "Indonesia",
+    "bahasa": "",
+    "direksi": "",
+    "pemain": "",
+    "content_rating": "",
+    "anggaran": "",
+    "pendapatan": "",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4793669175611904",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "source_site": "bilibili"
+  },
+  {
+    "id": 307,
+    "nama": "Tabayyun",
+    "judul": "Tabayyun (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://pic.bstarstatic.com/ugc/a4c5474be8c634163210b710a60acf41.jpg",
+    "rating": null,
+    "quality": null,
+    "durasi": "2j 3m",
+    "genre": [
+      "Indonesia"
+    ],
+    "sinopsis": "",
+    "slug": "tabayyun-2025",
+    "source": "https://www.bilibili.tv/id/video/4800701654375424",
+    "catalog": "indonesia",
+    "rilis": "",
+    "rilis_iso": "",
+    "negara": "Indonesia",
+    "bahasa": "",
+    "direksi": "",
+    "pemain": "",
+    "content_rating": "",
+    "anggaran": "",
+    "pendapatan": "",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4800701654375424",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "source_site": "bilibili"
   }
 ]

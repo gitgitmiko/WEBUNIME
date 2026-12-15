@@ -21653,5 +21653,104 @@
         "default": false
       }
     ]
+  },
+  "anak-kunti-2025": {
+    "slug": "anak-kunti-2025",
+    "film": "Anak Kunti (2025)",
+    "source": "https://www.bilibili.tv/id/video/4797594731419648",
+    "catalog": "indonesia",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4797594731419648",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "scraped_at": "2026-12-15T10:28:50.271Z"
+  },
+  "penerbangan-terakhir": {
+    "slug": "penerbangan-terakhir",
+    "film": "Penerbangan Terakhir",
+    "source": "https://otherindia.org/penerbangan-terakhir/",
+    "catalog": "indonesia",
+    "scraped_at": "2026-12-15T10:28:50.271Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "edo",
+        "label": "Server 1",
+        "url": "https://edo.p2pstream.vip/#un6umv",
+        "default": true
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4801928736938496",
+        "default": false,
+        "source": "bilibili",
+        "no": 2
+      }
+    ]
+  },
+  "senin-harga-naik": {
+    "slug": "senin-harga-naik",
+    "film": "Senin Harga Naik",
+    "source": "https://otherindia.org/senin-harga-naik/",
+    "catalog": "indonesia",
+    "scraped_at": "2026-12-15T10:28:50.271Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "edo",
+        "label": "Server 1",
+        "url": "https://edo.p2pstream.vip/#wi3swy",
+        "default": true
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4800281159408128",
+        "default": false,
+        "source": "bilibili",
+        "no": 2
+      }
+    ]
+  },
+  "janji-darah-2024": {
+    "slug": "janji-darah-2024",
+    "film": "(Janji Darah (2024)",
+    "source": "https://www.bilibili.tv/id/video/4793669175611904",
+    "catalog": "indonesia",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4793669175611904",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "scraped_at": "2026-12-15T10:28:50.271Z"
+  },
+  "tabayyun-2025": {
+    "slug": "tabayyun-2025",
+    "film": "Tabayyun (2025)",
+    "source": "https://www.bilibili.tv/id/video/4800701654375424",
+    "catalog": "indonesia",
+    "players": [
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/video/4800701654375424",
+        "default": true,
+        "source": "bilibili",
+        "no": 1
+      }
+    ],
+    "scraped_at": "2026-12-15T10:28:50.271Z"
   }
 }
