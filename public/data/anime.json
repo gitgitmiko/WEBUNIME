@@ -35525,8 +35525,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Gensou%20Suikoden.jpg",
     "rating": "6.8",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Action",
       "Adventure",
@@ -35971,16 +35971,54 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Gensou Suikoden Episode 11",
+        "slug": "gensou-suikoden-episode-11",
+        "source": "https://samehadaku.ba/2026/12/15/gensou-suikoden-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-15T15:30:27.607Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/24zthm4k9fsa",
+            "default": true,
+            "post": "11121",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/24zthm4k9fsa",
+            "default": false,
+            "post": "11121",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dz3kEORE4_06V3TEj31DcCwzHy4Dvyp1DLvTxM0EbQ0VJjQ-BkCMDW7ZpLbabKZMKgeHF4DFfPX_lEdPjaA958Gl73Vm2VWeEimIQa81wJAW0ye0bdB-hzWVOSPB0WNbQfDh3A",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/24zthm4k9fsa",
         "default": true,
-        "source": "anoboy"
+        "post": "11121",
+        "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/24zthm4k9fsa",
+        "default": false,
+        "post": "11121",
+        "nume": "2"
       }
     ],
     "id": 78,
@@ -1267834,8 +1267872,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/b07f8565-fab8-4b15-9c22-5ca0254c84a9.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "10 eps",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Action",
       "Fantasy",
@@ -1267846,7 +1267884,7 @@
     "related": [],
     "slug": "suikoden-the-anime",
     "source": "https://oploverz.diy/series/suikoden-the-anime",
-    "oploverz_source": "https://aku.oploverz.diy/series/suikoden-the-anime",
+    "oploverz_source": "https://oploverz.xin/series/suikoden-the-anime",
     "season_label": "Fall 2026",
     "episodes": [
       {
@@ -1268028,13 +1268066,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Suikoden: The Anime Episode 11",
+        "slug": "suikoden-the-anime-episode-11",
+        "source": "https://oploverz.xin/series/suikoden-the-anime/episode/11",
+        "date": "",
+        "released_at": "2026-12-15T15:30:52.279Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/7rzyQdTHBO",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/mMpbcxfXJ",
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/7rzyQdTHBO",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1567191,8 +1567247,8 @@
     "thumbnail": "https://pic.bstarstatic.com/ogv/9dfac4a30b0e1d9f61244a7b5eb938bf.png",
     "rating": "",
     "votes": "",
-    "durasi": "9 eps",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Adaptasi novel",
       "Isekai",
@@ -1567367,13 +1567423,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Episode 10",
+        "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-episode-10",
+        "source": "https://www.bilibili.tv/id/play/2432178/31528011",
+        "date": "",
+        "released_at": "2026-12-08T23:30:00+08:00",
+        "players": [
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2432178/31528011",
+            "default": true,
+            "source": "bilibili",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "bilibili",
         "label": "Bstation",
-        "url": "https://www.bilibili.tv/id/play/2432178/31527960",
+        "url": "https://www.bilibili.tv/id/play/2432178/31528011",
         "default": true,
         "source": "bilibili",
         "no": 1
