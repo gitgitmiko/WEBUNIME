@@ -1984,6 +1984,8 @@ const BILIBILI_CROP = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera 
   ? { x: 0, y: 64, w: 1280, h: 720 }
   : { x: 32, y: 88, w: 840, h: 473 };
 let bilibiliResize = null;
+/** { url, loads, restores } selama server Bstation aktif. */
+let bilibiliGuard = null;
 
 function isBilibiliUrl(url) {
   try {
@@ -2012,12 +2014,37 @@ function fitBilibiliFrame() {
   });
 }
 
+/**
+ * Di HP, popup Bstation "unduh aplikasi" menutupi video; sentuhan di sana memindahkan iframe ke
+ * Google Play (menolak di-frame → "This content is blocked"). SPA Bstation tidak memicu `load`
+ * lagi, jadi load lintas-origin kedua = iframe sudah pindah → muat ulang halaman videonya.
+ */
+function onBilibiliFrameLoad() {
+  const frame = $("#playerFrame");
+  const g = bilibiliGuard;
+  if (!g || !frame) return;
+  if (frame.contentDocument) return; // about:blank (same-origin), bukan halaman Bstation
+  g.loads += 1;
+  if (g.loads === 1 || g.restores >= 3) return;
+  g.restores += 1;
+  g.loads = 0;
+  frame.src = g.url;
+  $("#playerHint").textContent =
+    'Bstation membuka halaman aplikasi, video dimuat ulang. Tutup popup Bstation dengan "Batal".';
+}
+
 /** Pasang/lepas mode potong Bstation sesuai server yang sedang diputar. */
-function applyBilibiliCrop(on) {
+function applyBilibiliCrop(on, url = "") {
   const frame = $("#playerFrame");
   if (!frame) return;
   bilibiliResize?.disconnect();
   bilibiliResize = null;
+  frame.removeEventListener("load", onBilibiliFrameLoad);
+  bilibiliGuard = on ? { url, loads: 0, restores: 0 } : null;
+  if (on) frame.addEventListener("load", onBilibiliFrameLoad);
+  // Navigasi yang diblokir X-Frame-Options (Google Play) tidak memicu event apa pun di halaman induk,
+  // jadi pemulihan otomatis tidak mungkin → tombol muat ulang manual.
+  $("#playerReloadBtn")?.classList.toggle("hidden", !on);
   if (!on) {
     for (const k of ["inset", "width", "height", "transformOrigin", "transform"]) frame.style[k] = "";
     return;
@@ -2026,6 +2053,13 @@ function applyBilibiliCrop(on) {
   bilibiliResize = new ResizeObserver(fitBilibiliFrame);
   bilibiliResize.observe(frame.parentElement);
 }
+
+$("#playerReloadBtn")?.addEventListener("click", () => {
+  const frame = $("#playerFrame");
+  if (!frame || !bilibiliGuard) return;
+  bilibiliGuard.loads = 0;
+  frame.src = bilibiliGuard.url;
+});
 
 function clearEmbed() {
   const frame = $("#playerFrame");
@@ -2062,7 +2096,7 @@ async function showEmbed(url) {
     if (reqId !== embedRequestId || currentServerUrl !== url) return;
 
     applyPlayerFramePolicy(embedPath);
-    applyBilibiliCrop(isBilibiliUrl(embedPath));
+    applyBilibiliCrop(isBilibiliUrl(embedPath), embedPath);
     frame.src = embedPath;
     frame.classList.remove("hidden");
     $("#playerPoster").classList.add("hidden");
