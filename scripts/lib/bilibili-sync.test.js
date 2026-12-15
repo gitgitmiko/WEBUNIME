@@ -13,6 +13,15 @@ test("nama + tahun dari judul unggahan Bstation", () => {
     ["Film Horor Indonesia Terbaru: KUYANG (2024)", { nama: "Kuyang", tahun: "2024" }],
     ["Senin Harga Naik (2026)", { nama: "Senin Harga Naik", tahun: "2026" }],
     ["FILM HOROR INDONESIA TERBARU JANJI DARAH (2024)", { nama: "Janji Darah", tahun: "2024" }],
+    ["KALIAN PANTAS MATI FILM HOROR INDONESIA TERBARU (2023)", { nama: "Kalian Pantas Mati", tahun: "2023" }],
+    ["FILM || SAMPAI TITIK TERAKHIRMU || FILM BIOSKOP INDONESIA TERBARU (2025)", { nama: "Sampai Titik Terakhirmu", tahun: "2025" }],
+    ["FILMHOROR || MENJELANG AJAL (2024)", { nama: "Menjelang Ajal", tahun: "2024" }],
+    ["JIN DAN JUN FILM BIOSKOP INDONESIA (2023)", { nama: "Jin Dan Jun", tahun: "2023" }],
+    ["PULANG BIOSKOP INDONESIA (2023)", { nama: "Pulang", tahun: "2023" }],
+    ["KADET 1947 (2021)", { nama: "Kadet 1947", tahun: "2021" }],
+    ["Horor Kampus (2022)", { nama: "Horor Kampus", tahun: "2022" }],
+    ["#filmhoror II MENJELANG AJAL 2024 II FILM HOROR BIOSKOP INDONESIA TERBARU 2024 I DIMENSI LAIN.mp4", { nama: "Menjelang Ajal", tahun: "2024" }],
+    ["Ada Apa Dengan Cinta II (2016)", { nama: "Ada Apa Dengan Cinta II", tahun: "2016" }],
   ];
   for (const [raw, want] of cases) assert.deepEqual(parseFilmTitle(raw, 2027), want, raw);
 });
@@ -25,6 +34,8 @@ test("menolak judul tanpa tahun, film asing bersubtitle, dan potongan", () => {
     "Let's Fight Ghost Episode 1 Tagalog Dubbed (2016)",
     "KKN Di Desa Penari (2022) Part 2",
     "Film Horor Indonesia (2024)",
+    "ROMANTIS INDONESIA (2024)",
+    "MALAYSIA MOVIE BIOSKOP TERBARU (2023)",
   ]) {
     assert.equal(parseFilmTitle(raw, 2027), null, raw);
   }

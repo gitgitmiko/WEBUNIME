@@ -4,7 +4,7 @@
  *
  * Impor penuh anime/donghua (±1100 judul, judul baru di akhir tanpa tanda baru):
  *   node scripts/scrape-bilibili.js --anime
- * Film Indonesia unggahan user (sumber 1080p), 5 halaman pencarian per kata kunci:
+ * Film Indonesia unggahan user (sumber minimal 720p), 5 halaman pencarian per kata kunci:
  *   node scripts/scrape-bilibili.js --films --pages 5
  * Sync rutin (jadwal anime minggu ini + 1 halaman film; juga dijalankan sync:catalog):
  *   node scripts/scrape-bilibili.js --latest

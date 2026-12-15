@@ -11,7 +11,7 @@
  *
  * Film Indonesia (indonesia.json): unggahan user (UGC) lewat /search_v2, disaring:
  *   durasi ≥ 60 menit, judul punya tahun, bukan "sub indo"/episode/trailer, berlabel
- *   Indonesia atau cocok dengan film yang sudah ada di katalog, dan sumbernya punya 1080p.
+ *   Indonesia atau cocok dengan film yang sudah ada di katalog, dan sumbernya minimal 720p.
  *
  * Player = halaman Bstation (/id/play/..., /id/video/...) di iframe; frontend memotongnya
  * ke kotak video (lihat BILIBILI_CROP di src/main.js). CDN video bilibili mewajibkan
@@ -309,15 +309,14 @@ export const FILM_KEYWORDS = [
   "film action indonesia",
 ];
 const MIN_FILM_SECONDS = 60 * 60;
-const QN_1080P = 80;
+// 720p = kualitas maksimal yang didapat penonton tanpa login Bstation (1080p butuh Premium).
+const QN_MIN = 64;
 // Bukan film utuh / bukan film Indonesia (film asing bersubtitle, potongan, ulasan).
 const REJECT_RE =
-  /tagalog|dubb|episode|\beps?\s*\d|trailer|teaser|review|recap|alur\s*cerita|rangkuman|reaction|\bpart\s*\d|bagian\s*\d|\bseries\b/i;
+  /malaysia|\bmalay\b|tagalog|dubb|episode|\beps?\s*\d|trailer|teaser|review|recap|alur\s*cerita|rangkuman|reaction|\bpart\s*\d|bagian\s*\d|\bseries\b/i;
 // "Sub Indo" = film asing bersubtitle, kecuali judulnya tegas "film ... indonesia".
 const SUB_INDO_RE = /sub(title)?\s*indo/i;
 const FILM_INDO_RE = /\bfilm\b[\w\s]*\bindonesia\b/i;
-const NOISE_RE =
-  /\b(full\s*movie|full\s*hd|hd|fhd|1080p?|720p?|film|movie|bioskop|horor|horror|komedi|drama|action|indonesia|indo|terbaru|lengkap|full|nonton)\b/gi;
 
 function secondsOf(duration) {
   return String(duration || "")
@@ -340,21 +339,41 @@ function titleCase(text) {
  * "QODRAT ( 2022 ) 1080P FILM HOROR INDONESIA" → { nama: "Qodrat", tahun: "2022" }.
  * null bila tidak ada tahun atau nama kosong setelah kata-kata promosi dibuang.
  */
+const NOISE_WORD =
+  /^(film|filmhoror|movie|bioskop|horor|horror|komedi|drama|action|romantis|keluarga|indonesia|indo|terbaru|lengkap|full|hd|fhd|uhd|nonton|1080p?|720p?)$/i;
+const isNoiseWord = (w) => NOISE_WORD.test(w.replace(/[^\p{L}\d]/gu, ""));
+const isNoise = (text) => text.split(/\s+/).filter(Boolean).every(isNoiseWord);
+
 export function parseFilmTitle(raw, maxYear = new Date().getFullYear() + 1) {
   const text = String(raw || "").replace(/\s+/g, " ").trim();
   if (REJECT_RE.test(text) || (SUB_INDO_RE.test(text) && !FILM_INDO_RE.test(text))) return null;
-  const m = text.match(/^(.*?)[\s([{]*\b((?:19|20)\d{2})\b/);
+  // Tahun dalam kurung = tahun rilis ("KADET 1947 (2021)"); tanpa kurung → tahun pertama.
+  const m =
+    text.match(/^(.*?)\s*[([]\s*((?:19|20)\d{2})\s*[)\]]/) || text.match(/^(.*?)[\s([{]*\b((?:19|20)\d{2})\b/);
   if (!m || Number(m[2]) > maxYear) return null;
-  // Nama = bagian sebelum tahun; buang awalan promosi ("Film Horor Indonesia Terbaru:").
-  let nama = m[1].replace(/\[[^\]]*\]/g, " ");
-  const head = nama.split(/\s[:|\-–—]\s|:\s/);
-  if (head.length > 1 && !head[0].replace(NOISE_RE, "").trim()) nama = head.slice(1).join(" - ");
-  nama = nama.replace(/\b(full\s*movie|full\s*hd|hd|fhd|1080p?|720p?)\b/gi, " ");
-  // "FILM HOROR INDONESIA TERBARU JANJI DARAH" → "JANJI DARAH" (awalan promosi tanpa pemisah).
-  const lead = nama.match(/^\s*(?:(?:film|movie|bioskop|horor|horror|komedi|drama|action|indonesia|indo|terbaru|full|nonton)\s+)+/i);
-  if (lead && /^\s*film\b/i.test(lead[0]) && nama.slice(lead[0].length).trim()) nama = nama.slice(lead[0].length);
-  nama = nama.replace(/[\s([{|:\-–—]+$/g, "").replace(/^[\s|:\-–—]+/g, "").replace(/\s+/g, " ").trim();
-  if (nama.length < 2 || !nama.replace(NOISE_RE, "").trim()) return null;
+  // "FILM || SAMPAI TITIK TERAKHIRMU || FILM BIOSKOP…" → segmen pertama yang bukan promosi.
+  const segs = m[1]
+    .replace(/\[[^\]]*\]/g, " ")
+    // " I "/" II " (huruf besar) dipakai pengunggah sebagai pemisah; "Cinta II (2016)" tetap utuh.
+    .split(/\s*\|+\s*|\s[-–—]\s|\s+I{1,2}\s+/)
+    .map((x) => x.trim())
+    .filter(Boolean);
+  let nama = segs.find((x) => !isNoise(x)) || "";
+  // "Film Horor Indonesia Terbaru: Kuyang" → "Kuyang" ("Sekawan Limo 2: Gunung Klawih" tetap utuh).
+  const colon = nama.split(/:\s/);
+  if (colon.length > 1 && isNoise(colon[0])) nama = colon.slice(1).join(": ");
+  const words = nama.split(/\s+/).filter(Boolean);
+  // Awalan promosi hanya bila diawali "film/movie" (judul seperti "Horor Kampus" tetap utuh).
+  if (words.length && /^(film|filmhoror|movie)$/i.test(words[0].replace(/[^\p{L}]/gu, ""))) {
+    while (words.length > 1 && isNoiseWord(words[0])) words.shift();
+  }
+  while (words.length > 1 && isNoiseWord(words.at(-1))) words.pop();
+  nama = words
+    .join(" ")
+    .replace(/[\s([{|:\-–—]+$/g, "")
+    .replace(/^[\s|:\-–—]+/g, "")
+    .trim();
+  if (nama.length < 2 || isNoise(nama)) return null;
   return { nama: titleCase(nama), tahun: m[2] };
 }
 
@@ -446,8 +465,8 @@ export async function syncBilibiliFilms(dataDir, opts = {}) {
     }
   }
 
-  // 2. Cek kualitas (1 request per kandidat): hanya sumber yang punya 1080p.
-  const checked = await politeMap(candidates, async (c) => ((await maxQuality(c.aid)) >= QN_1080P ? c : null), "bilibili-film");
+  // 2. Cek kualitas (1 request per kandidat): hanya sumber minimal 720p.
+  const checked = await politeMap(candidates, async (c) => ((await maxQuality(c.aid)) >= QN_MIN ? c : null), "bilibili-film");
   const hd = checked.out.filter(Boolean);
 
   // 3. Kelompokkan per film, simpan unggahan paling banyak ditonton.
@@ -458,7 +477,7 @@ export async function syncBilibiliFilms(dataDir, opts = {}) {
     films.set(c.key, list);
   }
 
-  const result = { searched: seen.size, candidates: candidates.length, stopped: checked.stopped, hd: hd.length, matched: 0, added: 0, updated: 0, slugs: [] };
+  const result = { searched: seen.size, candidates: candidates.length, stopped: checked.stopped, hd: hd.length, matched: 0, added: 0, updated: 0, slugs: [], titles: [] };
   const playersIndo = await readObject(playersFile);
   const playersAll = await readObject(globalPlayersFile);
   const slugs = new Set(catalog.map((r) => r.slug));
@@ -492,6 +511,7 @@ export async function syncBilibiliFilms(dataDir, opts = {}) {
       slugs.add(slug);
       result.added += 1;
       result.slugs.push(slug);
+      result.titles.push(`${top.raw} → ${slug}`);
     }
     const entry = playersIndo[row.slug] || { slug: row.slug, film: row.judul, source: row.source, catalog: "indonesia" };
     entry.players = row.players;
