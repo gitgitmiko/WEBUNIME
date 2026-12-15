@@ -1,5 +1,40 @@
 [
   {
+    "nama": "Hershey",
+    "judul": "Hershey (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-hershey-2026-lk21.jpg",
+    "rating": "8.9",
+    "quality": "HD",
+    "durasi": "1j 48m",
+    "genre": [
+      "Drama",
+      "History",
+      "Romance"
+    ],
+    "sinopsis": "Diadaptasi dari kisah hidup Milton Hershey, pendiri perusahaan cokelat ikonik Hershey. Ketabahan dan tekad Milton untuk menaklukkan dunia industri permen mengantarkannya dari kebangkrutan menuju kesuksesan yang luar biasa, sementara cinta sejatinya, Kitty, membantunya membangun warisan yang lebih manis daripada sebatang cokelat manapun. Namun, ketika Kitty jatuh sakit, optimisme Milton yang luar biasa terancam runtuh, dan Kitty justru memicu mimpi yang lebih berani: menyerahkan kekayaan mereka kepada anak-anak Amerika yang membutuhkan.\n\nBudget: $50,000,000\n\nSubtitle: workkeerr\n\nSutradara: Mark Waters\n\nBintang Film: Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile\n\nNegara: United States\n\nVotes: 1.400\n\nRelease: 25 Nov 2026\n\nUpdated: 15 Dec 2026 21:33:02",
+    "slug": "hershey-2026",
+    "source": "https://tv13.lk21official.cc/hershey-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/onANjCZos7plN-n757OoZA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/4WeTeCVd9Tv07lWRRURjNg",
+        "default": false
+      }
+    ],
+    "id": 700,
+    "is_new": true
+  },
+  {
     "nama": "I Play Rocky",
     "judul": "I Play Rocky (2026)",
     "tahun": "2026",
@@ -30,8 +65,7 @@
         "default": false
       }
     ],
-    "id": 699,
-    "is_new": true
+    "id": 699
   },
   {
     "nama": "Belen",
