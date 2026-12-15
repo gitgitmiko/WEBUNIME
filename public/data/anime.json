@@ -1582177,8 +1582177,8 @@
     "thumbnail": "https://pic.bstarstatic.com/ogv/213be70e151f73683772bc63069827d4.png",
     "rating": "",
     "votes": "",
-    "durasi": "9 eps",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Adaptasi novel",
       "Fantasi"
@@ -1582352,13 +1582352,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Nia Liston: The Merciless Maiden Episode 10",
+        "slug": "nia-liston-the-merciless-maiden-episode-10",
+        "source": "https://www.bilibili.tv/id/play/2433665/31535479",
+        "date": "",
+        "released_at": "2026-12-08T20:55:00+08:00",
+        "players": [
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2433665/31535479",
+            "default": true,
+            "source": "bilibili",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "bilibili",
         "label": "Bstation",
-        "url": "https://www.bilibili.tv/id/play/2433665/31535424",
+        "url": "https://www.bilibili.tv/id/play/2433665/31535479",
         "default": true,
         "source": "bilibili",
         "no": 1
