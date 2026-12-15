@@ -89,9 +89,22 @@ function player(url, n = 1, src = SRC, label = LABEL) {
   return { server: src, label: n > 1 ? `${label} ${n}` : label, url, default: false, source: src };
 }
 
-// Season "(Dub Indo)" = season terpisah di Bstation → sumber sendiri agar tidak menimpa server sub.
-const DUB_RE = /\s*\((?:dub\s*indo|indo\s*dub)\)\s*$/i;
+// Versi dub = season terpisah di Bstation. Indo → sumber sendiri (tidak menimpa server sub);
+// JP/CN = audio asli → versi biasa; bahasa lain (Thai, Inggris, ...) dilewati.
+const DUB_SUFFIX_RE =
+  /\s*[([][^()[\]]*\bdub[^()[\]]*[)\]]\s*$|\s+(?:dub(?:bing)?(?:\s+versi)?\s+\w+|\w+\s+dub)\s*$/i;
 const DUB_SRC = `${SRC}_dub`;
+
+/** → { title, kind: "sub" | "dub" | "skip" } */
+export function dubInfo(rawTitle) {
+  const title = String(rawTitle || "").trim();
+  const m = title.match(DUB_SUFFIX_RE);
+  if (!m || !/dub/i.test(m[0])) return { title, kind: "sub" };
+  const clean = title.slice(0, m.index).trim();
+  if (/indo/i.test(m[0])) return { title: clean, kind: "dub" };
+  if (/\b(jp|jpn|jepang|japan|cn|china|mandarin)\b/i.test(m[0])) return { title: clean, kind: "sub" };
+  return { title: clean, kind: "skip" };
+}
 
 /**
  * Judul Bstation berbahasa Inggris/Indonesia, katalog memakai romaji → cari romaji/Inggris di
@@ -175,8 +188,8 @@ export async function fetchSeason(seasonId) {
   const eps = await api("/v2/ogv/play/episodes", { season_id: seasonId });
   const s = info.season;
   if (!s?.title) throw new Error(`season kosong: ${seasonId}`);
-  const dub = DUB_RE.test(s.title);
-  const title = s.title.replace(DUB_RE, "").trim();
+  const { title, kind } = dubInfo(s.title);
+  const dub = kind === "dub";
   const genre = (s.styles || []).map((x) => String(x.title || "").trim()).filter(Boolean);
   if (/china/i.test(s.area_names || "")) genre.push("Donghua");
   const meta = {
@@ -197,7 +210,7 @@ export async function fetchSeason(seasonId) {
     for (const e of sec.episodes || []) {
       // "E12" saja; PV, retake, spesial dilewati. limit≠0 = Premium (iframe tamu tidak bisa putar).
       const m = String(e.short_title_display || "").match(/^E(\d+(?:\.\d+)?)$/);
-      if (!m || e.limit !== 0 || !e.episode_id) continue;
+      if (kind === "skip" || !m || e.limit !== 0 || !e.episode_id) continue;
       const n = Number(m[1]);
       if (episodes.has(n)) continue;
       const url = `${SITE}/play/${seasonId}/${e.episode_id}`;
@@ -266,7 +279,9 @@ export async function syncBilibiliAnime(dirs, opts = {}) {
       result.noFree += 1;
       continue;
     }
-    const r = mergeSeriesIntoCatalogs(packs, s, touched, bulk, s.src);
+    // Hanya cocok penuh: aturan "subset" Oploverz memasangkan cour lanjutan bersubjudul
+    // ("BLEACH ... - The Calamity") ke baris cour pertama.
+    const r = mergeSeriesIntoCatalogs(packs, s, touched, bulk, s.src, 100);
     if (r.matched) {
       result.matched += 1;
       result.matches.push(`${s.meta.title} → ${r.row}`);
@@ -335,6 +350,9 @@ export function parseFilmTitle(raw, maxYear = new Date().getFullYear() + 1) {
   const head = nama.split(/\s[:|\-–—]\s|:\s/);
   if (head.length > 1 && !head[0].replace(NOISE_RE, "").trim()) nama = head.slice(1).join(" - ");
   nama = nama.replace(/\b(full\s*movie|full\s*hd|hd|fhd|1080p?|720p?)\b/gi, " ");
+  // "FILM HOROR INDONESIA TERBARU JANJI DARAH" → "JANJI DARAH" (awalan promosi tanpa pemisah).
+  const lead = nama.match(/^\s*(?:(?:film|movie|bioskop|horor|horror|komedi|drama|action|indonesia|indo|terbaru|full|nonton)\s+)+/i);
+  if (lead && /^\s*film\b/i.test(lead[0]) && nama.slice(lead[0].length).trim()) nama = nama.slice(lead[0].length);
   nama = nama.replace(/[\s([{|:\-–—]+$/g, "").replace(/^[\s|:\-–—]+/g, "").replace(/\s+/g, " ").trim();
   if (nama.length < 2 || !nama.replace(NOISE_RE, "").trim()) return null;
   return { nama: titleCase(nama), tahun: m[2] };

@@ -499,7 +499,7 @@ function rowScore(row, series) {
 }
 
 /** Cari baris tujuan: oploverz_source / slug sama dulu, lalu pencocokan judul. */
-function findRow(items, series, src) {
+function findRow(items, series, src, minScore = 1) {
   const slug = series.meta.slug;
   const direct =
     items.find((r) => r[`${src}_slugs`]?.includes(slug)) ||
@@ -515,7 +515,7 @@ function findRow(items, series, src) {
       best = row;
     }
   }
-  return best;
+  return bestScore >= minScore ? best : null;
 }
 
 /** bulk: impor massal → judul baru di akhir & tanpa is_new (jangan banjiri "terbaru"). */
@@ -525,12 +525,12 @@ function addRow(items, row, bulk) {
 }
 
 /** src: nama sumber (field `${src}_slugs`/`${src}_source`, player.source) — dipakai ulang oleh Bilibili. */
-export function mergeSeriesIntoCatalogs(packs, series, touched, bulk, src = "oploverz") {
+export function mergeSeriesIntoCatalogs(packs, series, touched, bulk, src = "oploverz", minScore = 1) {
   const total = { matched: false, addedAnime: 0, addedEps: 0, updatedEps: 0, row: "" };
   // Template dari katalog mana pun (TV/mobile bisa beda isi) agar slug konsisten.
   let template = null;
   for (const pack of packs) {
-    template = findRow(pack.items, series, src);
+    template = findRow(pack.items, series, src, minScore);
     if (template) break;
   }
   for (const [i, pack] of packs.entries()) {

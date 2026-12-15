@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseFilmTitle, sameNative } from "./bilibili-sync.js";
+import { dubInfo, parseFilmTitle, sameNative } from "./bilibili-sync.js";
 
 test("nama + tahun dari judul unggahan Bstation", () => {
   const cases = [
@@ -12,6 +12,7 @@ test("nama + tahun dari judul unggahan Bstation", () => {
     ["SEKAWAN LIMO 2: GUNUNG KLAWIH (2026)", { nama: "Sekawan Limo 2: Gunung Klawih", tahun: "2026" }],
     ["Film Horor Indonesia Terbaru: KUYANG (2024)", { nama: "Kuyang", tahun: "2024" }],
     ["Senin Harga Naik (2026)", { nama: "Senin Harga Naik", tahun: "2026" }],
+    ["FILM HOROR INDONESIA TERBARU JANJI DARAH (2024)", { nama: "Janji Darah", tahun: "2024" }],
   ];
   for (const [raw, want] of cases) assert.deepEqual(parseFilmTitle(raw, 2027), want, raw);
 });
@@ -33,4 +34,15 @@ test("judul asli: toleran partikel, ketat pada season", () => {
   assert.equal(sameNative("塩対応の佐藤さん俺にだけ甘い", "塩対応の佐藤さんが俺にだけ甘い"), true);
   assert.equal(sameNative("転生貴族鑑定スキルで成り上がる③", "転生貴族鑑定スキルで成り上がる"), false);
   assert.equal(sameNative("桃源暗鬼日光華厳の滝編", "桃源暗鬼"), false);
+});
+
+test("versi dub: Indo dipisah, JP/CN biasa, bahasa lain dilewati", () => {
+  assert.deepEqual(dubInfo("Pernikahan Kunang-kunang(Indo Dub)"), { title: "Pernikahan Kunang-kunang", kind: "dub" });
+  assert.deepEqual(dubInfo("Kesatria Kelas Berat (Dub Indo)"), { title: "Kesatria Kelas Berat", kind: "dub" });
+  assert.deepEqual(dubInfo("SPY x FAMILY Season 2 (Thai Dub)"), { title: "SPY x FAMILY Season 2", kind: "skip" });
+  assert.deepEqual(dubInfo("Dr. STONE (Season 3) (Dub Thailand)"), { title: "Dr. STONE (Season 3)", kind: "skip" });
+  assert.deepEqual(dubInfo("Yao-Chinese Folktales (Dub Eng)"), { title: "Yao-Chinese Folktales", kind: "skip" });
+  assert.equal(dubInfo("SPY x FAMILY Dubbing Versi Inggris").kind, "skip");
+  assert.deepEqual(dubInfo("To Be Hero X Dub CN"), { title: "To Be Hero X", kind: "sub" });
+  assert.deepEqual(dubInfo("Black Clover Season 2"), { title: "Black Clover Season 2", kind: "sub" });
 });
