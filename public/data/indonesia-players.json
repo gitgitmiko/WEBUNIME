@@ -260,7 +260,7 @@
     "film": "Senin Harga Naik",
     "source": "https://otherindia.org/senin-harga-naik/",
     "catalog": "indonesia",
-    "scraped_at": "2026-12-15T10:28:50.271Z",
+    "scraped_at": "2026-12-15T11:36:57.913Z",
     "players": [
       {
         "no": 1,
@@ -276,6 +276,14 @@
         "default": false,
         "source": "bilibili",
         "no": 2
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation 2",
+        "url": "https://www.bilibili.tv/id/video/4801032328977409",
+        "default": false,
+        "source": "bilibili",
+        "no": 3
       }
     ]
   },

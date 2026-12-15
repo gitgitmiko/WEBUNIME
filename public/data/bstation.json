@@ -34,6 +34,14 @@
         "default": true,
         "source": "bilibili",
         "no": 1
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation 2",
+        "url": "https://www.bilibili.tv/id/video/4801032328977409",
+        "default": false,
+        "source": "bilibili",
+        "no": 2
       }
     ]
   },
