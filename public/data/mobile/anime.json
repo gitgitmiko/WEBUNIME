@@ -236519,30 +236519,46 @@
         "released_at": "2026-12-09T00:30:00+08:00",
         "players": [
           {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/hH9DJlSU8v",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
             "server": "bilibili",
             "label": "Bstation",
             "url": "https://www.bilibili.tv/id/play/2247268/31534294",
-            "default": true,
+            "default": false,
             "source": "bilibili",
-            "no": 1
+            "no": 2
           }
         ]
       }
     ],
     "players": [
       {
+        "server": "oploverz",
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/hH9DJlSU8v",
+        "default": true,
+        "source": "oploverz",
+        "no": 1
+      },
+      {
         "server": "bilibili",
         "label": "Bstation",
         "url": "https://www.bilibili.tv/id/play/2247268/31534294",
-        "default": true,
+        "default": false,
         "source": "bilibili",
-        "no": 1
+        "no": 2
       }
     ],
     "id": 203,
     "studio": "feel.",
     "sumber": "Light Novel",
-    "oploverz_source": "https://aku.oploverz.diy/series/chitose-kun-wa-ramune-bin-no-naka",
+    "oploverz_source": "https://oploverz.xin/series/chitose-kun-wa-ramune-bin-no-naka",
     "oploverz_slugs": [
       "chitose-kun-wa-ramune-bin-no-naka"
     ],
