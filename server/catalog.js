@@ -101,7 +101,7 @@ function extractNegara(item, collection = "") {
     if (value) return value;
   }
   const col = String(collection || item?.catalog || "").toLowerCase();
-  if (col === "indonesia") return "Indonesia";
+  if (col === "indonesia" || col === "bstation") return "Indonesia";
   if (col === "anime" || col === "anime-movies" || col === "anime-latest") return "Japan";
   return undefined;
 }

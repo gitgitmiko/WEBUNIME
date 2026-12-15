@@ -7,6 +7,7 @@ export const ITEM_COLLECTIONS = [
   "horror",
   "marvel",
   "indonesia",
+  "bstation",
   "anime",
   "anime-movies",
   "anime-latest",

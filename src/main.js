@@ -5,6 +5,7 @@ let seriesLatest = [];
 let horror = [];
 let horrorTop = [];
 let marvel = [];
+let bstation = [];
 let anime = [];
 let animeMovies = [];
 let animeLatest = [];
@@ -97,6 +98,7 @@ function listForKey(key) {
     horror,
     horrorTop,
     marvel,
+    bstation,
     anime,
     animeMovies,
     animeLatest,
@@ -120,6 +122,7 @@ const ROW_CONFIG = {
     noMore: true,
   },
   trackMarvel: { collection: "marvel", listKey: "marvel" },
+  trackBstation: { collection: "bstation", listKey: "bstation" },
   trackSeriesLatest: {
     collection: "series-latest",
     listKey: "seriesLatest",
@@ -162,6 +165,7 @@ async function loadHomeCatalog() {
     ...horror,
     ...horrorTop,
     ...marvel,
+    ...bstation,
     ...series,
     ...seriesLatest,
     ...anime,
@@ -230,6 +234,7 @@ function resolveCollection(movie) {
       "horror",
       "marvel",
       "indonesia",
+      "bstation",
       "anime",
       "anime-movies",
       "anime-latest",
@@ -740,6 +745,7 @@ function renderRows() {
   fillTrack("trackHorror", horror);
   fillTrack("trackHorrorTop", horrorTop);
   fillTrack("trackMarvel", marvel);
+  fillTrack("trackBstation", bstation);
   fillTrack("trackSeriesLatest", seriesLatest);
   fillTrack("trackSeries", series);
   fillTrack("trackAnimeLatest", animeLatest);
@@ -2584,6 +2590,7 @@ function bindNav() {
     "horor",
     "top-horor",
     "marvel",
+    "bstation",
     "series-latest",
     "series",
     "anime",

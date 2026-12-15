@@ -14,7 +14,7 @@
  */
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { syncBilibiliAnime, syncBilibiliFilms } from "./lib/bilibili-sync.js";
+import { syncBilibiliAnime, syncBilibiliFilms, writeBstationCatalog } from "./lib/bilibili-sync.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
@@ -50,6 +50,7 @@ if (doFilms) {
     bulk: common.bulk ?? !latest,
     pages: Number(argVal("--pages", latest ? "1" : "5")) || 1,
   });
+  if (!common.dryRun) out.bstation = await writeBstationCatalog(dataDir);
 }
 console.log(JSON.stringify(out, null, 2));
 if (common.dryRun) console.log("[bilibili] dry-run: katalog tidak ditulis");

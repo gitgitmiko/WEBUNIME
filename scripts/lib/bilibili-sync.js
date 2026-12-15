@@ -507,3 +507,24 @@ export async function syncBilibiliFilms(dataDir, opts = {}) {
   }
   return result;
 }
+
+/**
+ * bstation.json = film Indonesia yang punya server Bstation, player Bstation saja
+ * (endpoint /api/v1/catalog/bstation untuk web + app). Turunan indonesia.json, ditulis ulang tiap sync.
+ */
+export async function writeBstationCatalog(dataDir) {
+  const rows = (await readArray(join(dataDir, "indonesia.json")))
+    .map((row) => {
+      const players = (row.players || []).filter((p) => String(p.source || p.server).startsWith(SRC));
+      if (!players.length) return null;
+      return {
+        ...row,
+        catalog: "bstation",
+        players: players.map((p, i) => ({ ...p, no: i + 1, default: i === 0 })),
+      };
+    })
+    .filter(Boolean);
+  const file = join(dataDir, "bstation.json");
+  await writeFile(file, JSON.stringify(rows, null, 2) + "\n", "utf8");
+  return { file: "bstation.json", count: rows.length };
+}

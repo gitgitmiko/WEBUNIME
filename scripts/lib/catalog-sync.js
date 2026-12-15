@@ -20,7 +20,7 @@ import { syncAnoboyLatest } from "./anoboy-sync.js";
 import { checkAnoboyMoviesFirstPage, syncAnoboyMovies } from "./anoboy-movies.js";
 import { migrateAnoboyHosts, resolveAnoboyBase } from "./anoboy-domain.js";
 import { checkOploverzFirstPage, syncOploverzLatest } from "./oploverz-sync.js";
-import { syncBilibiliAnime, syncBilibiliFilms } from "./bilibili-sync.js";
+import { syncBilibiliAnime, syncBilibiliFilms, writeBstationCatalog } from "./bilibili-sync.js";
 import { lk21Domain, nontondramaDomain } from "./source-domains.js";
 import {
   extractLk21Quality,
@@ -1666,6 +1666,11 @@ export async function syncCatalogIncremental(rootDir, opts = {}) {
     } catch (err) {
       console.warn("[sync] bilibili film:", err.message);
       results.bilibiliFilms = { added: 0, updated: 0, error: err.message };
+    }
+    try {
+      results.bstation = await writeBstationCatalog(dataDir);
+    } catch (err) {
+      console.warn("[sync] bstation.json:", err.message);
     }
 
     for (const dir of [dataDir, mobileDir]) {
