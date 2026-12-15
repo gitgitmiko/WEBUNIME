@@ -431,10 +431,15 @@ const SPINOFF = new Set([
 ]);
 const ROMAN = { ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9 };
 
+// "Musim Kedua" (judul Indonesia Bstation) = season 2.
+const MUSIM = { kedua: 2, ketiga: 3, keempat: 4, kelima: 5, keenam: 6 };
+
 function nameTokens(name) {
   return normalizeAnimeKey(
     String(name || "")
       .replace(/-/g, " ")
+      .replace(/\bmusim\s+(kedua|ketiga|keempat|kelima|keenam)\b/gi, (_, w) => `season ${MUSIM[w.toLowerCase()]}`)
+      .replace(/\bmusim\s+(\d+)\b/gi, "season $1")
       .replace(/\b(\d+)(?:st|nd|rd|th)\s+season\b/gi, "season $1"),
   )
     .split(" ")
@@ -499,7 +504,7 @@ function rowScore(row, series) {
 }
 
 /** Cari baris tujuan: oploverz_source / slug sama dulu, lalu pencocokan judul. */
-function findRow(items, series, src, minScore = 1) {
+export function findRow(items, series, src, minScore = 1) {
   const slug = series.meta.slug;
   const direct =
     items.find((r) => r[`${src}_slugs`]?.includes(slug)) ||

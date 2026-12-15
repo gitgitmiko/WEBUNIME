@@ -135,28 +135,63 @@ export function sameNative(a, b) {
   return editDistance(a, b) <= Math.max(1, Math.floor(Math.max(a.length, b.length) * 0.1));
 }
 
-async function anilistNames(native) {
-  const want = nativeKey(native);
-  const tries = [native, native.split(/[\s　【（(〜~]/)[0]].filter((q, i, a) => q && q.length >= 2 && a.indexOf(q) === i);
-  for (const q of tries) {
+const isLatin = (x) => Boolean(x) && /^[\u0000-\u024f\s]+$/.test(x);
+const titleKey = (t) => String(t || "").toLowerCase().replace(/[^\p{L}\d]/gu, "");
+
+/** Satu pencarian AniList (90 request/menit → jeda 700 ms, tunggu bila 429). */
+async function anilistSearch(search) {
+  for (let i = 0; i < 3; i++) {
     try {
       const res = await fetch("https://graphql.anilist.co", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
-          query: "query($s:String){Media(search:$s,type:ANIME){title{romaji english native}}}",
-          variables: { s: q },
+          query: "query($s:String){Media(search:$s,type:ANIME){title{romaji english native} synonyms}}",
+          variables: { s: search },
         }),
         signal: AbortSignal.timeout(20000),
       });
-      const t = (await res.json())?.data?.Media?.title;
-      if (t && sameNative(nativeKey(t.native), want)) return [t.romaji, t.english].filter((x) => x && /^[\u0000-\u024f\s]+$/.test(x));
+      if (res.status === 429) {
+        await sleep((Number(res.headers.get("retry-after")) || 30) * 1000);
+        continue;
+      }
+      const media = (await res.json())?.data?.Media || null;
+      await sleep(700);
+      return media;
     } catch {
-      /* AniList opsional */
+      await sleep(1500);
     }
-    await sleep(700);
+  }
+  return null; // AniList opsional
+}
+
+const namesOf = (m) => [m.title.romaji, m.title.english, ...(m.synonyms || [])].filter(isLatin);
+
+export async function anilistNames(native) {
+  const want = nativeKey(native);
+  const tries = [native, native.split(/[\s　【（(〜~]/)[0]].filter((q, i, a) => q && q.length >= 2 && a.indexOf(q) === i);
+  for (const q of tries) {
+    const m = await anilistSearch(q);
+    if (m && sameNative(nativeKey(m.title.native), want)) return namesOf(m);
   }
   return [];
+}
+
+/**
+ * Judul Inggris Bstation ("Demon Slayer: … Swordsmith Village Arc") → romaji AniList, hanya bila
+ * judul Inggris/romaji/sinonim AniList sama persis (pencarian AniList longgar, bisa jatuh ke season lain).
+ */
+export async function anilistNamesByTitle(title) {
+  const m = await anilistSearch(title);
+  if (!m) return [];
+  const want = titleKey(title);
+  return [m.title.romaji, m.title.english, ...(m.synonyms || [])].some((x) => titleKey(x) === want) ? namesOf(m) : [];
+}
+
+/** Judul asli (Jepang/Mandarin) satu season Bstation. */
+export async function seasonOriginName(seasonId) {
+  const s = (await api("/v2/ogv/play/season_info", { season_id: seasonId })).season;
+  return String(s?.origin_name || "").trim();
 }
 
 /* ---------------- anime + donghua ---------------- */
@@ -192,10 +227,13 @@ export async function fetchSeason(seasonId) {
   const dub = kind === "dub";
   const genre = (s.styles || []).map((x) => String(x.title || "").trim()).filter(Boolean);
   if (/china/i.test(s.area_names || "")) genre.push("Donghua");
+  const native = String(s.origin_name || "").trim();
+  let altTitles = native ? await anilistNames(native) : [];
+  if (!altTitles.length) altTitles = await anilistNamesByTitle(title);
   const meta = {
     title,
     japaneseTitle: String(s.origin_name || "").trim(),
-    altTitles: s.origin_name ? await anilistNames(String(s.origin_name).trim()) : [],
+    altTitles,
     slug: slugify(title),
     sinopsis: String(s.description || "").trim(),
     genre,
