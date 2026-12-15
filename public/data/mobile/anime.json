@@ -20907,8 +20907,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Kyouran%20Reijou%20Nia%20Liston.jpg",
     "rating": "7.6",
     "votes": "",
-    "durasi": "25 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Fantasy"
     ],
@@ -21533,6 +21533,55 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Kyouran Reijou Nia Liston Episode 11",
+        "slug": "kyouran-reijou-nia-liston-episode-11",
+        "source": "https://anoboy.art/2026/12/kyouran-reijou-nia-liston-episode-11/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyI_DI-dY0rYy6NydNtzVHdpX6stGn17KcKi_n3VYZluTKx5wIh0yqSGpSwMph0jH2BpZQkmHGcbUDgmRexS0TaiW0MF_pDgbH8wfRU5J-zBSDv5peDMSk9lp6Yb2HGvvkw2933",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/ma0na1ffnATi",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/s2fPRI8rw78E",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/8tCxooKKhx5a",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/QdEeN8iascQk",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
       }
     ],
     "players": [
@@ -22101,6 +22150,14 @@
             "url": "https://www.yourupload.com/embed/qwcUlw5IB2if",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2433556/31523323",
+            "default": false,
+            "source": "bilibili",
+            "no": 7
           }
         ]
       }
@@ -22153,6 +22210,14 @@
         "url": "https://www.yourupload.com/embed/qwcUlw5IB2if",
         "default": false,
         "source": "anoboy"
+      },
+      {
+        "server": "bilibili",
+        "label": "Bstation",
+        "url": "https://www.bilibili.tv/id/play/2433556/31523323",
+        "default": false,
+        "source": "bilibili",
+        "no": 7
       }
     ],
     "id": 55,
