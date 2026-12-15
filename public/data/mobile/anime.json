@@ -694,19 +694,19 @@
         "released_at": "2026-07-02T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633050",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30830877",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633050",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -720,19 +720,19 @@
         "released_at": "2026-07-10T01:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633158",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831001",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633158",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -746,19 +746,19 @@
         "released_at": "2026-07-17T01:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633217",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831069",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633217",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -772,19 +772,19 @@
         "released_at": "2026-07-23T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633293",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831188",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633293",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -798,19 +798,19 @@
         "released_at": "2026-07-30T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633430",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831333",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633430",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -824,19 +824,19 @@
         "released_at": "2026-08-06T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633546",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831426",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633546",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -850,19 +850,19 @@
         "released_at": "2026-08-13T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633605",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831504",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633605",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -876,19 +876,19 @@
         "released_at": "2026-08-20T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633671",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831651",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633671",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -902,19 +902,19 @@
         "released_at": "2026-08-27T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633733",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831719",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633733",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -928,19 +928,19 @@
         "released_at": "2026-09-04T00:01:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633790",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831793",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633790",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -954,19 +954,19 @@
         "released_at": "2026-09-11T00:01:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30633904",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30831900",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30633904",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -980,19 +980,19 @@
         "released_at": "2026-09-18T00:01:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30634002",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30832024",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30634002",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -1006,19 +1006,19 @@
         "released_at": "2026-09-25T00:26:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30634136",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30832150",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30634136",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -1032,19 +1032,19 @@
         "released_at": "2026-10-02T00:26:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30806017",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30832245",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30806017",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -1058,19 +1058,19 @@
         "released_at": "2026-10-08T23:56:00+08:00",
         "players": [
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2411725/30806132",
-            "default": true,
-            "source": "bilibili",
-            "no": 1
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2417986/30832319",
-            "default": false,
+            "default": true,
             "source": "bilibili_dub",
+            "no": 1
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2411725/30806132",
+            "default": false,
+            "source": "bilibili",
             "no": 2
           }
         ]
@@ -26077,19 +26077,19 @@
             "nume": "5"
           },
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2432745/31509889",
-            "default": false,
-            "source": "bilibili",
-            "no": 5
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2454150/32609956",
             "default": false,
             "source": "bilibili_dub",
+            "no": 5
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2432745/31509889",
+            "default": false,
+            "source": "bilibili",
             "no": 6
           }
         ]
@@ -26118,19 +26118,19 @@
             "source": "anoboy"
           },
           {
-            "server": "bilibili",
-            "label": "Bstation",
-            "url": "https://www.bilibili.tv/id/play/2432745/31509993",
-            "default": false,
-            "source": "bilibili",
-            "no": 3
-          },
-          {
             "server": "bilibili_dub",
             "label": "Bstation Dub Indo",
             "url": "https://www.bilibili.tv/id/play/2454150/32610054",
             "default": false,
             "source": "bilibili_dub",
+            "no": 3
+          },
+          {
+            "server": "bilibili",
+            "label": "Bstation",
+            "url": "https://www.bilibili.tv/id/play/2432745/31509993",
+            "default": false,
+            "source": "bilibili",
             "no": 4
           }
         ]
