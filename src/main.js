@@ -1980,7 +1980,8 @@ async function resolveEmbedPath(sourceUrl) {
  */
 const BILIBILI_RE = /(^|\.)bilibili\.tv$/i;
 const BILIBILI_FRAME = { w: 1280, h: 800 };
-const BILIBILI_CROP = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)
+const BILIBILI_MOBILE = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+const BILIBILI_CROP = BILIBILI_MOBILE
   ? { x: 0, y: 64, w: 1280, h: 720 }
   : { x: 32, y: 88, w: 840, h: 473 };
 let bilibiliResize = null;
@@ -1995,6 +1996,48 @@ function isBilibiliUrl(url) {
   }
 }
 
+/**
+ * Tombol "buka aplikasi" di layout HP Bstation (koordinat iframe 1280×800, diukur di Chrome Android).
+ * Mengetuknya memindahkan iframe ke Google Play yang menolak di-frame → layar abu-abu, jadi ditutup
+ * perisai transparan. Tombol × popup dan area video lain tetap bisa disentuh.
+ * shortcut: posisi tetap hasil ukur Des 2026; bila Bstation ganti layout, ukur ulang (tombol ↻ tetap ada).
+ */
+const BILIBILI_APP_BUTTONS = [
+  { x: 490, y: 505, w: 300, h: 76 }, // "Izinkan" (popup "Gunakan aplikasi Bstation")
+  { x: 549, y: 732, w: 182, h: 44 }, // "Nonton di Bstation"
+];
+
+function bilibiliShield() {
+  let el = $("#bilibiliShield");
+  if (el) return el;
+  el = document.createElement("div");
+  el.id = "bilibiliShield";
+  el.setAttribute("aria-hidden", "true");
+  Object.assign(el.style, {
+    position: "absolute",
+    inset: "0 auto auto 0",
+    width: `${BILIBILI_FRAME.w}px`,
+    height: `${BILIBILI_FRAME.h}px`,
+    transformOrigin: "0 0",
+    pointerEvents: "none",
+    zIndex: "3",
+  });
+  for (const b of BILIBILI_APP_BUTTONS) {
+    const blocker = document.createElement("div");
+    Object.assign(blocker.style, {
+      position: "absolute",
+      left: `${b.x}px`,
+      top: `${b.y}px`,
+      width: `${b.w}px`,
+      height: `${b.h}px`,
+      pointerEvents: "auto",
+    });
+    el.append(blocker);
+  }
+  $("#playerFrame").after(el);
+  return el;
+}
+
 function fitBilibiliFrame() {
   const frame = $("#playerFrame");
   const stage = frame?.parentElement;
@@ -2005,13 +2048,15 @@ function fitBilibiliFrame() {
   const k = Math.min(sw / c.w, sh / c.h);
   const tx = (sw - c.w * k) / 2 - c.x * k;
   const ty = (sh - c.h * k) / 2 - c.y * k;
+  const transform = `translate(${tx}px, ${ty}px) scale(${k})`;
   Object.assign(frame.style, {
     inset: "0 auto auto 0",
     width: `${BILIBILI_FRAME.w}px`,
     height: `${BILIBILI_FRAME.h}px`,
     transformOrigin: "0 0",
-    transform: `translate(${tx}px, ${ty}px) scale(${k})`,
+    transform,
   });
+  if (BILIBILI_MOBILE) bilibiliShield().style.transform = transform;
 }
 
 /**
@@ -2051,6 +2096,7 @@ function applyBilibiliCrop(on, url = "") {
   // jadi pemulihan otomatis tidak mungkin → tombol muat ulang manual.
   $("#playerReloadBtn")?.classList.toggle("hidden", !on);
   if (!on) {
+    $("#bilibiliShield")?.remove();
     for (const k of ["inset", "width", "height", "transformOrigin", "transform"]) frame.style[k] = "";
     return;
   }
