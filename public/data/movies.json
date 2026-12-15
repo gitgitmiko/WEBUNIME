@@ -1,5 +1,39 @@
 [
   {
+    "nama": "I Play Rocky",
+    "judul": "I Play Rocky (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-i-play-rocky-2026-lk21.jpg",
+    "rating": "8.3",
+    "quality": "HD",
+    "durasi": "2j 8m",
+    "genre": [
+      "Drama",
+      "History"
+    ],
+    "sinopsis": "Seorang aktor yang sedang berjuang, dengan wajah yang sebagian lumpuh dan gangguan bicara, menulis naskah yang ingin dibeli oleh sebuah studio film besar, tetapi ia menolak menjualnya kecuali jika ia diperbolehkan memerankan peran utama. Menolak tawaran uang yang bisa mengubah hidupnya, ia justru bekerja dengan bayaran yang sangat kecil agar film tersebut bisa diproduksi dengan dirinya sendiri sebagai pemeran utama.\n\nBudget: $27,000,000\nWorldwide Gross: $49,761,225\n\nSubtitle: workkeerr\n\nSutradara: Peter Farrelly\n\nBintang Film: Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass\n\nNegara: United States, Australia\n\nVotes: 21.000\n\nRelease: 06 Nov 2026\n\nUpdated: 15 Dec 2026 21:06:02",
+    "slug": "i-play-rocky-2026",
+    "source": "https://tv13.lk21official.cc/i-play-rocky-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/G-JP5gSjT9lTvLsvijsLTw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/NCePr2WLeE7teVSX00Z-PQ",
+        "default": false
+      }
+    ],
+    "id": 699,
+    "is_new": true
+  },
+  {
     "nama": "Belen",
     "judul": "Belen (2025)",
     "tahun": "2025",
@@ -29,8 +63,7 @@
         "default": false
       }
     ],
-    "id": 698,
-    "is_new": true
+    "id": 698
   },
   {
     "nama": "A Place to Fight For",
