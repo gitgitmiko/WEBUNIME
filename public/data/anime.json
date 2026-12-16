@@ -4178,7 +4178,7 @@
     "rating": "7.8",
     "votes": null,
     "durasi": "24 Menit",
-    "episodes_count": 10,
+    "episodes_count": 11,
     "genre": [
       "Mystery",
       "Comedy",
@@ -4856,70 +4856,40 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Tantei wa Mou, Shindeiru S2 Episode 11",
+        "slug": "tantei-wa-mou-shindeiru-s2-episode-11",
+        "source": "https://oploverz.xin/series/tantei-wa-mou-shindeiru-s2/episode/11",
+        "date": "",
+        "released_at": "2026-12-16T14:34:01.828Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/sBDiHVdrRc",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxkKJgJMd7odX_Pc80YHq8fgOtAHH36xzGYJ8jx-pnxEXUFzhvLDywaQSsPfHzNA_wlYVqzOBTYw-JE37cWoF-kF7lvpimeo_9fkuI4va-sfEDE9Il1tZHPhoF7XZwFUey3Ayc",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzb5Eyz74nJYb9DqkPnw2xMrfYmMYD7lSL0uappyRfLKnle3o-BGZ8wBVcpXLKYhdhC23DBusJ2PWFK9kuVqlz1PHBU1Nc5Muo6jOQBoRmVE-VgxbZcJccANCFilpbtxxUARks",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/NJXE1gex8k7X",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/bW4Dj8tmDywH",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/05skSCEUEiEF",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/2cKk22kFje20",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
-        "label": "Oploverz Abyss",
-        "url": "https://player.abyssplayer.com/lbeP0HyqX",
-        "default": false,
+        "label": "Oploverz Filedon",
+        "url": "https://filedon.co/embed/sBDiHVdrRc",
+        "default": true,
         "source": "oploverz",
-        "no": 7
+        "no": 1
       }
     ],
     "id": 31,
     "studio": "ENGI",
     "sumber": "Light Novel",
-    "oploverz_source": "https://aku.oploverz.diy/series/tantei-wa-mou-shindeiru-s2",
+    "oploverz_source": "https://oploverz.xin/series/tantei-wa-mou-shindeiru-s2",
     "oploverz_slugs": [
       "tantei-wa-mou-shindeiru-s2"
     ]
@@ -4934,7 +4904,7 @@
     "rating": "7.3",
     "votes": null,
     "durasi": "24 Menit",
-    "episodes_count": 10,
+    "episodes_count": 11,
     "genre": [
       "Adventure",
       "Comedy",
@@ -5811,86 +5781,72 @@
             "no": 9
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Sasaki to Pii-chan Season 2 Episode 11",
+        "slug": "sasaki-to-pii-chan-season-2-episode-11",
+        "source": "https://oploverz.xin/series/sasaki-to-pii-chan-s2/episode/11",
+        "date": "",
+        "released_at": "2026-12-16T14:29:17.267Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/N9dGEs6uvE",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/ene687TgiB",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/kRTtaopBWz",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxcZoGojAcRJgRGHKSe9ZD_dm2u0SoMT2YIG6D_M1OE5-JH8AbCW-wtS92LV-PHI6uj2aSukpzFv53s1AKq4q71y2w4q7cmitbq9JA8dV1IrHR-fJaFhCIzEhu0Syt660h6BlI",
+        "server": "oploverz",
+        "label": "Oploverz Filedon 720p",
+        "url": "https://filedon.co/embed/N9dGEs6uvE",
         "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwJz9YeAhCC3DtENN_5fkHw4ubCVESUVqbw1YE8UOtGGAabGEcL-uN_zVhbYnZK6t8GvWeG8AecAFex1gLYOGAqEhqQmwEPUnbNSCQW671YeM7tJB1YxHGIIQIrUOnSPzOAZvV-",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/4fBi4Of0346s",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/k3sDa35H1BA0",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/J118J48215CT",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/Bia2FUcQs2mU",
-        "default": false,
-        "source": "anoboy"
+        "source": "oploverz",
+        "no": 1
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss 720p",
-        "url": "https://player.abyssplayer.com/cXNYNbA08",
+        "label": "Oploverz Filedon 1080p",
+        "url": "https://filedon.co/embed/ene687TgiB",
         "default": false,
         "source": "oploverz",
-        "no": 7
+        "no": 2
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Abyss 1080p",
-        "url": "https://player.abyssplayer.com/MPvCTkh5_",
+        "label": "Oploverz Filedon 480p",
+        "url": "https://filedon.co/embed/kRTtaopBWz",
         "default": false,
         "source": "oploverz",
-        "no": 8
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Abyss 480p",
-        "url": "https://player.abyssplayer.com/uQ12KPeVL",
-        "default": false,
-        "source": "oploverz",
-        "no": 9
+        "no": 3
       }
     ],
     "id": 32,
     "studio": "SILVER LINK.",
     "sumber": "Light Novel",
-    "oploverz_source": "https://aku.oploverz.diy/series/sasaki-to-pii-chan-s2",
+    "oploverz_source": "https://oploverz.xin/series/sasaki-to-pii-chan-s2",
     "oploverz_slugs": [
       "sasaki-to-pii-chan-s2"
     ]

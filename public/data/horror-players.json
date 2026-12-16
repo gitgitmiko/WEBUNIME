@@ -1174,7 +1174,7 @@
     "film": "Salmokji: Whispering Water (2026)",
     "source": "https://tv13.lk21official.cc/salmokji-whispering-water-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:25.531Z",
+    "scraped_at": "2026-12-16T14:35:55.398Z",
     "players": [
       {
         "no": 1,
@@ -11674,7 +11674,7 @@
     "film": "Clayface (2026)",
     "source": "https://tv13.lk21official.cc/clayface-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:35.210Z",
+    "scraped_at": "2026-12-16T14:36:05.271Z",
     "players": [
       {
         "no": 1,
@@ -11824,7 +11824,7 @@
     "film": "Unholy Night (2026)",
     "source": "https://tv13.lk21official.cc/unholy-night-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:33.923Z",
+    "scraped_at": "2026-12-16T14:36:03.953Z",
     "players": [
       {
         "no": 1,
@@ -11854,7 +11854,7 @@
     "film": "The Designer (2026)",
     "source": "https://tv13.lk21official.cc/designer-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:22.959Z",
+    "scraped_at": "2026-12-16T14:35:52.778Z",
     "players": [
       {
         "no": 1,
@@ -11884,7 +11884,7 @@
     "film": "JINX (2026)",
     "source": "https://tv13.lk21official.cc/jinx-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:13.867Z",
+    "scraped_at": "2026-12-16T14:35:43.614Z",
     "players": [
       {
         "no": 1,
@@ -11914,7 +11914,7 @@
     "film": "Red Snow (2026)",
     "source": "https://tv13.lk21official.cc/red-snow-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:11.868Z",
+    "scraped_at": "2026-12-16T14:35:41.650Z",
     "players": [
       {
         "no": 1,
@@ -11944,7 +11944,7 @@
     "film": "Midnight Incense (2026)",
     "source": "https://tv13.lk21official.cc/midnight-incense-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-16T14:05:08.951Z",
+    "scraped_at": "2026-12-16T14:35:38.709Z",
     "players": [
       {
         "no": 1,
@@ -11965,6 +11965,36 @@
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
         "url": "https://videonode.de/iframe3/hydrax/iMKv9ZMtu7nbUAh5Tnp-ZA",
+        "default": false
+      }
+    ]
+  },
+  "victorian-psycho-2026": {
+    "slug": "victorian-psycho-2026",
+    "film": "Victorian Psycho (2026)",
+    "source": "https://tv13.lk21official.cc/victorian-psycho-2026",
+    "catalog": "horror",
+    "scraped_at": "2026-12-16T14:35:32.550Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/gYOU2jWIAhP-hn30bGWaCg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/5IENhH9t5L1vUdIbAUa6Ow",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/72-QuaufYWMVyRj6qTpelg",
         "default": false
       }
     ]

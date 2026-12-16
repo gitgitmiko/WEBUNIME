@@ -51111,8 +51111,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-nine-six-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "7 eps · S.1",
+    "episodes_count": 7,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -51303,6 +51303,29 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Nine to Six - Season 1 Episode 7 (2026)",
+        "slug": "nine-six-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/nine-six-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/l4rXwSCTljdrtPwooFeR3A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/aqlTPGv9Nr-l2FnK4xL5jA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -51310,21 +51333,14 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/DK2SUiZC-wO28_0ZuXcVHA",
+        "url": "https://videonode.de/iframe3/p2p/l4rXwSCTljdrtPwooFeR3A",
         "default": true
       },
       {
         "no": 2,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/UrnMNI3iESGApXmMtN22Vw",
-        "default": false
-      },
-      {
-        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Td_89AU1Nu2PwYqO-IHKjQ",
+        "url": "https://videonode.de/iframe3/hydrax/aqlTPGv9Nr-l2FnK4xL5jA",
         "default": false
       }
     ],
