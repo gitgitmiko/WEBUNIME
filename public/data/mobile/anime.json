@@ -37175,12 +37175,60 @@
         "released_at": "2026-12-16T16:00:30.738Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzoFrbMC2TpVqQSqulfJVSf0FBeaSXN2eeIYpsvAQaULIrKdW1sCB98inlja4bbgjeYtvB7EdfyyxuoK5XbH35YvM1gB_8NbyaNW7HFcYLbJdyHsGDtNfhxXA-rfNJikxQNEbmA",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzvyEMv1NLM5jmF2KZETARrfQ5tNCqFEIzpt7Vyb7JreV2BRLgD30O3Ab99eUZocMStA6fMgUx7L_BVI3aBeQfAScoJ-HZK9PoOa76ka4_oPKVzDgZxfuEnrMh9GAaxXl4q8LQE",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/6wqP01eFaMKL",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/P0kpu5uDJ26a",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/G5hTpDCHJyaC",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/Ih4Xv7gcXt4C",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/embed/Se0PsRQ5QN",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       },
