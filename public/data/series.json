@@ -21964,8 +21964,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2024/08/film-bad-monkey-2024-lk21-d21.jpg",
     "rating": "10.0",
-    "durasi": "12 eps · S.2",
-    "episodes_count": 12,
+    "durasi": "13 eps · S.2",
+    "episodes_count": 13,
     "seasons_count": 2,
     "genre": [
       "Drama",
@@ -22321,6 +22321,29 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 3,
+        "title": "Bad Monkey - Season 2 Episode 3 (2024)",
+        "slug": "bad-monkey-season-2-episode-3-2024",
+        "source": "https://tv1.nontondrama.vip/bad-monkey-season-2-episode-3-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Ghelnzzcw02Lv0gjJZpVWA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/q1p2UOQt3l0YJpUYZ6qJxw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -22328,21 +22351,14 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/GBGY2TyRqL6h-FSEHYu34w",
+        "url": "https://videonode.de/iframe3/p2p/Ghelnzzcw02Lv0gjJZpVWA",
         "default": true
       },
       {
         "no": 2,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/NwoEWFxgYBFXF3yMsG6mzQ",
-        "default": false
-      },
-      {
-        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/rTiJp5G3tFrgWkspy0xLcg",
+        "url": "https://videonode.de/iframe3/hydrax/q1p2UOQt3l0YJpUYZ6qJxw",
         "default": false
       }
     ],
