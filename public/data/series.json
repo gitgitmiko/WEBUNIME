@@ -90565,8 +90565,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-stick-2025-lk21.jpg",
     "rating": "7.3",
-    "durasi": "16 eps · S.2",
-    "episodes_count": 16,
+    "durasi": "18 eps · S.2",
+    "episodes_count": 18,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -91057,6 +91057,52 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 7,
+        "title": "Stick - Season 2 Episode 7 (2025)",
+        "slug": "stick-season-2-episode-7-2025",
+        "source": "https://tv1.nontondrama.vip/stick-season-2-episode-7-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/TI-7C9prSwfy49iYHuvAGQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/_VJkCEmqS6zjPCoEFyWv3Q",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "Stick - Season 2 Episode 8 (2025)",
+        "slug": "stick-season-2-episode-8-2025",
+        "source": "https://tv1.nontondrama.vip/stick-season-2-episode-8-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/j9AVOYlVsLjGvkC_yq-Plw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/F-prYwIrhcxlmIQp5hMWBQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -91064,21 +91110,14 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/KR9WBnpK2NRFfloS16D-iQ",
+        "url": "https://videonode.de/iframe3/p2p/j9AVOYlVsLjGvkC_yq-Plw",
         "default": true
       },
       {
         "no": 2,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/DaLKe2DfUyUesTp0DVv5pg",
-        "default": false
-      },
-      {
-        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/rTChPAGsllmAIo2NkoSwDw",
+        "url": "https://videonode.de/iframe3/hydrax/F-prYwIrhcxlmIQp5hMWBQ",
         "default": false
       }
     ],
