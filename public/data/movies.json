@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Mouse",
+    "judul": "Mouse (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-mouse-2026-lk21.jpg",
+    "rating": "7.9",
+    "quality": "HD",
+    "durasi": "2j 1m",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "sinopsis": "Ketika kehidupan seorang siswi SMA yang introvert tiba-tiba berubah drastis di awal musim panas, ia menjalin ikatan yang tak terduga sambil melewati berbagai tahap duka yang penuh gejolak, rapuh, dan seringkali lucu.\n\nBudget: $3,000,000\nWorldwide Gross: $104,112\n\nSutradara: Alex Thompson, Kelly O'Sullivan\n\nBintang Film: Sophie Okonedo, Katherine Mallen Kupferer, Chloe Coleman, David Hyde Pierce, Tara Mallen\n\nNegara: United States\n\nVotes: 592\n\nRelease: 06 Nov 2026\n\nUpdated: 16 Dec 2026 17:48:03",
+    "slug": "mouse-2026",
+    "source": "https://tv13.lk21official.cc/mouse-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/iA7Tf75dPEbTgYuM8TyfPA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/cpsheKPSEQuPS8cW4D4k8w",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/iqmaja9D83r6zai9kc8jxg",
+        "default": false
+      }
+    ],
+    "id": 712,
+    "is_new": true
+  },
+  {
     "nama": "Zero A.D.: The Birth of Christ",
     "judul": "Zero A.D.: The Birth of Christ (2026)",
     "tahun": "2026",
@@ -37,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 710,
-    "is_new": true
+    "id": 710
   },
   {
     "nama": "November 1963",
@@ -79,8 +119,7 @@
         "default": false
       }
     ],
-    "id": 711,
-    "is_new": true
+    "id": 711
   },
   {
     "nama": "Eternal Return",
