@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-wentworth-halfway-home-2026-lk21.jpg",
     "rating": "7.8",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -47,6 +47,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Wentworth: Halfway Home - Season 1 Episode 2 (2026)",
+        "slug": "wentworth-halfway-home-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/wentworth-halfway-home-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/cdZq5su0b4W35t9AtC3MrQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/NT_QiIOKFN6K9wNYXJkABQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/W_9N5P9LRhkP1CKUeCEW5Q",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -54,26 +84,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/EKp6MRd5pBVsvnLhh5hpMA",
+        "url": "https://videonode.de/iframe3/p2p/cdZq5su0b4W35t9AtC3MrQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/uATQtX9w5Oc1wYC4mUa1UA",
+        "url": "https://videonode.de/iframe3/cast/NT_QiIOKFN6K9wNYXJkABQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/muR7jfRQlW2IzrMT7z6sDQ",
+        "url": "https://videonode.de/iframe3/hydrax/W_9N5P9LRhkP1CKUeCEW5Q",
         "default": false
       }
     ],
-    "id": 812,
-    "is_new": true
+    "id": 812
   },
   {
     "type": "series",
@@ -79269,8 +79298,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-what-boss-wants-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "10 eps · S.1",
-    "episodes_count": 10,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -79580,6 +79609,29 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "What a Boss Wants - Season 1 Episode 11 (2026)",
+        "slug": "what-boss-wants-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/what-boss-wants-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/MRRGcOnYrE0Rk2hoe_Eqnw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/aPjoJDtj8pA4fxr-BSJqjA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -79587,21 +79639,14 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/YoBqyVJT8hyeHwsvA3PlwQ",
+        "url": "https://videonode.de/iframe3/p2p/MRRGcOnYrE0Rk2hoe_Eqnw",
         "default": true
       },
       {
         "no": 2,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/8MXvFWrjSW3WuZQhaIauPA",
-        "default": false
-      },
-      {
-        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/hgkYGPrnpgqOaVX38DMKsQ",
+        "url": "https://videonode.de/iframe3/hydrax/aPjoJDtj8pA4fxr-BSJqjA",
         "default": false
       }
     ],
