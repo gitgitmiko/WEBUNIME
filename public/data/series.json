@@ -15090,8 +15090,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-art-detectives-2025-lk21.jpg",
     "rating": "6.8",
-    "durasi": "7 eps · S.2",
-    "episodes_count": 7,
+    "durasi": "8 eps · S.2",
+    "episodes_count": 8,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -15311,6 +15311,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 2,
+        "title": "Art Detectives - Season 2 Episode 2 (2025)",
+        "slug": "art-detectives-season-2-episode-2-2025",
+        "source": "https://tv1.nontondrama.vip/art-detectives-season-2-episode-2-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/PQlYgpwXvjUwIEtH1MbuVA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/DSBVgcxiCcxqwxhI0SKVjQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/xbFusF-jTQzjaMBXuzyzqA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -15318,21 +15348,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/0gB7exoDrplUx45oWPwCkA",
+        "url": "https://videonode.de/iframe3/p2p/PQlYgpwXvjUwIEtH1MbuVA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/oWffaqh4JPQnULiorycgNA",
+        "url": "https://videonode.de/iframe3/cast/DSBVgcxiCcxqwxhI0SKVjQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/vHzDrHMZ1mZuWazh6WXAhA",
+        "url": "https://videonode.de/iframe3/hydrax/xbFusF-jTQzjaMBXuzyzqA",
         "default": false
       }
     ],
