@@ -88,7 +88,7 @@ export async function fetchPageData(path = "", tries = 3) {
   throw new Error(`${url}: ${lastErr?.message}`);
 }
 
-export async function mapPool(items, size, fn) {
+async function mapPool(items, size, fn) {
   const out = new Array(items.length);
   let next = 0;
   await Promise.all(
@@ -277,15 +277,15 @@ export async function listLatestSeriesSlugs(pages = 1) {
 
 /* ---------------- merge katalog ---------------- */
 
-const isOploverzPlayer = (p, src = "oploverz") => p?.source === src || p?.server === src;
+const isOploverzPlayer = (p) => p?.source === "oploverz" || p?.server === "oploverz";
 
 /**
  * Ganti server Oploverz lama dengan yang baru (link bisa berganti).
  * append=true: episode sudah diisi seri Oploverz lain di run ini (mis. TV + BD
  * cocok ke judul yang sama) → tambahkan saja, jangan timpa.
  */
-function withOploverzPlayers(existing, fresh, append = false, src = "oploverz") {
-  const kept = append ? [...(existing || [])] : (existing || []).filter((p) => !isOploverzPlayer(p, src));
+function withOploverzPlayers(existing, fresh, append = false) {
+  const kept = append ? [...(existing || [])] : (existing || []).filter((p) => !isOploverzPlayer(p));
   if (append) {
     const urls = new Set(kept.map((p) => p.url));
     fresh = fresh.filter((p) => !urls.has(p.url));
@@ -307,13 +307,13 @@ function epSlugNum(n) {
   return String(n).replace(".", "-");
 }
 
-function applyMeta(row, meta, href, isNew, src) {
-  row[`${src}_source`] = href;
+function applyMeta(row, meta, href, isNew) {
+  row.oploverz_source = href;
   // Satu judul bisa menerima beberapa seri Oploverz (mis. TV + BD) → catat semua slug.
   if (meta.slug) {
-    const slugs = new Set(row[`${src}_slugs`] || []);
+    const slugs = new Set(row.oploverz_slugs || []);
     slugs.add(meta.slug);
-    row[`${src}_slugs`] = [...slugs];
+    row.oploverz_slugs = [...slugs];
   }
   if (isNew) return;
   // Judul lama: hanya isi field yang kosong / lemah.
@@ -326,10 +326,10 @@ function applyMeta(row, meta, href, isNew, src) {
   if (meta.thumb && isBrokenThumb(row.thumbnail)) row.thumbnail = meta.thumb;
 }
 
-function newSeriesRow(meta, href, markNew, src) {
+function newSeriesRow(meta, href, markNew) {
   return {
     type: "anime",
-    source_site: src,
+    source_site: "oploverz",
     nama: meta.title,
     judul: meta.title,
     tahun: meta.tahun,
@@ -344,7 +344,7 @@ function newSeriesRow(meta, href, markNew, src) {
     related: [],
     slug: meta.slug,
     source: href,
-    [`${src}_source`]: href,
+    oploverz_source: href,
     season_label: meta.season_label,
     episodes: [],
     players: [],
@@ -353,9 +353,9 @@ function newSeriesRow(meta, href, markNew, src) {
 }
 
 /** Terapkan satu seri ke satu katalog. row = baris tujuan (sudah ada / baru). */
-function applySeries(row, series, isNew, touched, src) {
+function applySeries(row, series, isNew, touched) {
   const stats = { addedEps: 0, updatedEps: 0 };
-  applyMeta(row, series.meta, series.href, isNew, src);
+  applyMeta(row, series.meta, series.href, isNew);
   if (!row.episodes) row.episodes = [];
   const byNum = new Map(row.episodes.map((e) => [Number(e.episode), e]));
   for (const [n, info] of series.episodes) {
@@ -365,7 +365,7 @@ function applySeries(row, series, isNew, touched, src) {
         episode: n,
         title: `${row.nama || row.judul} Episode ${n}`,
         slug: `${row.slug}-episode-${epSlugNum(n)}`,
-        source: info.source || `${series.href}/episode/${n}`,
+        source: `${series.href}/episode/${n}`,
         date: "",
         released_at: info.released_at,
         players: [],
@@ -374,7 +374,7 @@ function applySeries(row, series, isNew, touched, src) {
       byNum.set(n, ep);
       stats.addedEps += 1;
     }
-    const merged = withOploverzPlayers(ep.players, info.players, touched.has(ep), src);
+    const merged = withOploverzPlayers(ep.players, info.players, touched.has(ep));
     touched.add(ep);
     if (!samePlayers(merged, ep.players)) {
       ep.players = merged;
@@ -392,7 +392,7 @@ function applySeries(row, series, isNew, touched, src) {
   return stats;
 }
 
-export async function readArray(file) {
+async function readArray(file) {
   try {
     const data = JSON.parse(await readFile(file, "utf8"));
     return Array.isArray(data) ? data : [];
@@ -401,7 +401,7 @@ export async function readArray(file) {
   }
 }
 
-export function writeCatalog(file, catalog) {
+function writeCatalog(file, catalog) {
   const reindexed = catalog.map((row, idx) => ({ ...row, id: idx + 1 }));
   return writeFile(file, JSON.stringify(reindexed, null, 2) + "\n", "utf8");
 }
@@ -426,20 +426,13 @@ const SPINOFF = new Set([
   "zero", "sns", "seifuku", "joshikou", "shorts", "mini", "chibi", "petit", "kanketsu",
   "bangai", "remake", "reboot", "re", "brotherhood", "smartphone", "go", "roku", "wan",
   "more", "ryusui", "beerus",
-  // Arc lanjutan ("Kimetsu no Yaiba Yuukaku-hen", "Nikko Kegon Falls Arc") = season lain.
-  "hen", "arc",
 ]);
 const ROMAN = { ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9 };
-
-// "Musim Kedua" (judul Indonesia Bstation) = season 2.
-const MUSIM = { kedua: 2, ketiga: 3, keempat: 4, kelima: 5, keenam: 6 };
 
 function nameTokens(name) {
   return normalizeAnimeKey(
     String(name || "")
       .replace(/-/g, " ")
-      .replace(/\bmusim\s+(kedua|ketiga|keempat|kelima|keenam)\b/gi, (_, w) => `season ${MUSIM[w.toLowerCase()]}`)
-      .replace(/\bmusim\s+(\d+)\b/gi, "season $1")
       .replace(/\b(\d+)(?:st|nd|rd|th)\s+season\b/gi, "season $1"),
   )
     .split(" ")
@@ -492,7 +485,7 @@ function rowScore(row, series) {
   // Judul Jepang beraksara CJK kehilangan info saat dinormalisasi
   // ("Dr.STONE 龍水" → "dr stone") → hanya pakai yang beraksara Latin.
   const jp = /^[\u0000-\u024f\s]+$/.test(m.japaneseTitle) ? m.japaneseTitle : "";
-  const candNames = [m.slug, m.title, jp, ...(m.altTitles || [])].filter(Boolean);
+  const candNames = [m.slug, m.title, jp].filter(Boolean);
   const rn = entityNumbers(rowNames);
   const cn = entityNumbers(candNames);
   if (rn.season !== cn.season || rn.nums !== cn.nums) return 0;
@@ -504,11 +497,11 @@ function rowScore(row, series) {
 }
 
 /** Cari baris tujuan: oploverz_source / slug sama dulu, lalu pencocokan judul. */
-export function findRow(items, series, src, minScore = 1) {
+function findRow(items, series) {
   const slug = series.meta.slug;
   const direct =
-    items.find((r) => r[`${src}_slugs`]?.includes(slug)) ||
-    items.find((r) => r[`${src}_source`] === series.href || (r.slug && r.slug === slug));
+    items.find((r) => r.oploverz_slugs?.includes(slug)) ||
+    items.find((r) => r.oploverz_source === series.href || (r.slug && r.slug === slug));
   if (direct) return direct;
   let best = null;
   let bestScore = 0;
@@ -520,7 +513,7 @@ export function findRow(items, series, src, minScore = 1) {
       best = row;
     }
   }
-  return bestScore >= minScore ? best : null;
+  return best;
 }
 
 /** bulk: impor massal → judul baru di akhir & tanpa is_new (jangan banjiri "terbaru"). */
@@ -529,13 +522,12 @@ function addRow(items, row, bulk) {
   else items.unshift(row);
 }
 
-/** src: nama sumber (field `${src}_slugs`/`${src}_source`, player.source) — dipakai ulang oleh Bilibili. */
-export function mergeSeriesIntoCatalogs(packs, series, touched, bulk, src = "oploverz", minScore = 1) {
+function mergeSeriesIntoCatalogs(packs, series, touched, bulk) {
   const total = { matched: false, addedAnime: 0, addedEps: 0, updatedEps: 0, row: "" };
   // Template dari katalog mana pun (TV/mobile bisa beda isi) agar slug konsisten.
   let template = null;
   for (const pack of packs) {
-    template = findRow(pack.items, series, src, minScore);
+    template = findRow(pack.items, series);
     if (template) break;
   }
   for (const [i, pack] of packs.entries()) {
@@ -545,11 +537,11 @@ export function mergeSeriesIntoCatalogs(packs, series, touched, bulk, src = "opl
       row = structuredClone(template);
       pack.items.unshift(row);
     } else if (!row) {
-      row = newSeriesRow(series.meta, series.href, !bulk, src);
+      row = newSeriesRow(series.meta, series.href, !bulk);
       addRow(pack.items, row, bulk);
       isNew = true;
     }
-    const stats = applySeries(row, series, isNew, touched, src);
+    const stats = applySeries(row, series, isNew, touched);
     if (i === 0) {
       total.matched = Boolean(template);
       total.addedAnime = isNew ? 1 : 0;
@@ -775,7 +767,7 @@ export async function checkOploverzFirstPage(dataDir) {
   for (const row of await readArray(join(dataDir, "anime.json"))) {
     if (!row?.oploverz_slugs?.length) continue;
     for (const ep of row.episodes || []) {
-      if (!(ep.players || []).some((p) => isOploverzPlayer(p))) continue;
+      if (!(ep.players || []).some(isOploverzPlayer)) continue;
       for (const slug of row.oploverz_slugs) have.add(`${slug}#${Number(ep.episode)}`);
     }
   }

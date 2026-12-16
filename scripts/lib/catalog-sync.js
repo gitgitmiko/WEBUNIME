@@ -20,7 +20,6 @@ import { syncAnoboyLatest } from "./anoboy-sync.js";
 import { checkAnoboyMoviesFirstPage, syncAnoboyMovies } from "./anoboy-movies.js";
 import { migrateAnoboyHosts, resolveAnoboyBase } from "./anoboy-domain.js";
 import { checkOploverzFirstPage, syncOploverzLatest } from "./oploverz-sync.js";
-import { syncBilibiliAnime, syncBilibiliFilms, writeBstationCatalog } from "./bilibili-sync.js";
 import { lk21Domain, nontondramaDomain } from "./source-domains.js";
 import {
   extractLk21Quality,
@@ -1648,35 +1647,10 @@ export async function syncCatalogIncremental(rootDir, opts = {}) {
       results.oploverz = { fetched: 0, matched: 0, added: 0, error: err.message };
     }
 
-    // shortcut: Bilibili tidak dicek di check-new-content; ikut sync saat sumber lain punya konten baru.
-    try {
-      results.bilibili = await syncBilibiliAnime([dataDir, mobileDir], { latest: true });
-      console.log(
-        `[catalog-sync] bilibili: ${results.bilibili.fetched} judul, +${results.bilibili.added} judul, ${results.bilibili.matched} cocok`,
-      );
-    } catch (err) {
-      console.warn("[sync] bilibili:", err.message);
-      results.bilibili = { fetched: 0, matched: 0, added: 0, error: err.message };
-    }
-    try {
-      results.bilibiliFilms = await syncBilibiliFilms(dataDir, { pages: 1 });
-      console.log(
-        `[catalog-sync] bilibili film: +${results.bilibiliFilms.added} film, ${results.bilibiliFilms.updated} diperbarui`,
-      );
-    } catch (err) {
-      console.warn("[sync] bilibili film:", err.message);
-      results.bilibiliFilms = { added: 0, updated: 0, error: err.message };
-    }
-    try {
-      results.bstation = await writeBstationCatalog(dataDir);
-    } catch (err) {
-      console.warn("[sync] bstation.json:", err.message);
-    }
-
     for (const dir of [dataDir, mobileDir]) {
       try {
         const n = await addCatalogEpisodesToFeed(dir, feedBefore.get(dir));
-        if (n) console.log(`[catalog-sync] feed terbaru +${n} episode Anoboy/Oploverz/Bilibili (${dir})`);
+        if (n) console.log(`[catalog-sync] feed terbaru +${n} episode Anoboy/Oploverz (${dir})`);
       } catch (err) {
         console.warn("[sync] feed terbaru:", err.message);
       }
@@ -1735,9 +1709,7 @@ export async function syncCatalogIncremental(rootDir, opts = {}) {
       (results.animeMoviesMobile?.added || 0) +
       (results.anoboy?.added || 0) +
       (results.anoboyMovies?.added || 0) +
-      (results.oploverz?.added || 0) +
-      (results.bilibili?.added || 0) +
-      (results.bilibiliFilms?.added || 0);
+      (results.oploverz?.added || 0);
     const updated =
       results.movies.updated +
       results.series.updated +
@@ -1750,9 +1722,7 @@ export async function syncCatalogIncremental(rootDir, opts = {}) {
       (results.animeMoviesMobile?.updated || 0) +
       (results.anoboy?.matched || 0) +
       (results.anoboyMovies?.updated || 0) +
-      (results.oploverz?.matched || 0) +
-      (results.bilibili?.matched || 0) +
-      (results.bilibiliFilms?.updated || 0);
+      (results.oploverz?.matched || 0);
     const payload = {
       ok: true,
       skipped: false,

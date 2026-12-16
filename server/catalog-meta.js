@@ -7,6 +7,7 @@ export const ITEM_COLLECTIONS = [
   "horror",
   "marvel",
   "indonesia",
+  // shortcut: Bstation dibatalkan; koleksi dibiarkan kosong karena app TV/HP versi lama masih memanggilnya. Hapus setelah semua app di versi tanpa baris Bstation.
   "bstation",
   "anime",
   "anime-movies",

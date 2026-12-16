@@ -5,7 +5,6 @@ let seriesLatest = [];
 let horror = [];
 let horrorTop = [];
 let marvel = [];
-let bstation = [];
 let anime = [];
 let animeMovies = [];
 let animeLatest = [];
@@ -98,7 +97,6 @@ function listForKey(key) {
     horror,
     horrorTop,
     marvel,
-    bstation,
     anime,
     animeMovies,
     animeLatest,
@@ -122,7 +120,6 @@ const ROW_CONFIG = {
     noMore: true,
   },
   trackMarvel: { collection: "marvel", listKey: "marvel" },
-  trackBstation: { collection: "bstation", listKey: "bstation" },
   trackSeriesLatest: {
     collection: "series-latest",
     listKey: "seriesLatest",
@@ -165,7 +162,6 @@ async function loadHomeCatalog() {
     ...horror,
     ...horrorTop,
     ...marvel,
-    ...bstation,
     ...series,
     ...seriesLatest,
     ...anime,
@@ -234,7 +230,6 @@ function resolveCollection(movie) {
       "horror",
       "marvel",
       "indonesia",
-      "bstation",
       "anime",
       "anime-movies",
       "anime-latest",
@@ -745,7 +740,6 @@ function renderRows() {
   fillTrack("trackHorror", horror);
   fillTrack("trackHorrorTop", horrorTop);
   fillTrack("trackMarvel", marvel);
-  fillTrack("trackBstation", bstation);
   fillTrack("trackSeriesLatest", seriesLatest);
   fillTrack("trackSeries", series);
   fillTrack("trackAnimeLatest", animeLatest);
@@ -1906,8 +1900,8 @@ async function resolveEmbedPath(sourceUrl) {
     const u = new URL(sourceUrl);
     const host = u.hostname;
 
-    // Anoboy/Blogspot + Mega + Bstation: wajib direct (proxy → not found / layar hitam)
-    if (ANIME_DIRECT_EMBED_RE.test(host) || BILIBILI_RE.test(host)) {
+    // Anoboy/Blogspot + Mega: wajib direct (proxy → not found / layar hitam)
+    if (ANIME_DIRECT_EMBED_RE.test(host)) {
       return sourceUrl;
     }
 
@@ -1972,150 +1966,9 @@ async function resolveEmbedPath(sourceUrl) {
   return data.embed || toProxyPath(play);
 }
 
-/**
- * Bstation tidak punya player embed: halaman /id/play|video dirender 1280×800 lalu diperkecil
- * dan dipotong ke kotak videonya. Posisi kotak beda antara layout HP & desktop Bstation;
- * deteksi HP disamakan dengan regex isMobile milik Bstation (UA yang sama dibaca keduanya).
- * Fullscreen aman: UA stylesheet :fullscreen membuang transform.
- */
-const BILIBILI_RE = /(^|\.)bilibili\.tv$/i;
-const BILIBILI_FRAME = { w: 1280, h: 800 };
-const BILIBILI_MOBILE = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-const BILIBILI_CROP = BILIBILI_MOBILE
-  ? { x: 0, y: 64, w: 1280, h: 720 }
-  : { x: 32, y: 88, w: 840, h: 473 };
-let bilibiliResize = null;
-/** { url, loads, restores } selama server Bstation aktif. */
-let bilibiliGuard = null;
-
-function isBilibiliUrl(url) {
-  try {
-    return BILIBILI_RE.test(new URL(url).hostname);
-  } catch {
-    return false;
-  }
-}
-
-/**
- * Tombol "buka aplikasi" di layout HP Bstation (koordinat iframe 1280×800, diukur di Chrome Android).
- * Mengetuknya memindahkan iframe ke Google Play yang menolak di-frame → layar abu-abu, jadi ditutup
- * perisai transparan. Tombol × popup dan area video lain tetap bisa disentuh.
- * shortcut: posisi tetap hasil ukur Des 2026; bila Bstation ganti layout, ukur ulang (tombol ↻ tetap ada).
- */
-const BILIBILI_APP_BUTTONS = [
-  { x: 490, y: 505, w: 300, h: 76 }, // "Izinkan" (popup "Gunakan aplikasi Bstation")
-  { x: 549, y: 732, w: 182, h: 44 }, // "Nonton di Bstation"
-];
-
-function bilibiliShield() {
-  let el = $("#bilibiliShield");
-  if (el) return el;
-  el = document.createElement("div");
-  el.id = "bilibiliShield";
-  el.setAttribute("aria-hidden", "true");
-  Object.assign(el.style, {
-    position: "absolute",
-    inset: "0 auto auto 0",
-    width: `${BILIBILI_FRAME.w}px`,
-    height: `${BILIBILI_FRAME.h}px`,
-    transformOrigin: "0 0",
-    pointerEvents: "none",
-    zIndex: "3",
-  });
-  for (const b of BILIBILI_APP_BUTTONS) {
-    const blocker = document.createElement("div");
-    Object.assign(blocker.style, {
-      position: "absolute",
-      left: `${b.x}px`,
-      top: `${b.y}px`,
-      width: `${b.w}px`,
-      height: `${b.h}px`,
-      pointerEvents: "auto",
-    });
-    el.append(blocker);
-  }
-  $("#playerFrame").after(el);
-  return el;
-}
-
-function fitBilibiliFrame() {
-  const frame = $("#playerFrame");
-  const stage = frame?.parentElement;
-  if (!stage) return;
-  const c = BILIBILI_CROP;
-  const sw = stage.clientWidth;
-  const sh = stage.clientHeight;
-  const k = Math.min(sw / c.w, sh / c.h);
-  const tx = (sw - c.w * k) / 2 - c.x * k;
-  const ty = (sh - c.h * k) / 2 - c.y * k;
-  const transform = `translate(${tx}px, ${ty}px) scale(${k})`;
-  Object.assign(frame.style, {
-    inset: "0 auto auto 0",
-    width: `${BILIBILI_FRAME.w}px`,
-    height: `${BILIBILI_FRAME.h}px`,
-    transformOrigin: "0 0",
-    transform,
-  });
-  if (BILIBILI_MOBILE) bilibiliShield().style.transform = transform;
-}
-
-/**
- * Di HP, popup Bstation "unduh aplikasi" menutupi video; sentuhan di sana memindahkan iframe ke
- * Google Play (menolak di-frame → "This content is blocked"). SPA Bstation tidak memicu `load`
- * lagi, jadi load lintas-origin kedua = iframe sudah pindah → muat ulang halaman videonya.
- */
-function onBilibiliFrameLoad() {
-  const frame = $("#playerFrame");
-  const g = bilibiliGuard;
-  if (!g || !frame) return;
-  if (frame.contentDocument) return; // about:blank (same-origin), bukan halaman Bstation
-  g.loads += 1;
-  if (g.loads === 1 || g.restores >= 3) return;
-  g.restores += 1;
-  g.loads = 0;
-  frame.src = g.url;
-  $("#playerHint").textContent =
-    'Bstation membuka halaman aplikasi, video dimuat ulang. Tutup popup Bstation dengan "Batal".';
-}
-
-/** Pasang/lepas mode potong Bstation sesuai server yang sedang diputar. */
-function applyBilibiliCrop(on, url = "") {
-  const frame = $("#playerFrame");
-  if (!frame) return;
-  bilibiliResize?.disconnect();
-  bilibiliResize = null;
-  frame.removeEventListener("load", onBilibiliFrameLoad);
-  bilibiliGuard = on ? { url, loads: 0, restores: 0 } : null;
-  if (on) frame.addEventListener("load", onBilibiliFrameLoad);
-  // Halaman HP Bstation otomatis membuka bstar://… 0,7 detik setelah dimuat; di Chrome Android tanpa
-  // aplikasinya, iframe berganti halaman error. Sandbox tanpa allow-popups/allow-top-navigation*
-  // memblokir navigasi ke skema aplikasi; script, cookie, dan fullscreen (atribut allow) tetap jalan.
-  if (on) frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-forms allow-presentation allow-orientation-lock");
-  else frame.removeAttribute("sandbox");
-  // Navigasi yang diblokir X-Frame-Options (Google Play) tidak memicu event apa pun di halaman induk,
-  // jadi pemulihan otomatis tidak mungkin → tombol muat ulang manual.
-  $("#playerReloadBtn")?.classList.toggle("hidden", !on);
-  if (!on) {
-    $("#bilibiliShield")?.remove();
-    for (const k of ["inset", "width", "height", "transformOrigin", "transform"]) frame.style[k] = "";
-    return;
-  }
-  fitBilibiliFrame();
-  bilibiliResize = new ResizeObserver(fitBilibiliFrame);
-  bilibiliResize.observe(frame.parentElement);
-}
-
-$("#playerReloadBtn")?.addEventListener("click", () => {
-  const frame = $("#playerFrame");
-  if (!frame || !bilibiliGuard) return;
-  bilibiliGuard.loads = 0;
-  frame.src = bilibiliGuard.url;
-});
-
 function clearEmbed() {
   const frame = $("#playerFrame");
   if (!frame) return;
-  applyBilibiliCrop(false);
   frame.src = "about:blank";
   frame.classList.add("hidden");
 }
@@ -2147,7 +2000,6 @@ async function showEmbed(url) {
     if (reqId !== embedRequestId || currentServerUrl !== url) return;
 
     applyPlayerFramePolicy(embedPath);
-    applyBilibiliCrop(isBilibiliUrl(embedPath), embedPath);
     frame.src = embedPath;
     frame.classList.remove("hidden");
     $("#playerPoster").classList.add("hidden");
@@ -2675,7 +2527,6 @@ function bindNav() {
     "horor",
     "top-horor",
     "marvel",
-    "bstation",
     "series-latest",
     "series",
     "anime",
