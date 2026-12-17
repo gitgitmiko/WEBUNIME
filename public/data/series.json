@@ -180570,8 +180570,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/05/film-cia-2026-lk21-1.jpg",
     "rating": "8.1",
-    "durasi": "21 eps · S.2",
-    "episodes_count": 21,
+    "durasi": "22 eps · S.2",
+    "episodes_count": 22,
     "seasons_count": 2,
     "genre": [
       "Action",
@@ -181292,6 +181292,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 10,
+        "title": "CIA - Season 2 Episode 10 (2026)",
+        "slug": "cia-season-2-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/cia-season-2-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/A5Zp6qZqQeiWPOTetAykfw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/OhXzGKie7mdHqTrOi8La4g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/yVupcfMpiyRMnfQ1NpmLsQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -181299,21 +181329,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/eR3_HpG8sDHQ-xXU25dpkQ",
+        "url": "https://videonode.de/iframe3/p2p/A5Zp6qZqQeiWPOTetAykfw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/DaUpIFg5blcGKlkCjc-QmA",
+        "url": "https://videonode.de/iframe3/cast/OhXzGKie7mdHqTrOi8La4g",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/fUSk58Fs2_HFRrwQh8Bvwg",
+        "url": "https://videonode.de/iframe3/hydrax/yVupcfMpiyRMnfQ1NpmLsQ",
         "default": false
       }
     ],
