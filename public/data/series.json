@@ -11264,8 +11264,8 @@
     "tahun": "2021",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2022/04/film-only-murders-in-the-building-2021-lk21-d21.jpg",
     "rating": "8.1",
-    "durasi": "53 eps · S.6",
-    "episodes_count": 53,
+    "durasi": "54 eps · S.6",
+    "episodes_count": 54,
     "seasons_count": 6,
     "genre": [
       "Drama",
@@ -12712,6 +12712,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 6,
+        "episode": 4,
+        "title": "Only Murders in the Building - Season 6 Episode 4 (2021)",
+        "slug": "only-murders-building-season-6-episode-4-2021",
+        "source": "https://tv1.nontondrama.vip/only-murders-building-season-6-episode-4-2021",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/U8K7nA_YJdMDwC3Kae3zCg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/NgRKlKf8PK6ZNIJ2xbBk6w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Zi7nHus74EvWIQPGQ-3ZLQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -12719,21 +12749,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/RJCmh4K3RJkCIxdYBzEu6g",
+        "url": "https://videonode.de/iframe3/p2p/U8K7nA_YJdMDwC3Kae3zCg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/nHpjyO2PkDkkwKTjhuMNrw",
+        "url": "https://videonode.de/iframe3/cast/NgRKlKf8PK6ZNIJ2xbBk6w",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/SkJOa60gkVhd2YGPq1gFqw",
+        "url": "https://videonode.de/iframe3/hydrax/Zi7nHus74EvWIQPGQ-3ZLQ",
         "default": false
       }
     ],
