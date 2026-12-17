@@ -1,6 +1,142 @@
 [
   {
     "type": "series",
+    "nama": "Dog Park",
+    "judul": "Dog Park (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-dog-park-2026-lk21.jpg",
+    "rating": "6.2",
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "sinopsis": "Di tengah krisis paruh baya, Roland bertemu dengan Samantha, seorang yang selalu optimis, beserta kelompok pecinta kehidupan yang sering berkumpul di taman anjing. Saat Roland terus kembali ke taman itu—meski dengan enggan—ia menyadari bahwa mungkin ia membutuhkan sebuah komunitas untuk menjadi bagian darinya.\n\nSutradara: Leon Ford, Amanda Higgs\n\nBintang Film: Celia Pacquola, Leon Ford, Grace Chow, Elizabeth Alexander, Ras-Samuel Welda'abzgi\n\nNegara: Australia\n\nVotes: 353",
+    "slug": "dog-park-2026",
+    "source": "https://tv1.nontondrama.vip/dog-park-2026",
+    "list_source": "https://tv13.lk21official.cc/dog-park-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Dog Park - Season 1 Episode 1 (2026)",
+        "slug": "dog-park-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/dog-park-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/XoVaTswc0SyJveB63iv1EQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/s8vhLJm7llt2jWqUsiS47Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/4BLXILaYT6F8dXNizrYxoA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Dog Park - Season 1 Episode 2 (2026)",
+        "slug": "dog-park-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/dog-park-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/vvnje5TcasLVXxWKvLySmw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/cE1Qi_pf9AEzwxs6tXsvnA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/2GsfgYOUdwTQcjtOhoTQfQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Dog Park - Season 1 Episode 3 (2026)",
+        "slug": "dog-park-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/dog-park-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/KfBA3dTp6GQftNWNyjPuYg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/h2gwFwYZOL_zAZXnJEkelg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Jj56iUmxgwDBhs_m9YtzsQ",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/KfBA3dTp6GQftNWNyjPuYg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/h2gwFwYZOL_zAZXnJEkelg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/Jj56iUmxgwDBhs_m9YtzsQ",
+        "default": false
+      }
+    ],
+    "id": 813,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Wentworth: Halfway Home",
     "judul": "Wentworth: Halfway Home (2026)",
     "tahun": "2026",
