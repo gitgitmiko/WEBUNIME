@@ -1,6 +1,49 @@
 [
   {
+    "nama": "Avengers: Doomsday",
+    "judul": "Avengers: Doomsday (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-avengers-doomsday-2026-lk21.jpg",
+    "rating": "7.2",
+    "quality": "CAM",
+    "durasi": "2j 29m",
+    "genre": [
+      "Sci-fi",
+      "Action",
+      "Adventure"
+    ],
+    "sinopsis": "Para pahlawan tercinta dari tiga alam semesta yang berbeda kini berada di jalur tabrakan yang mematikan dan harus menghadapi ancaman eksistensial yang belum pernah mereka alami sebelumnya.\n\nBudget: $400,000,000\n\nSubtitle: workkeerr\n\nSutradara: Joe Russo, Anthony Russo\n\nBintang Film: Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd\n\nNegara: United States\n\nVotes: 18.000\n\nRelease: 16 Dec 2026\n\nUpdated: 17 Dec 2026 03:00:02",
+    "slug": "avengers-doomsday-2026",
+    "source": "https://tv13.lk21official.cc/avengers-doomsday-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/22Vl22ru9GkBpH6x-O-ygw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/8NCjX46aQsPz7jXoP3aY5g",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/6L-ABy7MDgV2UMp7jSXMJg",
+        "default": false
+      }
+    ],
     "id": 1,
+    "is_new": true,
+    "catalog": "marvel"
+  },
+  {
+    "id": 2,
     "nama": "Spider-Man: Brand New Day",
     "judul": "Spider-Man: Brand New Day (2026)",
     "tahun": "2026",
@@ -41,7 +84,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 2,
+    "id": 3,
     "nama": "The Fantastic Four: First Steps",
     "judul": "The Fantastic Four: First Steps (2025)",
     "tahun": "2025",
@@ -90,7 +133,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 3,
+    "id": 4,
     "nama": "Deadpool & Wolverine",
     "judul": "Deadpool & Wolverine (2024)",
     "tahun": "2024",
@@ -139,7 +182,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 4,
+    "id": 5,
     "nama": "Lego Marvel Avengers: Mission Demolition",
     "judul": "Lego Marvel Avengers: Mission Demolition (2024)",
     "tahun": "2024",
@@ -188,7 +231,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 5,
+    "id": 6,
     "nama": "Ant-Man and the Wasp: Quantumania",
     "judul": "Ant-Man and the Wasp: Quantumania (2023)",
     "tahun": "2023",
@@ -237,7 +280,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 6,
+    "id": 7,
     "nama": "Guardians of the Galaxy Vol. 3",
     "judul": "Guardians of the Galaxy Vol. 3 (2023)",
     "tahun": "2023",
@@ -286,7 +329,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 7,
+    "id": 8,
     "nama": "Lego Marvel Avengers: Code Red",
     "judul": "Lego Marvel Avengers: Code Red (2023)",
     "tahun": "2023",
@@ -335,7 +378,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 8,
+    "id": 9,
     "nama": "Spider-Man: Across the Spider-Verse",
     "judul": "Spider-Man: Across the Spider-Verse (2023)",
     "tahun": "2023",
@@ -387,7 +430,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 9,
+    "id": 10,
     "nama": "The Marvels",
     "judul": "The Marvels (2023)",
     "tahun": "2023",
@@ -436,7 +479,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 10,
+    "id": 11,
     "nama": "Black Panther: Wakanda Forever",
     "judul": "Black Panther: Wakanda Forever (2022)",
     "tahun": "2022",
@@ -485,7 +528,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 11,
+    "id": 12,
     "nama": "Doctor Strange in the Multiverse of Madness",
     "judul": "Doctor Strange in the Multiverse of Madness (2022)",
     "tahun": "2022",
@@ -534,7 +577,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 12,
+    "id": 13,
     "nama": "LEGO Marvel Avengers: Time Twisted",
     "judul": "LEGO Marvel Avengers: Time Twisted (2022)",
     "tahun": "2022",
@@ -583,7 +626,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 13,
+    "id": 14,
     "nama": "The Guardians of the Galaxy Holiday Special",
     "judul": "The Guardians of the Galaxy Holiday Special (2022)",
     "tahun": "2022",
@@ -632,7 +675,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 14,
+    "id": 15,
     "nama": "Thor: Love and Thunder",
     "judul": "Thor: Love and Thunder (2022)",
     "tahun": "2022",
@@ -681,7 +724,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 15,
+    "id": 16,
     "nama": "Black Widow",
     "judul": "Black Widow (2021)",
     "tahun": "2021",
@@ -730,7 +773,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 16,
+    "id": 17,
     "nama": "Eternals",
     "judul": "Eternals (2021)",
     "tahun": "2021",
@@ -779,7 +822,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 17,
+    "id": 18,
     "nama": "Shang-Chi and the Legend of the Ten Rings",
     "judul": "Shang-Chi and the Legend of the Ten Rings (2021)",
     "tahun": "2021",
@@ -828,7 +871,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 18,
+    "id": 19,
     "nama": "Spider-Man: No Way Home",
     "judul": "Spider-Man: No Way Home (2021)",
     "tahun": "2021",
@@ -915,11 +958,11 @@
         "default": false
       }
     ],
-    "id": 19,
+    "id": 20,
     "catalog": "marvel"
   },
   {
-    "id": 20,
+    "id": 21,
     "nama": "Captain Marvel",
     "judul": "Captain Marvel (2019)",
     "tahun": "2019",
@@ -968,7 +1011,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 21,
+    "id": 22,
     "nama": "Spider-Man: Far from Home",
     "judul": "Spider-Man: Far from Home (2019)",
     "tahun": "2019",
@@ -1017,7 +1060,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 22,
+    "id": 23,
     "nama": "Ant-Man and the Wasp",
     "judul": "Ant-Man and the Wasp (2018)",
     "tahun": "2018",
@@ -1059,7 +1102,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 23,
+    "id": 24,
     "nama": "Avengers: Infinity War",
     "judul": "Avengers: Infinity War (2018)",
     "tahun": "2018",
@@ -1108,7 +1151,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 24,
+    "id": 25,
     "nama": "Black Panther",
     "judul": "Black Panther (2018)",
     "tahun": "2018",
@@ -1157,7 +1200,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 25,
+    "id": 26,
     "nama": "Deadpool 2 (Super Duper Cut)",
     "judul": "Deadpool 2 (Super Duper Cut) (2018)",
     "tahun": "2018",
@@ -1207,7 +1250,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 26,
+    "id": 27,
     "nama": "LEGO Marvel Super Heroes: Black Panther - Trouble in Wakanda",
     "judul": "LEGO Marvel Super Heroes: Black Panther - Trouble in Wakanda (2018)",
     "tahun": "2018",
@@ -1251,7 +1294,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 27,
+    "id": 28,
     "nama": "Marvel Rising: Secret Warriors",
     "judul": "Marvel Rising: Secret Warriors (2018)",
     "tahun": "2018",
@@ -1302,7 +1345,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 28,
+    "id": 29,
     "nama": "Spider-Man: Into the Spider-Verse",
     "judul": "Spider-Man: Into the Spider-Verse (2018)",
     "tahun": "2018",
@@ -1351,7 +1394,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 29,
+    "id": 30,
     "nama": "Guardians of the Galaxy Vol. 2",
     "judul": "Guardians of the Galaxy Vol. 2 (2017)",
     "tahun": "2017",
@@ -1393,7 +1436,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 30,
+    "id": 31,
     "nama": "Logan",
     "judul": "Logan (2017)",
     "tahun": "2017",
@@ -1442,7 +1485,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 31,
+    "id": 32,
     "nama": "Logan Lucky",
     "judul": "Logan Lucky (2017)",
     "tahun": "2017",
@@ -1484,7 +1527,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 32,
+    "id": 33,
     "nama": "Spider-Man: Homecoming",
     "judul": "Spider-Man: Homecoming (2017)",
     "tahun": "2017",
@@ -1526,7 +1569,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 33,
+    "id": 34,
     "nama": "Thor: Ragnarok",
     "judul": "Thor: Ragnarok (2017)",
     "tahun": "2017",
@@ -1569,7 +1612,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 34,
+    "id": 35,
     "nama": "Captain America: Civil War",
     "judul": "Captain America: Civil War (2016)",
     "tahun": "2016",
@@ -1617,7 +1660,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 35,
+    "id": 36,
     "nama": "Deadpool",
     "judul": "Deadpool (2016)",
     "tahun": "2016",
@@ -1660,7 +1703,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 36,
+    "id": 37,
     "nama": "Doctor Strange",
     "judul": "Doctor Strange (2016)",
     "tahun": "2016",
@@ -1709,7 +1752,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 37,
+    "id": 38,
     "nama": "X-Men: Apocalypse",
     "judul": "X-Men: Apocalypse (2016)",
     "tahun": "2016",
@@ -1758,7 +1801,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 38,
+    "id": 39,
     "nama": "Ant-Man",
     "judul": "Ant-Man (2015)",
     "tahun": "2015",
@@ -1807,7 +1850,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 39,
+    "id": 40,
     "nama": "Avengers: Age of Ultron",
     "judul": "Avengers: Age of Ultron (2015)",
     "tahun": "2015",
@@ -1856,7 +1899,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 40,
+    "id": 41,
     "nama": "Fantastic Four",
     "judul": "Fantastic Four (2015)",
     "tahun": "2015",
@@ -1905,7 +1948,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 41,
+    "id": 42,
     "nama": "Avengers Confidential: Black Widow & Punisher",
     "judul": "Avengers Confidential: Black Widow & Punisher (2014)",
     "tahun": "2014",
@@ -1954,7 +1997,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 42,
+    "id": 43,
     "nama": "Black Panther (Schwarzer Panther)",
     "judul": "Black Panther (Schwarzer Panther) (2014)",
     "tahun": "2014",
@@ -2002,7 +2045,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 43,
+    "id": 44,
     "nama": "Captain America: The Winter Soldier",
     "judul": "Captain America: The Winter Soldier (2014)",
     "tahun": "2014",
@@ -2051,7 +2094,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 44,
+    "id": 45,
     "nama": "Guardians of the Galaxy",
     "judul": "Guardians of the Galaxy (2014)",
     "tahun": "2014",
@@ -2100,7 +2143,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 45,
+    "id": 46,
     "nama": "Iron Man and Captain America: Heroes United",
     "judul": "Iron Man and Captain America: Heroes United (2014)",
     "tahun": "2014",
@@ -2149,7 +2192,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 46,
+    "id": 47,
     "nama": "Marvel One-Shot: All Hail the King",
     "judul": "Marvel One-Shot: All Hail the King (2014)",
     "tahun": "2014",
@@ -2184,7 +2227,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 47,
+    "id": 48,
     "nama": "Marvel Studios: Assembling a Universe",
     "judul": "Marvel Studios: Assembling a Universe (2014)",
     "tahun": "2014",
@@ -2231,7 +2274,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 48,
+    "id": 49,
     "nama": "The Amazing Spider-Man 2",
     "judul": "The Amazing Spider-Man 2 (2014)",
     "tahun": "2014",
@@ -2280,7 +2323,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 49,
+    "id": 50,
     "nama": "The Taking of Deborah Logan (The Taking)",
     "judul": "The Taking of Deborah Logan (The Taking) (2014)",
     "tahun": "2014",
@@ -2322,7 +2365,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 50,
+    "id": 51,
     "nama": "X-Men: Days of Future Past",
     "judul": "X-Men: Days of Future Past (2014)",
     "tahun": "2014",
@@ -2371,7 +2414,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 51,
+    "id": 52,
     "nama": "Iron Man & Hulk: Heroes United",
     "judul": "Iron Man & Hulk: Heroes United (2013)",
     "tahun": "2013",
@@ -2420,7 +2463,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 52,
+    "id": 53,
     "nama": "Iron Man 3",
     "judul": "Iron Man 3 (2013)",
     "tahun": "2013",
@@ -2469,7 +2512,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 53,
+    "id": 54,
     "nama": "Iron Man: Rise of Technovore",
     "judul": "Iron Man: Rise of Technovore (2013)",
     "tahun": "2013",
@@ -2518,7 +2561,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 54,
+    "id": 55,
     "nama": "Marvel One-Shot: Agent Carter",
     "judul": "Marvel One-Shot: Agent Carter (2013)",
     "tahun": "2013",
@@ -2553,7 +2596,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 55,
+    "id": 56,
     "nama": "The Wolverine",
     "judul": "The Wolverine (2013)",
     "tahun": "2013",
@@ -2602,7 +2645,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 56,
+    "id": 57,
     "nama": "Thor: The Dark World",
     "judul": "Thor: The Dark World (2013)",
     "tahun": "2013",
@@ -2651,7 +2694,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 57,
+    "id": 58,
     "nama": "Marvel One-Shot: Item 47",
     "judul": "Marvel One-Shot: Item 47 (2012)",
     "tahun": "2012",
@@ -2686,7 +2729,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 58,
+    "id": 59,
     "nama": "The Amazing Spider-Man",
     "judul": "The Amazing Spider-Man (2012)",
     "tahun": "2012",
@@ -2735,7 +2778,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 59,
+    "id": 60,
     "nama": "The Avengers",
     "judul": "The Avengers (2012)",
     "tahun": "2012",
@@ -2776,7 +2819,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 60,
+    "id": 61,
     "nama": "Captain America: The First Avenger",
     "judul": "Captain America: The First Avenger (2011)",
     "tahun": "2011",
@@ -2825,7 +2868,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 61,
+    "id": 62,
     "nama": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer",
     "judul": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer (2011)",
     "tahun": "2011",
@@ -2860,7 +2903,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 62,
+    "id": 63,
     "nama": "Thor",
     "judul": "Thor (2011)",
     "tahun": "2011",
@@ -2908,7 +2951,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 63,
+    "id": 64,
     "nama": "Thor: Tales of Asgard",
     "judul": "Thor: Tales of Asgard (2011)",
     "tahun": "2011",
@@ -2957,7 +3000,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 64,
+    "id": 65,
     "nama": "X-Men: First Class (X: First Class)",
     "judul": "X-Men: First Class (X: First Class) (2011)",
     "tahun": "2011",
@@ -3006,7 +3049,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 65,
+    "id": 66,
     "nama": "Iron Man 2",
     "judul": "Iron Man 2 (2010)",
     "tahun": "2010",
@@ -3054,7 +3097,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 66,
+    "id": 67,
     "nama": "What If...",
     "judul": "What If... (2010)",
     "tahun": "2010",
@@ -3103,7 +3146,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 67,
+    "id": 68,
     "nama": "X-Men Origins: Wolverine",
     "judul": "X-Men Origins: Wolverine (2009)",
     "tahun": "2009",
@@ -3145,7 +3188,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 68,
+    "id": 69,
     "nama": "Iron Man",
     "judul": "Iron Man (2008)",
     "tahun": "2008",
@@ -3194,7 +3237,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 69,
+    "id": 70,
     "nama": "The Incredible Hulk",
     "judul": "The Incredible Hulk (2008)",
     "tahun": "2008",
@@ -3243,7 +3286,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 70,
+    "id": 71,
     "nama": "Doctor Strange",
     "judul": "Doctor Strange (2007)",
     "tahun": "2007",
@@ -3292,7 +3335,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 71,
+    "id": 72,
     "nama": "Fantastic 4: Rise of the Silver Surfer (4: Rise of the Silver Surfer)",
     "judul": "Fantastic 4: Rise of the Silver Surfer (4: Rise of the Silver Surfer) (2007)",
     "tahun": "2007",
@@ -3341,7 +3384,7 @@
     "catalog": "marvel"
   },
   {
-    "id": 72,
+    "id": 73,
     "nama": "Spider-Man 3",
     "judul": "Spider-Man 3 (2007)",
     "tahun": "2007",
