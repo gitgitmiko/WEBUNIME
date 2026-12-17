@@ -38788,24 +38788,120 @@
         "released_at": "2026-12-17T13:29:05.551Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx5-JDITw5Q0C85BPrpxvKK4Ia55V6RMMBgtfwUaS-UI8QBGpPUFlTiFQQsBd8LdMfmKCrscUAUQqUJ7hM1Dv-nZI3HUSD691m0qYMP7ITmV5ZDoCdfeyPTgysvw4v6K6c9Alrs",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx9ntxpuhgTDbehcUpOu7gXy49t0BLcqjPPZG3zdrxyQa0XbjCEjWivZbrSMzI8Ubwvdq6kYNXsfOMi-qi1R39rW8L9jocnNXELibvRd3gZmTXWdcRDYaK23ThM_oIA1SfkB88",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/Gc6Vv10u2T3e",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/dX53sHcpUCp1",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/JQ272EVY0Bsy",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/Sw38kBC1585o",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/embed/3KOyJOPBHz",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dx5-JDITw5Q0C85BPrpxvKK4Ia55V6RMMBgtfwUaS-UI8QBGpPUFlTiFQQsBd8LdMfmKCrscUAUQqUJ7hM1Dv-nZI3HUSD691m0qYMP7ITmV5ZDoCdfeyPTgysvw4v6K6c9Alrs",
+        "default": true,
+        "source": "anoboy"
+      },
+      {
+        "no": 2,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dx9ntxpuhgTDbehcUpOu7gXy49t0BLcqjPPZG3zdrxyQa0XbjCEjWivZbrSMzI8Ubwvdq6kYNXsfOMi-qi1R39rW8L9jocnNXELibvRd3gZmTXWdcRDYaK23ThM_oIA1SfkB88",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/Gc6Vv10u2T3e",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/dX53sHcpUCp1",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/JQ272EVY0Bsy",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/Sw38kBC1585o",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
         "url": "https://filedon.co/embed/3KOyJOPBHz",
-        "default": true,
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 7
       }
     ],
     "id": 83,
