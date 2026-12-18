@@ -70,5 +70,8 @@ if [ "$published" -eq 1 ]; then
   log "push notifikasi konten baru"
   run node scripts/notify-new-content.js || log "push notifikasi gagal"
 fi
+# Simpan poster judul baru di server sebelum situs sumber sempat menghapusnya.
+log "cache poster"
+run node scripts/cache-posters.js || log "cache poster gagal"
 log "selesai (fail=$fail)"
 exit "$fail"

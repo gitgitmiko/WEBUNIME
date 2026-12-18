@@ -84,3 +84,8 @@ export function itemMeta(item) {
     rating: item.rating != null ? String(item.rating).slice(0, 64) : null,
   };
 }
+
+/** URL gambar di dokumen jadwal (allowlist cache gambar). */
+export function scheduleImageUrls(schedule) {
+  return (schedule?.days || []).flatMap((day) => (day.items || []).map((it) => it.thumbnail));
+}

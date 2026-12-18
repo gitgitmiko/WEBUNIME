@@ -392,7 +392,7 @@ function createLibraryPoster(entry, index = 0, options = {}) {
       : posterYearHtml(movie || {});
   btn.innerHTML = `
     ${ep}
-    <img src="${entry.thumbnail || ""}" alt="${title}" loading="lazy" width="200" height="300" />
+    <img src="${imgSrc(entry.thumbnail)}" alt="${title}" loading="lazy" width="200" height="300" />
     ${posterBadgesHtml(movie || { rating: null, quality: null })}
     ${posterDurationHtml(movie || {})}
     <div class="poster-foot">
@@ -649,7 +649,7 @@ function createPoster(movie, index = 0) {
   btn.className = "poster";
   btn.style.animationDelay = `${Math.min(index * 40, 400)}ms`;
   btn.setAttribute("aria-label", `Detail ${movie.nama}`);
-  const thumb = isUsableThumbnail(movie.thumbnail) ? movie.thumbnail : "";
+  const thumb = isUsableThumbnail(movie.thumbnail) ? imgSrc(movie.thumbnail) : "";
   btn.innerHTML = `
     <img src="${thumb}" alt="${movie.judul || movie.nama}" loading="lazy" width="200" height="300" />
     ${posterBadgesHtml(movie)}
@@ -688,7 +688,7 @@ function createLatestEpisodePoster(item, index = 0) {
     is_new: item.is_new ?? show?.is_new,
   };
   btn.innerHTML = `
-    <img src="${item.thumbnail}" alt="${item.nama}" loading="lazy" width="200" height="300" />
+    <img src="${imgSrc(item.thumbnail)}" alt="${item.nama}" loading="lazy" width="200" height="300" />
     <span class="poster-ep">${epLabel}</span>
     ${posterBadgesHtml(metaSource)}
     ${posterDurationHtml(metaSource)}
@@ -1080,6 +1080,26 @@ const artInfoCache = new Map();
 const artProbePending = new Map();
 let heroRenderToken = 0;
 
+/** Gambar katalog lewat cache server (situs sumber sering hapus/pindah gambar). */
+function imgSrc(url) {
+  const raw = String(url || "");
+  // TMDB stabil & backdrop-nya besar; hdArtUrl juga mengubah URL-nya → tidak di-cache.
+  if (!/^https?:\/\//i.test(raw) || /image\.tmdb\.org/i.test(raw)) return raw;
+  return `/img/p?u=${encodeURIComponent(raw)}`;
+}
+
+/* Cache gagal (belum ada / sumber mati sementara) → coba URL asli sekali. */
+document.addEventListener(
+  "error",
+  (e) => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement)) return;
+    const m = img.getAttribute("src")?.match(/^\/img\/p\?u=([^&]+)/);
+    if (m) img.src = decodeURIComponent(m[1]);
+  },
+  true
+);
+
 function cssUrl(url) {
   return url ? `url("${String(url).replace(/"/g, "%22")}")` : "";
 }
@@ -1115,8 +1135,8 @@ function isWideArt(info) {
 }
 
 function heroArtFor(movie) {
-  const poster = movie?.thumbnail || movie?.thumbnail_landscape || "";
-  const landscape = movie?.thumbnail_landscape ? hdArtUrl(movie.thumbnail_landscape) : "";
+  const poster = imgSrc(movie?.thumbnail || movie?.thumbnail_landscape || "");
+  const landscape = movie?.thumbnail_landscape ? imgSrc(hdArtUrl(movie.thumbnail_landscape)) : "";
   return { poster, landscape };
 }
 
@@ -2338,7 +2358,7 @@ async function openPlayer(movie) {
   closeModal();
   const player = $("#player");
   $("#playerTitle").textContent = `${movie.nama}${playerEpisodeSuffix(activeEpisode, movie)}`;
-  $("#playerPoster").style.backgroundImage = cssUrl(movie.thumbnail);
+  $("#playerPoster").style.backgroundImage = cssUrl(imgSrc(movie.thumbnail));
   $("#playerPoster").classList.remove("hidden");
   $(".player-overlay", player).classList.remove("hidden");
   $("#playerProgress").classList.remove("hidden");

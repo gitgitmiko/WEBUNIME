@@ -5,6 +5,7 @@ import {
   isDocName,
   isItemCollection,
   rewriteItemPosters,
+  scheduleImageUrls,
 } from "./catalog-meta.js";
 
 function payloadJson(value) {
@@ -415,4 +416,16 @@ export async function getDoc(name) {
   if (!rows[0]) return null;
   const p = rows[0].payload;
   return typeof p === "string" ? JSON.parse(p) : p;
+}
+
+/** Semua URL gambar katalog yang disajikan API (allowlist cache gambar). */
+export async function listImageUrls() {
+  const [rows] = await getPool().query(
+    `SELECT thumbnail, JSON_UNQUOTE(JSON_EXTRACT(payload, '$.thumbnail_landscape')) AS landscape
+       FROM catalog_items`
+  );
+  return [
+    ...rows.flatMap((r) => [r.thumbnail, r.landscape]),
+    ...scheduleImageUrls(await getDoc("anime-schedule")),
+  ];
 }

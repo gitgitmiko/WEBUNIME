@@ -1,7 +1,13 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { isDocName, isItemCollection, rewriteItemPosters } from "./catalog-meta.js";
+import {
+  ITEM_COLLECTIONS,
+  isDocName,
+  isItemCollection,
+  rewriteItemPosters,
+  scheduleImageUrls,
+} from "./catalog-meta.js";
 import { toCard } from "./catalog.js";
 
 const dataDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../public/data");
@@ -185,4 +191,16 @@ export async function getItem(collection, slug) {
 export async function getDoc(name) {
   if (!isDocName(name)) return null;
   return loadJson(name);
+}
+
+/** Semua URL gambar katalog yang disajikan API (allowlist cache gambar). */
+export async function listImageUrls() {
+  const urls = [];
+  for (const collection of ITEM_COLLECTIONS) {
+    for (const item of (await collectionItems(collection)) || []) {
+      const row = rewriteItemPosters(item);
+      urls.push(row.thumbnail, row.thumbnail_landscape);
+    }
+  }
+  return [...urls, ...scheduleImageUrls(await loadJson("anime-schedule"))];
 }

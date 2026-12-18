@@ -11,6 +11,7 @@ import {
 } from "./catalog-admin.js";
 import { createCatalogReadRouter } from "./catalog-api.js";
 import { catalogBackend } from "./catalog-source.js";
+import { createImageCacheRouter } from "./image-cache.js";
 import { createUserLibraryRouter } from "./user-library-api.js";
 import { ensureUserLibrarySchema } from "./user-library.js";
 import { createWatchPartyRouter, initWatchParty } from "./watch-party.js";
@@ -29,6 +30,8 @@ app.set("trust proxy", 1);
 
 app.use(securityHeadersMiddleware);
 app.use(cookieParser());
+// Poster katalog: publik & sebelum login guard (tidak ikut kuota anti-abuse).
+app.use(createImageCacheRouter());
 
 // Auth JSON kecil
 app.use("/api/auth", express.json({ limit: "32kb" }), createAuthRouter());
