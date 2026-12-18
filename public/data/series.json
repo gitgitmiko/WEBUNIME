@@ -1,13 +1,89 @@
 [
   {
     "type": "series",
+    "nama": "The Perfect Match",
+    "judul": "The Perfect Match (2017)",
+    "tahun": "2017",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-perfect-match-2017-lk21.jpg",
+    "rating": "6.7",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "sinopsis": "Apa yang diketahui para netizen? Ting En adalah seorang koki ternama yang restoran fine-dining-nya menjadi tujuan para pecinta kuliner dari seluruh dunia. Ketika Ting En secara tak sengaja menemukan komentar di internet dari orang-orang yang tidak mampu makan di restorannya yang mahal, hal itu membuatnya tercengang. Para netizen mengklaim bahwa kreasi kuliner yang dibuat oleh Fen Qing di pasar malam sama memuaskannya dengan hidangan Ting En yang layak mendapat bintang Michelin. Bertekad untuk membantah klaim yang tidak masuk akal tersebut, Ting En pergi ke pasar malam untuk mencari Fen Qing dan menunjukkan kepadanya apa itu bakat kuliner yang sesungguhnya. Masakan siapa yang akan menjadi yang terbaik?\n\nSutradara: Andy Luo\n\nBintang Film: Ivy Shao, Wu Kang-ren, Lilu Suan Wang, Lawrence Liu, Nylon Chen\n\nNegara: Taiwan, United States\n\nVotes: 9",
+    "slug": "perfect-match-2017",
+    "source": "https://tv1.nontondrama.vip/perfect-match-2017",
+    "list_source": "https://tv13.lk21official.cc/perfect-match-2017",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "The Perfect Match - Season 1 Episode 1 (2017)",
+        "slug": "perfect-match-season-1-episode-1-2017",
+        "source": "https://tv1.nontondrama.vip/perfect-match-season-1-episode-1-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/aVdwPejgJDy35y6dfCYSAQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/YLLNgtNJOL1ScLkeIeP7Xw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/UGacYfKwtqmYgkCwB0Q5Lg",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/aVdwPejgJDy35y6dfCYSAQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/YLLNgtNJOL1ScLkeIeP7Xw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/UGacYfKwtqmYgkCwB0Q5Lg",
+        "default": false
+      }
+    ],
+    "id": 819,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "I Do, I Do",
     "judul": "I Do, I Do (2012)",
     "tahun": "2012",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-i-do-i-do-2012-lk21.jpg",
     "rating": "6.6",
-    "durasi": "15 eps · S.1",
-    "episodes_count": 15,
+    "durasi": "16 eps · S.1",
+    "episodes_count": 16,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -467,6 +543,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 16,
+        "title": "I Do, I Do - Season 1 Episode 16 (2012)",
+        "slug": "i-do-i-do-season-1-episode-16-2012",
+        "source": "https://tv1.nontondrama.vip/i-do-i-do-season-1-episode-16-2012",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/hJagcIm40SKKPnUnTpNpqw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/AapubYCurJ56pvGAEQjwqg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/mc5WpNc9r_b03aZ6VDLSsA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -474,21 +580,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/TPcrb03qzXRGKeFp1DYq-g",
+        "url": "https://videonode.de/iframe3/p2p/hJagcIm40SKKPnUnTpNpqw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/SUAExNs_ZLoQX4-EXa3vhA",
+        "url": "https://videonode.de/iframe3/cast/AapubYCurJ56pvGAEQjwqg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/x9JnydCriXH3mW53Ssv8QQ",
+        "url": "https://videonode.de/iframe3/hydrax/mc5WpNc9r_b03aZ6VDLSsA",
         "default": false
       }
     ],
@@ -295742,8 +295848,8 @@
     "tahun": "2000",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2025/10/film-csi-crime-scene-investigation-2000-lk21.jpg",
     "rating": "7.7",
-    "durasi": "329 eps · S.15",
-    "episodes_count": 329,
+    "durasi": "331 eps · S.15",
+    "episodes_count": 331,
     "seasons_count": 3,
     "genre": [
       "Crime",
@@ -305610,6 +305716,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 15,
+        "episode": 15,
+        "title": "CSI: Crime Scene Investigation - Season 15 Episode 15 (2000)",
+        "slug": "csi-crime-scene-investigation-season-15-episode-15-2000",
+        "source": "https://tv1.nontondrama.vip/csi-crime-scene-investigation-season-15-episode-15-2000",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/nSMwWVIX_3aJhvGjDcYaBg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/VymppqQzE6bdHKzHBDPdfg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/3USz48hUCTVKZBkJ2COrrQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 15,
+        "episode": 16,
+        "title": "CSI: Crime Scene Investigation - Season 15 Episode 16 (2000)",
+        "slug": "csi-crime-scene-investigation-season-15-episode-16-2000",
+        "source": "https://tv1.nontondrama.vip/csi-crime-scene-investigation-season-15-episode-16-2000",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/KK6e2E2m_QsRUXoXGBDTCA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/lSuFEAhdbSnnH3uPoz3vwA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/I3asVqNrXGOpKSqjX1GI6Q",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -305617,21 +305783,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/XSyycjr7iDln17lAnC5T_g",
+        "url": "https://videonode.de/iframe3/p2p/KK6e2E2m_QsRUXoXGBDTCA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/e1jmg1qjWUo8-7fLfJkWFQ",
+        "url": "https://videonode.de/iframe3/cast/lSuFEAhdbSnnH3uPoz3vwA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/ilhtNrt-32jwBatGauRJ8g",
+        "url": "https://videonode.de/iframe3/hydrax/I3asVqNrXGOpKSqjX1GI6Q",
         "default": false
       }
     ],

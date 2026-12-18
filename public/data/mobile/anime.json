@@ -8300,8 +8300,8 @@
     "thumbnail": "https://samehadaku.ba/wp-content/uploads/2026/10/image-8-1-300x169.jpg",
     "rating": "7.5",
     "votes": null,
-    "durasi": "11 eps",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Drama",
@@ -9071,68 +9071,66 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Tokyo Revengers S4 Episode 12",
+        "slug": "tokyo-revengers-s4-episode-12",
+        "source": "https://oploverz.xin/series/tokyo-revengers-s4-santen-sensou-hen/episode/12",
+        "date": "",
+        "released_at": "2026-12-18T19:12:40.027Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/doz5K3GHrp",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/ZAw8VAyPpU",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/emJy2H6HTv",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://sametv.online/embed/50bd9cce2f3467251c3172adae0a76c1",
-        "default": true,
-        "post": "55913",
-        "nume": "1"
-      },
-      {
-        "no": 2,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwb61U9lC7WGjdKpf6ipPF0hb78FdBdn8o3cI3g7jGaitRVyJEQ44F9vUOSSZ3cSpdqavgzCpASKjYhZNf01cFICv8IAykrw5j48XgAyCyS2JcEtp23E_cwvunfImcSUQPbW2s&origin=sameguru2.blogspot.com",
-        "default": false,
-        "post": "55913",
-        "nume": "3"
-      },
-      {
-        "no": 3,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/LhY2ABiT#yB7gfO7uqIuc-WNustSIdmFBtyLUW-S4CrVYvmyeUgg",
-        "default": false,
-        "post": "55913",
-        "nume": "5"
-      },
-      {
-        "no": 4,
-        "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/WlxQTI6I#LLZWZXzIC4biU8NLQeLLPVxaiThO_nYpw5cdGIVNLRA",
-        "default": false,
-        "post": "55913",
-        "nume": "7"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/zWIG9A6L7i",
-        "default": false,
+        "url": "https://filedon.co/embed/doz5K3GHrp",
+        "default": true,
         "source": "oploverz",
-        "no": 5
+        "no": 1
       },
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/SIvzJUcaOV",
+        "url": "https://filedon.co/embed/ZAw8VAyPpU",
         "default": false,
         "source": "oploverz",
-        "no": 6
+        "no": 2
       },
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/4SMfl3D7jl",
+        "url": "https://filedon.co/embed/emJy2H6HTv",
         "default": false,
         "source": "oploverz",
-        "no": 7
+        "no": 3
       }
     ],
     "id": 35,
