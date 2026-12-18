@@ -6,8 +6,8 @@
     "tahun": "2022",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2022/09/film-the-empress-2022-lk21-d21.jpg",
     "rating": "8.6",
-    "durasi": "17 eps · S.3",
-    "episodes_count": 17,
+    "durasi": "18 eps · S.3",
+    "episodes_count": 18,
     "seasons_count": 3,
     "genre": [
       "Drama",
@@ -528,6 +528,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 6,
+        "title": "The Empress - Season 3 Episode 6 (2022)",
+        "slug": "empress-season-3-episode-6-2022",
+        "source": "https://tv1.nontondrama.vip/empress-season-3-episode-6-2022",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/d9A7dzCTHHJh-oXLKQpN7Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/9EZUHSxxXFrU0uFLI4hqHA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/LvxupQdNoCz4dCD9DkNYuA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -535,21 +565,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/oaxMoRjMSjn0HVvqXaL0pQ",
+        "url": "https://videonode.de/iframe3/p2p/d9A7dzCTHHJh-oXLKQpN7Q",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/aft6md9YKKCwZVM5o56ekg",
+        "url": "https://videonode.de/iframe3/cast/9EZUHSxxXFrU0uFLI4hqHA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/z68Jg4ztd177PsGGAEidPw",
+        "url": "https://videonode.de/iframe3/hydrax/LvxupQdNoCz4dCD9DkNYuA",
         "default": false
       }
     ],
