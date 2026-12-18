@@ -72,8 +72,7 @@
         "default": false
       }
     ],
-    "id": 818,
-    "is_new": true
+    "id": 818
   },
   {
     "type": "series",
@@ -9855,8 +9854,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tantara-2026-lk21.jpg",
     "rating": "8.0",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -10106,6 +10105,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "Tantara - Season 1 Episode 9 (2026)",
+        "slug": "tantara-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ss5zP3X03zBR_SIrpNq99w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/48ymH_IbjTQrkEgCMS6FDw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/9FgucaXYHOR-TNyAXTkM5g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "Tantara - Season 1 Episode 11 (2026)",
+        "slug": "tantara-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/tantara-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/yIwoNKcRfbDZKXX8tshYmw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/og8jslSfPppEjLjFcBnwDA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/isgauqqMjFVsSzOFFlJz_g",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -10113,21 +10172,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/bbjtMzS1ATgdz1mmmDqyyQ",
+        "url": "https://videonode.de/iframe3/p2p/yIwoNKcRfbDZKXX8tshYmw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/g9hSZ-xM5bIgrAKgzu7klg",
+        "url": "https://videonode.de/iframe3/cast/og8jslSfPppEjLjFcBnwDA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/udRgapv-4QdqWWi6gnkbNw",
+        "url": "https://videonode.de/iframe3/hydrax/isgauqqMjFVsSzOFFlJz_g",
         "default": false
       }
     ],
