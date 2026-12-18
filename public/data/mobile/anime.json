@@ -9082,27 +9082,11 @@
         "players": [
           {
             "server": "oploverz",
-            "label": "Oploverz Filedon 720p",
-            "url": "https://filedon.co/embed/doz5K3GHrp",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/LxM0Ay6Zkl",
             "default": true,
             "source": "oploverz",
             "no": 1
-          },
-          {
-            "server": "oploverz",
-            "label": "Oploverz Filedon 1080p",
-            "url": "https://filedon.co/embed/ZAw8VAyPpU",
-            "default": false,
-            "source": "oploverz",
-            "no": 2
-          },
-          {
-            "server": "oploverz",
-            "label": "Oploverz Filedon 480p",
-            "url": "https://filedon.co/embed/emJy2H6HTv",
-            "default": false,
-            "source": "oploverz",
-            "no": 3
           }
         ]
       }
@@ -9110,27 +9094,11 @@
     "players": [
       {
         "server": "oploverz",
-        "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/doz5K3GHrp",
+        "label": "Oploverz Filedon 480p",
+        "url": "https://filedon.co/embed/LxM0Ay6Zkl",
         "default": true,
         "source": "oploverz",
         "no": 1
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/ZAw8VAyPpU",
-        "default": false,
-        "source": "oploverz",
-        "no": 2
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/emJy2H6HTv",
-        "default": false,
-        "source": "oploverz",
-        "no": 3
       }
     ],
     "id": 35,
