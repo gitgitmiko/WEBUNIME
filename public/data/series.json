@@ -6,8 +6,8 @@
     "tahun": "2017",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-perfect-match-2017-lk21.jpg",
     "rating": "6.7",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -47,6 +47,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "The Perfect Match - Season 1 Episode 2 (2017)",
+        "slug": "perfect-match-season-1-episode-2-2017",
+        "source": "https://tv1.nontondrama.vip/perfect-match-season-1-episode-2-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/hUrMdaZikCrhsAWiAXZadA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/lS3rhI4NRP1Bqq1QmtRziA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/uiUr0utu7CaUQkk95XR8Sw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -54,26 +84,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/aVdwPejgJDy35y6dfCYSAQ",
+        "url": "https://videonode.de/iframe3/p2p/hUrMdaZikCrhsAWiAXZadA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/YLLNgtNJOL1ScLkeIeP7Xw",
+        "url": "https://videonode.de/iframe3/cast/lS3rhI4NRP1Bqq1QmtRziA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/UGacYfKwtqmYgkCwB0Q5Lg",
+        "url": "https://videonode.de/iframe3/hydrax/uiUr0utu7CaUQkk95XR8Sw",
         "default": false
       }
     ],
-    "id": 819,
-    "is_new": true
+    "id": 819
   },
   {
     "type": "series",
@@ -295848,8 +295877,8 @@
     "tahun": "2000",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2025/10/film-csi-crime-scene-investigation-2000-lk21.jpg",
     "rating": "7.7",
-    "durasi": "331 eps · S.15",
-    "episodes_count": 331,
+    "durasi": "333 eps · S.15",
+    "episodes_count": 333,
     "seasons_count": 3,
     "genre": [
       "Crime",
@@ -305776,6 +305805,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 15,
+        "episode": 17,
+        "title": "CSI: Crime Scene Investigation - Season 15 Episode 17 (2000)",
+        "slug": "csi-crime-scene-investigation-season-15-episode-17-2000",
+        "source": "https://tv1.nontondrama.vip/csi-crime-scene-investigation-season-15-episode-17-2000",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/RslhcQKjJPNmvXovN-qcrA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/59dAto5FHGq6XpXwxJ0gOw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/tRI7esFDjDjPXn5ZkU-mUg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 15,
+        "episode": 18,
+        "title": "CSI: Crime Scene Investigation - Season 15 Episode 18 (2000)",
+        "slug": "csi-crime-scene-investigation-season-15-episode-18-2000",
+        "source": "https://tv1.nontondrama.vip/csi-crime-scene-investigation-season-15-episode-18-2000",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/o_VgHpkfyZPqv-hBNQ4lxQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/vBpAAPjudxV2oW2vgK1fGA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/_SltoH0qfLx_ImOR9o2aQw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -305783,21 +305872,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/KK6e2E2m_QsRUXoXGBDTCA",
+        "url": "https://videonode.de/iframe3/p2p/o_VgHpkfyZPqv-hBNQ4lxQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/lSuFEAhdbSnnH3uPoz3vwA",
+        "url": "https://videonode.de/iframe3/cast/vBpAAPjudxV2oW2vgK1fGA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/I3asVqNrXGOpKSqjX1GI6Q",
+        "url": "https://videonode.de/iframe3/hydrax/_SltoH0qfLx_ImOR9o2aQw",
         "default": false
       }
     ],
