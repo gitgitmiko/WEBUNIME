@@ -1,6 +1,111 @@
 [
   {
     "type": "series",
+    "nama": "Bombay Begums",
+    "judul": "Bombay Begums (2021)",
+    "tahun": "2021",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-bombay-begums-2021-lk21.jpg",
+    "rating": "5.8",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Mulai dari ruang rapat hingga pinggiran masyarakat, lima perempuan ambisius dari berbagai latar belakang menjalani perjalanan penuh impian, hasrat, dan kekecewaan di Mumbai modern.\n\nBintang Film: Pooja Bhatt, Shahana Goswami, Amruta Subhash, Plabita Borthakur, Aadhya Anand\n\nNegara: India\n\nVotes: 10",
+    "slug": "bombay-begums-2021",
+    "source": "https://tv1.nontondrama.vip/bombay-begums-2021",
+    "list_source": "https://tv13.lk21official.cc/bombay-begums-2021",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Bombay Begums - Season 1 Episode 1 (2021)",
+        "slug": "bombay-begums-season-1-episode-1-2021",
+        "source": "https://tv1.nontondrama.vip/bombay-begums-season-1-episode-1-2021",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/l0vNzqjJF_ED5DUqJne9uQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/5WzGbu3QB9rrsCkOy8Oo9A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/rXDXONTrI26Z7nJpv_1QRQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Bombay Begums - Season 1 Episode 2 (2021)",
+        "slug": "bombay-begums-season-1-episode-2-2021",
+        "source": "https://tv1.nontondrama.vip/bombay-begums-season-1-episode-2-2021",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/4pgLCT0QyJr-SsPCAH3Z2Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/scdA4bsJ6ncQIkcv7tf0vA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/d566BHckLrjhNH7jw7yXbA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/4pgLCT0QyJr-SsPCAH3Z2Q",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/scdA4bsJ6ncQIkcv7tf0vA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/d566BHckLrjhNH7jw7yXbA",
+        "default": false
+      }
+    ],
+    "id": 816,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "The Empress",
     "judul": "The Empress (2022)",
     "tahun": "2022",
