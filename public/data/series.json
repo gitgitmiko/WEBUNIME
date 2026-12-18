@@ -1,6 +1,82 @@
 [
   {
     "type": "series",
+    "nama": "I Do, I Do",
+    "judul": "I Do, I Do (2012)",
+    "tahun": "2012",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-i-do-i-do-2012-lk21.jpg",
+    "rating": "6.6",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "sinopsis": "\"I Do, I Do\" adalah serial televisi komedi romantis Korea Selatan tahun 2012, yang dibintangi oleh Kim Sun-a, Lee Jang-woo, Park Gun-hyung, dan Im Soo-hyang. Serial ini berkisah tentang seorang perancang sepatu sukses berusia akhir 30-an yang kariernya terhambat ketika ia tanpa sengaja hamil.\n\nSerial ini ditayangkan di MBC mulai 30 Mei hingga 19 Juli 2012, setiap Rabu dan Kamis pukul 21.55, dengan total 16 episode.\n\nBintang Film: Oh Min-suk, Kim Sun-a, Park Gun-hyung, Lee Jang-woo, Im Soo-hyang\n\nNegara: South Korea\n\nVotes: 5",
+    "slug": "i-do-i-do-2012",
+    "source": "https://tv1.nontondrama.vip/i-do-i-do-2012",
+    "list_source": "https://tv13.lk21official.cc/i-do-i-do-2012",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "I Do, I Do - Season 1 Episode 1 (2012)",
+        "slug": "i-do-i-do-season-1-episode-1-2012",
+        "source": "https://tv1.nontondrama.vip/i-do-i-do-season-1-episode-1-2012",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/4D7Khpb3nai_ThFyNvO9kA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/adpPKGGfh96n6Tax72y3dw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/POy-peTUkP4DufGY-D4ebg",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/4D7Khpb3nai_ThFyNvO9kA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/adpPKGGfh96n6Tax72y3dw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/POy-peTUkP4DufGY-D4ebg",
+        "default": false
+      }
+    ],
+    "id": 818,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Call Me Bae",
     "judul": "Call Me Bae (2024)",
     "tahun": "2024",
