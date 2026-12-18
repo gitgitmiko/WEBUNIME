@@ -1631,8 +1631,8 @@
     "thumbnail": "https://i2.wp.com/samehadaku.li/wp-content/uploads/2026/10/1790959015-1681-160277.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Kusuriya no Hitorigoto 3rd Season.",
     "related": [],
@@ -1667,6 +1667,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Kusuriya no Hitorigoto 3rd Season Episode 12",
+        "slug": "kusuriya-no-hitorigoto-3rd-season-episode-12",
+        "source": "https://samehadaku.ba/2026/12/18/kusuriya-no-hitorigoto-3rd-season-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-18T16:30:29.435Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://player.abyssplayer.com/VvHP3ZUXw",
+            "default": true,
+            "post": "11153",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://player.abyssplayer.com/VvHP3ZUXw",
+            "default": false,
+            "post": "11153",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -1674,18 +1702,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://player.abyssplayer.com/whASvY76q",
+        "url": "https://player.abyssplayer.com/VvHP3ZUXw",
         "default": true,
-        "post": "11080",
+        "post": "11153",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://player.abyssplayer.com/whASvY76q",
+        "url": "https://player.abyssplayer.com/VvHP3ZUXw",
         "default": false,
-        "post": "11080",
+        "post": "11153",
         "nume": "2"
       }
     ],
@@ -9061,8 +9089,8 @@
     "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
     "rating": "8.7",
     "votes": null,
-    "durasi": "22 Menit",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Drama",
       "Mystery",
@@ -9919,6 +9947,63 @@
             "default": false,
             "source": "oploverz",
             "no": 9
+          }
+        ]
+      },
+      {
+        "episode": 12,
+        "title": "Kusuriya no Hitorigoto Season 3 Episode 12",
+        "slug": "kusuriya-no-hitorigoto-season-3-episode-12",
+        "source": "https://anoboy.art/2026/12/kusuriya-no-hitorigoto-season-3-episode-12-selesai/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dz24Y6aP8cebVn8rKHMwm7BiMU-t-1JbMUZnUt08HkKCQbZRlki1Rd34bFA9ut5xJuWtbKy5pQj69pgxPfU4-ITR9qCd_McEFMjvxkMy8gz_3Vp2oISV__Pzz-DB5WvSJQXxus8",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwPV1v_GKVo0pH6g6_TSMDaY7FDhDM1S8soLyzlMhTadRfZADuGFik52YLRSJkp92eqfI9O2PurcAA89t-qEfU37zb5RkrHHAkmmoOSsjHiS2SxYZ4lDSSeRBSmB4S2vaQw1Io",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/3Mni4dqHDRw6",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/HM26tauAMaEr",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/kDIH0clhueXg",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/jm3Hd3bo54XP",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -27031,8 +27116,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Toaru%20Anbu%20no%20Item.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 9,
+    "durasi": "10 eps",
+    "episodes_count": 10,
     "genre": [
       "Action",
       "Fantasy",
@@ -27462,56 +27547,54 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 10,
+        "title": "Toaru Anbu no Item Episode 10",
+        "slug": "toaru-anbu-no-item-episode-10",
+        "source": "https://samehadaku.ba/2026/12/18/toaru-anbu-no-item-episode-10-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-18T16:30:30.937Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/ya50ps5fm9s1",
+            "default": true,
+            "post": "11152",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/ya50ps5fm9s1",
+            "default": false,
+            "post": "11152",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dydO-PRalSP6nKH-MHOJm59fx2vll5r81Zz3PBBO8bGxnreiqHkCUkMyjCew_IHANCR9ux1heTNdG6XiQjFg3TRLOKvq-Wr0kMMNVt1C17AbMxli33OEgLgQBZQhKECFjMJPXc",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/ya50ps5fm9s1",
         "default": true,
-        "source": "anoboy"
+        "post": "11152",
+        "nume": "1"
       },
       {
         "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzY9HSavviZe0ovM-O7kSlipJn3HXl3Uzh8nk5Izxz0ECW-NzltucekmyJXD1NGLNYw2r2fKK5PGplJMOKh8wKF72MCScH1spDUJPSaEzjv8kuBfKUXJP_hATyckKnSyJ1O9HA",
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/ya50ps5fm9s1",
         "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/j0T5OJn5KJeF",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/58VUItjyMgdF",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/S4700oHQPNp8",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/Q86C4IIlHSC7",
-        "default": false,
-        "source": "anoboy"
+        "post": "11152",
+        "nume": "2"
       }
     ],
     "id": 64,
@@ -1255019,8 +1255102,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/5cde3a04-c611-4a33-a444-e049b5cb7fe2.jpg",
     "rating": "7",
     "votes": "",
-    "durasi": "11 eps",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Fantasy",
@@ -1255231,13 +1255314,31 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Tougen Anki S2: Nikko Kegon no Taki-hen Episode 12",
+        "slug": "tougen-anki-s2-nikko-kegon-no-taki-hen-episode-12",
+        "source": "https://oploverz.xin/series/tougen-anki-s2-nikko-kegon-no-taki-hen/episode/12",
+        "date": "",
+        "released_at": "2026-12-18T16:32:19.183Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/XVfae9US5J",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Filedon",
-        "url": "https://filedon.co/embed/RozC9WZSv3",
+        "url": "https://filedon.co/embed/XVfae9US5J",
         "default": true,
         "source": "oploverz",
         "no": 1
