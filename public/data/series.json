@@ -6,8 +6,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2024/09/film-call-me-bae-2024-lk21-d21.jpg",
     "rating": "4.7",
-    "durasi": "13 eps · S.2",
-    "episodes_count": 13,
+    "durasi": "14 eps · S.2",
+    "episodes_count": 14,
     "seasons_count": 2,
     "genre": [
       "Romance"
@@ -392,6 +392,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 6,
+        "title": "Call Me Bae - Season 2 Episode 6 (2024)",
+        "slug": "call-me-bae-season-2-episode-6-2024",
+        "source": "https://tv1.nontondrama.vip/call-me-bae-season-2-episode-6-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/SDzq8VjfOSuOnoZ0LL1mGg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/cudamjI_vvFfSxaPne5zxA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/f_iKdIo0NqxO5kW3XjApRg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -399,21 +429,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/-eitowUHCMU1QFTZ9AfzGw",
+        "url": "https://videonode.de/iframe3/p2p/SDzq8VjfOSuOnoZ0LL1mGg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/qulD5o-zCpCVZAcnE5ziyQ",
+        "url": "https://videonode.de/iframe3/cast/cudamjI_vvFfSxaPne5zxA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/6HnVjPIEkoZbNZtq1esgFw",
+        "url": "https://videonode.de/iframe3/hydrax/f_iKdIo0NqxO5kW3XjApRg",
         "default": false
       }
     ],
