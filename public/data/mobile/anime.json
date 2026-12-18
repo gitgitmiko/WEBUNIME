@@ -1377,8 +1377,8 @@
     "thumbnail": "https://i1.wp.com/samehadaku.li/wp-content/uploads/2026/11/1793970607-4923-158889.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Demons’ Crest.",
     "related": [],
@@ -1413,6 +1413,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 8,
+        "title": "Demons’ Crest Episode 8",
+        "slug": "demons-crest-episode-8",
+        "source": "https://samehadaku.ba/2026/12/18/demons-crest-episode-8-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-18T14:00:32.947Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
+            "default": true,
+            "post": "11151",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
+            "default": false,
+            "post": "11151",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -1420,18 +1448,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
         "default": true,
-        "post": "11079",
+        "post": "11151",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
         "default": false,
-        "post": "11079",
+        "post": "11151",
         "nume": "2"
       }
     ],
