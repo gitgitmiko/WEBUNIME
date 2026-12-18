@@ -6,8 +6,8 @@
     "tahun": "2012",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-i-do-i-do-2012-lk21.jpg",
     "rating": "6.6",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -257,6 +257,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "I Do, I Do - Season 1 Episode 9 (2012)",
+        "slug": "i-do-i-do-season-1-episode-9-2012",
+        "source": "https://tv1.nontondrama.vip/i-do-i-do-season-1-episode-9-2012",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ArW373iwcT9N0SIi0ThsfQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/HwwCjsD8df-EFPy8y9nhnA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Bg5p3ap_L8NfU7rnIHGaww",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "I Do, I Do - Season 1 Episode 10 (2012)",
+        "slug": "i-do-i-do-season-1-episode-10-2012",
+        "source": "https://tv1.nontondrama.vip/i-do-i-do-season-1-episode-10-2012",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/aOU6uavY9O-KTAMpW7dbdQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Li6SZZyD0ZtsYYaboYt5tA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/LIl3QzKF_iV-Gj-0ZLJc2A",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -264,21 +324,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/oQzDrVgVjAaQpvhSC3yy_g",
+        "url": "https://videonode.de/iframe3/p2p/aOU6uavY9O-KTAMpW7dbdQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/6SDG3HxRchrWO-NLcpWxQg",
+        "url": "https://videonode.de/iframe3/cast/Li6SZZyD0ZtsYYaboYt5tA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/BUvaaM8IQ_6lX483uTWekw",
+        "url": "https://videonode.de/iframe3/hydrax/LIl3QzKF_iV-Gj-0ZLJc2A",
         "default": false
       }
     ],
