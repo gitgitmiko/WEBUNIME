@@ -211,29 +211,6 @@ export function ogImageUrl(html) {
   );
 }
 
-export function watchEpisodeLinks(html, animeSlug) {
-  const slug = String(animeSlug || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  if (!slug) return [];
-  const re = new RegExp(
-    "href=[\"'](?:https?:\\/\\/v2\\.samehadaku\\.how)?\\/(" + slug + "-episode-(\\d+))\\/?[\"']",
-    "gi"
-  );
-  const links = [];
-  const seen = new Set();
-  let match;
-  while ((match = re.exec(html)) !== null) {
-    const episode = Number(match[2]);
-    if (!episode || seen.has(episode)) continue;
-    seen.add(episode);
-    links.push({
-      episode,
-      slug: match[1],
-      source: `${BASE}/${match[1]}/`,
-    });
-  }
-  return links.sort((a, b) => a.episode - b.episode);
-}
-
 function needsEpisodeBackfill(anime) {
   if (isBrokenThumb(anime?.thumbnail)) return true;
   const nums = (anime?.episodes || []).map((ep) => Number(ep.episode)).filter((n) => n > 0);
@@ -246,30 +223,19 @@ function needsEpisodeBackfill(anime) {
   return false;
 }
 
+/** Lengkapi episode + poster dari halaman detail anime (daftar episode lengkap ada di sana). */
 export async function completeFromWatchPage(page, anime) {
   const episodes = anime.episodes || [];
-  const latest = [...episodes].sort((a, b) => Number(b.episode) - Number(a.episode))[0];
-  if (!latest?.source) return 0;
-  await page.goto(samehadakuDomain.rewrite(latest.source, BASE), { waitUntil: "domcontentloaded", timeout: 45000 });
+  const url = samehadakuDomain.rewrite(anime.source || `${BASE}/anime/${anime.slug}/`, BASE);
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
   if (!(await waitReady(page, 12000))) return 0;
-  const html = await page.content();
-  const poster = ogImageUrl(html);
-  if (poster && !isAdThumb(poster) && isBrokenThumb(anime.thumbnail)) {
-    anime.thumbnail = absUrl(poster);
-  }
+  const detail = extractAnimeDetailMeta(await page.content(), { slug: anime.slug, title: anime.judul });
+  if (detail.thumbnail && isBrokenThumb(anime.thumbnail)) anime.thumbnail = detail.thumbnail;
   const known = new Set(episodes.map((ep) => Number(ep.episode)));
   let added = 0;
-  for (const link of watchEpisodeLinks(html, anime.slug)) {
-    if (known.has(link.episode)) continue;
-    const ep = {
-      episode: link.episode,
-      title: `${anime.judul || anime.nama || anime.slug} Episode ${link.episode}`,
-      slug: link.slug,
-      source: link.source,
-      date: "",
-      released_at: new Date().toISOString(),
-      players: [],
-    };
+  // shortcut: maks 12 episode per run (anime panjang dicicil di run berikutnya).
+  for (const link of detail.episodes.filter((e) => !known.has(e.episode)).slice(-12)) {
+    const ep = { ...link, released_at: new Date().toISOString() };
     try {
       await scrapeEpisodePlayers(page, ep);
     } catch (err) {
@@ -494,18 +460,60 @@ export function extractMovieListings(html) {
   return items;
 }
 
-function extractAnimeDetailMeta(html, fallback = {}) {
-  const h1 = cleanTitle(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "");
+/** Poster di halaman detail anime; "" bila tidak ketemu. */
+export function detailPosterUrl(html) {
   // Gambar pertama di .thumb kadang banner iklan GIF → ambil kandidat pertama yang wajar.
-  const thumb =
+  return (
     [
       html.match(/class=["']thumb["'][\s\S]*?<img[^>]+src=["']([^"']+)["']/i)?.[1],
-      html.match(/property=["']og:image["'][^>]*content=["']([^"']+)["']/i)?.[1],
-      fallback.thumbnail,
-    ].find((u) => u && !isBrokenThumb(u)) || "";
+      // Desain Tailwind (Des 2026): poster di kotak aspect-[3/4].
+      html.match(/aspect-\[3\/4\][^>]*>\s*<img[^>]+src=["']([^"']+)["']/i)?.[1],
+      ogImageUrl(html),
+    ].find((u) => u && !isBrokenThumb(u)) || ""
+  );
+}
+
+/** Genre di desain baru berbahasa Indonesia; katalog memakai nama Inggris. */
+const GENRE_ID_EN = {
+  aksi: "Action", petualangan: "Adventure", fantasi: "Fantasy", komedi: "Comedy",
+  romansa: "Romance", sekolahan: "School", misteri: "Mystery", militer: "Military",
+  musik: "Music", olahraga: "Sports", sejarah: "Historical", supranatural: "Supernatural",
+  horor: "Horror", antariksa: "Space", psikologis: "Psychological", sihir: "Magic",
+};
+
+/** Desain Tailwind (Des 2026): rating, sinopsis, genre, daftar episode. */
+function extractTailwindDetail(html) {
+  const info = html.match(/aspect-\[3\/4\][\s\S]*?(?=List Episode|<h3)/i)?.[0] || "";
+  const rating = info.match(/font-extrabold["'][^>]*>\s*([\d.,]+)\s*</i)?.[1] || null;
+  const sinopsis = info.match(/entry-content-single[^>]*>([\s\S]*?)<\/div>/i)?.[1] || "";
+  const genres = [...info.matchAll(/href=["'][^"']*\/genre\/[^"']*["'][^>]*>([^<]+)</gi)].map((m) => {
+    const name = decodeEntities(m[1]).trim();
+    return GENRE_ID_EN[name.toLowerCase()] || name;
+  });
+  const episodes = [];
+  const epRe =
+    /<a href=["']([^"']+)["'][^>]*>\s*([^<]+?)\s*<\/a>\s*<\/div>\s*<div[^>]*>\s*<h4[^>]*>\s*<a[^>]*>([\s\S]*?)<\/a>\s*<\/h4>\s*(?:<span[^>]*>([\s\S]*?)<\/span>)?/gi;
+  for (const m of html.matchAll(epRe)) {
+    const num = Number(String(m[2]).trim());
+    episodes.push({
+      episode: Number.isFinite(num) && num > 0 ? num : 1,
+      title: cleanTitle(m[3]),
+      slug: slugFromUrl(m[1]),
+      source: absUrl(m[1]),
+      date: stripTags(m[4] || ""),
+      players: [],
+    });
+  }
+  return { rating, sinopsis, genres, episodes };
+}
+
+export function extractAnimeDetailMeta(html, fallback = {}) {
+  const h1 = cleanTitle(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "");
+  const thumb = detailPosterUrl(html) || (!isBrokenThumb(fallback.thumbnail) ? fallback.thumbnail : "");
   const thumbAbs = absUrl(thumb);
+  const tw = extractTailwindDetail(html);
   const rating =
-    html.match(/itemprop=["']ratingValue["'][^>]*>([^<]+)/i)?.[1]?.trim() || null;
+    html.match(/itemprop=["']ratingValue["'][^>]*>([^<]+)/i)?.[1]?.trim() || tw.rating;
   const votes =
     html.match(/itemprop=["']ratingCount["'][^>]*content=["']([^"']+)["']/i)?.[1] || null;
   const genreBlock =
@@ -513,9 +521,10 @@ function extractAnimeDetailMeta(html, fallback = {}) {
   const genres =
     stripTags(genreBlock).match(
       /Action|Adventure|Fantasy|Isekai|Reincarnation|Comedy|Drama|Romance|Horror|Sci-Fi|School|Shounen|Seinen|Supernatural|Historical|Mecha|Ecchi|Sports|Slice of Life|Gore|Samurai|Mystery|Thriller|Military|Music/gi
-    ) || [];
+    ) || tw.genres;
   const sinopsisRaw =
     html.match(/class=["']infox["'][^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/i)?.[1] ||
+    tw.sinopsis ||
     html.match(/property=["']og:description["'][^>]*content=["']([^"']+)["']/i)?.[1] ||
     "";
   const episodes = [];
@@ -533,6 +542,7 @@ function extractAnimeDetailMeta(html, fallback = {}) {
       players: [],
     });
   }
+  if (!episodes.length) episodes.push(...tw.episodes);
   episodes.sort((a, b) => a.episode - b.episode);
   const siteLandscape = extractSiteLandscape(html, {
     portraitUrl: thumbAbs || fallback.thumbnail,
@@ -1213,9 +1223,10 @@ async function syncAnimeMovies(_page, dataDirs) {
  * Parse kartu jadwal di tab hari yang sedang aktif.
  * @param {import('playwright').Page} page
  */
-async function extractScheduleDayItems(page) {
-  return page.evaluate(() => {
-    const root = document.querySelector(".result-schedule") || document;
+async function extractScheduleDayItems(page, rootSel = ".result-schedule") {
+  return page.evaluate((sel) => {
+    const root = document.querySelector(sel);
+    if (!root) return [];
     const posts = [...root.querySelectorAll(".animepost")];
     return posts
       .map((post) => {
@@ -1261,7 +1272,38 @@ async function extractScheduleDayItems(page) {
         };
       })
       .filter((row) => row.slug);
-  });
+  }, rootSel);
+}
+
+/** Desain lama: klik tab hari (AJAX) lalu baca isinya; null bila tab tidak ada. */
+async function scheduleTabItems(page, meta) {
+  const tab = page.locator(`.east_days_option[data-day="${meta.day}"]`).first();
+  if ((await tab.count()) === 0) {
+    console.warn(`[samehadaku-sync] tab ${meta.day} tidak ditemukan`);
+    return null;
+  }
+
+  await tab.click();
+  await page.waitForTimeout(SCHEDULE_DAY_DELAY_MS);
+  await page
+    .waitForFunction(
+      (day) => {
+        const on = document.querySelector(
+          `.east_days_option.on[data-day="${day}"]`
+        );
+        const box = document.querySelector(".result-schedule");
+        if (!on || !box) return false;
+        return (
+          box.querySelector(".animepost") != null ||
+          box.querySelector(".noschedule") != null ||
+          /tidak ada|no schedule/i.test(box.textContent || "")
+        );
+      },
+      meta.day,
+      { timeout: 20000 }
+    )
+    .catch(() => {});
+  return extractScheduleDayItems(page);
 }
 
 /**
@@ -1279,42 +1321,22 @@ export async function syncAnimeSchedule(page, dataDirs) {
   if (!(await waitReady(page, 20000))) {
     throw new Error("Cloudflare timeout (jadwal-rilis)");
   }
-  await page.waitForSelector(".east_days_option[data-day]", { timeout: 30000 });
+  // Desain baru (Alpine.js): semua hari sudah ada di HTML, tanpa tab AJAX.
+  const staticDays = (await page.locator(".result-schedule[x-show]").count()) > 0;
+  if (!staticDays) await page.waitForSelector(".east_days_option[data-day]", { timeout: 30000 });
   await page.waitForTimeout(600);
 
   const days = [];
   let totalItems = 0;
 
   for (const meta of SCHEDULE_DAYS) {
-    const tab = page.locator(`.east_days_option[data-day="${meta.day}"]`).first();
-    if ((await tab.count()) === 0) {
-      console.warn(`[samehadaku-sync] tab ${meta.day} tidak ditemukan`);
+    const rawItems = staticDays
+      ? await extractScheduleDayItems(page, `.result-schedule[x-show*="'${meta.day}'"]`)
+      : await scheduleTabItems(page, meta);
+    if (!rawItems) {
       days.push({ day: meta.day, label: meta.label, items: [] });
       continue;
     }
-
-    await tab.click();
-    await page.waitForTimeout(SCHEDULE_DAY_DELAY_MS);
-    await page
-      .waitForFunction(
-        (day) => {
-          const on = document.querySelector(
-            `.east_days_option.on[data-day="${day}"]`
-          );
-          const box = document.querySelector(".result-schedule");
-          if (!on || !box) return false;
-          return (
-            box.querySelector(".animepost") != null ||
-            box.querySelector(".noschedule") != null ||
-            /tidak ada|no schedule/i.test(box.textContent || "")
-          );
-        },
-        meta.day,
-        { timeout: 20000 }
-      )
-      .catch(() => {});
-
-    const rawItems = await extractScheduleDayItems(page);
     const seen = new Set();
     const items = [];
     for (const row of rawItems) {
@@ -1337,6 +1359,8 @@ export async function syncAnimeSchedule(page, dataDirs) {
     totalItems += items.length;
     process.stdout.write(`${meta.label}:${items.length} `);
   }
+  // Markup berubah lagi → jangan timpa jadwal lama dengan kosong.
+  if (!totalItems) throw new Error("jadwal-rilis kosong (markup berubah?)");
 
   const payload = {
     source: scheduleUrl(),
@@ -1472,6 +1496,19 @@ async function loadAnimeCatalogs(dataDirs) {
   return catalogs;
 }
 
+/** Episode di halaman detail anime (URL episode tidak bisa ditebak dari slug lagi). */
+async function detailEpisode(page, anime, epNum) {
+  try {
+    const url = samehadakuDomain.rewrite(anime.source || `${BASE}/anime/${anime.slug}/`, BASE);
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
+    if (!(await waitReady(page, 12000))) return null;
+    const { episodes } = extractAnimeDetailMeta(await page.content(), anime);
+    return episodes.find((e) => sameEpisode(e.episode, epNum)) || null;
+  } catch {
+    return null;
+  }
+}
+
 async function repairOneOnPage(page, catalogs, slug, epNum) {
   let found = catalogs.some((cat) => cat.list.some((a) => a.slug === slug));
   if (!found) {
@@ -1509,6 +1546,10 @@ async function repairOneOnPage(page, catalogs, slug, epNum) {
     }
   }
 
+  const primaryRow = catalogs[0].list.find((a) => a.slug === slug);
+  const known = primaryRow?.episodes?.find((e) => sameEpisode(e.episode, epNum));
+  const fromDetail = primaryRow && !known?.source ? await detailEpisode(page, primaryRow, epNum) : null;
+
   for (const cat of catalogs) {
     const row = cat.list.find((a) => a.slug === slug);
     if (!row) continue;
@@ -1518,9 +1559,9 @@ async function repairOneOnPage(page, catalogs, slug, epNum) {
       ep = {
         episode: epNum,
         title: `${row.judul || row.nama || slug} Episode ${epNum}`,
-        slug: `${slug}-episode-${epNum}`,
-        source: episodeWatchUrl(slug, epNum),
-        date: "",
+        slug: fromDetail?.slug || `${slug}-episode-${epNum}`,
+        source: fromDetail?.source || episodeWatchUrl(slug, epNum),
+        date: fromDetail?.date || "",
         released_at: new Date().toISOString(),
         players: [],
       };
@@ -1528,6 +1569,7 @@ async function repairOneOnPage(page, catalogs, slug, epNum) {
       row.episodes.sort((a, b) => Number(a.episode) - Number(b.episode));
       row.episodes_count = row.episodes.length;
     } else {
+      if (!ep.source && fromDetail) ep.source = fromDetail.source;
       ensureEpisodeSource(row, ep);
     }
   }
