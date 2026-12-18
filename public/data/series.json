@@ -6,8 +6,8 @@
     "tahun": "2017",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-perfect-match-2017-lk21.jpg",
     "rating": "6.7",
-    "durasi": "10 eps · S.1",
-    "episodes_count": 10,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -317,6 +317,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "The Perfect Match - Season 1 Episode 11 (2017)",
+        "slug": "perfect-match-season-1-episode-11-2017",
+        "source": "https://tv1.nontondrama.vip/perfect-match-season-1-episode-11-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/hC4LGlYya0d9oBxjYCH8TA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/77GyKWqKwDKJqOGcjq0XpQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/9ji24leo6y-OsO86Qx5bnQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -324,21 +354,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/l29FoJKYPIeD1292d8QBEQ",
+        "url": "https://videonode.de/iframe3/p2p/hC4LGlYya0d9oBxjYCH8TA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/7Ntq54d0M3tjmP-cFFq0jQ",
+        "url": "https://videonode.de/iframe3/cast/77GyKWqKwDKJqOGcjq0XpQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/WwLL4N8G8ML417_CWykzOg",
+        "url": "https://videonode.de/iframe3/hydrax/9ji24leo6y-OsO86Qx5bnQ",
         "default": false
       }
     ],

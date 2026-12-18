@@ -1,5 +1,46 @@
 [
   {
+    "nama": "AnyMart",
+    "judul": "AnyMart (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-anymart-2026-lk21.jpg",
+    "rating": "6.4",
+    "quality": "HD",
+    "durasi": "1j 29m",
+    "genre": [
+      "Horror",
+      "Comedy"
+    ],
+    "sinopsis": "Sebuah supermarket yang sekaligus menjadi cerminan mini dari masyarakat Jepang dan latar belakang sebuah film horor yang mengkritik sosial. Wajah-wajah tanpa ekspresi dan seorang supervisor yang menuntut keramahan layaknya zombie. Hanya Sakai yang masih muda yang tak pernah berhenti berharap.\n\nSubtitle: workkeerr\n\nSutradara: Iwasaki Yusuke\n\nBintang Film: Shota Sometani, Erika Karata, Kuruma Takahira, Masahiko Nishimura, Tatsuya Nagashima\n\nNegara: Japan\n\nVotes: 286\n\nRelease: 17 Jul 2026\n\nUpdated: 18 Dec 2026 22:58:02",
+    "slug": "anymart-2026",
+    "source": "https://tv13.lk21official.cc/anymart-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/KEjnD7iUorHwuVflcTSshg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/nlPto5uTreVa_o_8m02fuA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/tpjf2mShTaygGOp-38ktcg",
+        "default": false
+      }
+    ],
+    "id": 727,
+    "is_new": true
+  },
+  {
     "nama": "ENE Repeat",
     "judul": "ENE Repeat (2026)",
     "tahun": "2026",
@@ -37,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 726,
-    "is_new": true
+    "id": 726
   },
   {
     "nama": "Mother Elif",
