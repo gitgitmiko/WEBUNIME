@@ -1741,8 +1741,8 @@
     "thumbnail": "https://i3.wp.com/samehadaku.li/wp-content/uploads/2026/10/1790946087-5080-159720.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Tokyo Revengers: Santen Sensou-hen.",
     "related": [],
@@ -1777,6 +1777,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Tokyo Revengers: Santen Sensou-hen Episode 12",
+        "slug": "tokyo-revengers-santen-sensou-hen-episode-12",
+        "source": "https://samehadaku.ba/2026/12/18/tokyo-revengers-santen-sensou-hen-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-18T18:30:29.243Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/4ud7n4e7r1ne",
+            "default": true,
+            "post": "11157",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/4ud7n4e7r1ne",
+            "default": false,
+            "post": "11157",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -1784,18 +1812,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://upbolt.to/e/dp64e3y3c5va",
+        "url": "https://upbolt.to/e/4ud7n4e7r1ne",
         "default": true,
-        "post": "11084",
+        "post": "11157",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://upbolt.to/e/dp64e3y3c5va",
+        "url": "https://upbolt.to/e/4ud7n4e7r1ne",
         "default": false,
-        "post": "11084",
+        "post": "11157",
         "nume": "2"
       }
     ],
@@ -36939,8 +36967,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Tokyo%20Revengers%20Season%204.jpg",
     "rating": "7.8",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Drama",
@@ -37447,6 +37475,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/y0QQL3hgEf5y",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 12,
+        "title": "Tokyo Revengers Season 4 Episode 12",
+        "slug": "tokyo-revengers-season-4-episode-12",
+        "source": "https://anoboy.art/2026/12/tokyo-revengers-season-4-episode-12/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzTVjavM0a6xz_KKyHYGBdpUYFijXUapMAF3X3TZDh1lPgcqxTDeiIlMcbqQ4JF4gLf2U4Hg48NwO5F87pphOxeBHSLeQrytI1f2IK5ZLPvShqLkyZd1NmMefLsU0Eqpo3XI3M",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxvB1c4EJzBJqs0nxMbnsQONal5lLsEXP_rWhSjTL2-nPkP95UXbajp7NFWzJXtuIQtFFwWKs6dRBhtV6tqNRRquV_oNMTs2lP5G4m--VPlTsJ1kRl27wsUcZh1bP2utf4XwAk",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/2Ha0ePqqd7GW",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/00uD3875mG1w",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/nem3h2K1fAi4",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/2Rx1A375CsYd",
             "default": false,
             "source": "anoboy"
           }
