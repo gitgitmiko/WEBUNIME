@@ -516,8 +516,8 @@
     "tahun": "2017",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-perfect-match-2017-lk21.jpg",
     "rating": "6.7",
-    "durasi": "19 eps · S.1",
-    "episodes_count": 19,
+    "durasi": "21 eps · S.1",
+    "episodes_count": 21,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -1097,6 +1097,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 20,
+        "title": "The Perfect Match - Season 1 Episode 20 (2017)",
+        "slug": "perfect-match-season-1-episode-20-2017",
+        "source": "https://tv1.nontondrama.vip/perfect-match-season-1-episode-20-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/HQGldRCU--TxbMS1qW_G9A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/_7DpmQSI9zhKGZk6pwMpRA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/kcN-gHMRhhaaGMPpKZ5XgQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 21,
+        "title": "The Perfect Match - Season 1 Episode 21 (2017)",
+        "slug": "perfect-match-season-1-episode-21-2017",
+        "source": "https://tv1.nontondrama.vip/perfect-match-season-1-episode-21-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/WTjJ_I2s8TpSt1iayAHQ3g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-T-IqF7TJ2izrR4KWY8fOQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/3Jkx3ZBx54ux52Dhq70Z6A",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1104,21 +1164,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/J4HSOpwiSl78mC3f-KeUZA",
+        "url": "https://videonode.de/iframe3/p2p/WTjJ_I2s8TpSt1iayAHQ3g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/kOQhv4rk28nCqmWhPOPThg",
+        "url": "https://videonode.de/iframe3/cast/-T-IqF7TJ2izrR4KWY8fOQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/XTTL2zFMmxhsc6JDvuEd5A",
+        "url": "https://videonode.de/iframe3/hydrax/3Jkx3ZBx54ux52Dhq70Z6A",
         "default": false
       }
     ],
