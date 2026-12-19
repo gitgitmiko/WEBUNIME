@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-liao-zhai-2026-lk21.jpg",
     "rating": "7.3",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -78,6 +78,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Liao Zhai - Season 1 Episode 3 (2026)",
+        "slug": "liao-zhai-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/liao-zhai-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Ljc6UEH7Wn5mP9DrUWZUQQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/6kVsq-jnbootOMCEstIF7g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/O-9AliuRdizFjFUuRwOdsA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -85,21 +115,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/SJ8IXJK1HCQI9t6fJwgZnQ",
+        "url": "https://videonode.de/iframe3/p2p/Ljc6UEH7Wn5mP9DrUWZUQQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/M6Rp8Mkfwmit2YNpWb5reg",
+        "url": "https://videonode.de/iframe3/cast/6kVsq-jnbootOMCEstIF7g",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/wPoPqrnfyjbDWkpPN1jCXQ",
+        "url": "https://videonode.de/iframe3/hydrax/O-9AliuRdizFjFUuRwOdsA",
         "default": false
       }
     ],
