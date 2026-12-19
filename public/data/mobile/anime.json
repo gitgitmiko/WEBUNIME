@@ -2007,8 +2007,8 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791048476-5793-159199.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Ranma ½ (2024) 3rd Season.",
     "related": [],
@@ -2043,6 +2043,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Ranma ½ (2024) 3rd Season Episode 12",
+        "slug": "ranma-%c2%bd-2024-3rd-season-episode-12",
+        "source": "https://samehadaku.ba/2026/12/19/ranma-%c2%bd-2024-3rd-season-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-19T18:00:30.426Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/ujo0uj3q7v8o",
+            "default": true,
+            "post": "11165",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/ujo0uj3q7v8o",
+            "default": false,
+            "post": "11165",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -2050,18 +2078,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwKbLvffn_LvkbmxH9Cw3B90xDrBU1wAvproAlHFpdI_CQR6MhJlHrxWEYu00h10ggqoX9-MN6bUA6bn4YNfDs8gNUicugAZuontSVf1FTmBl_dTTslfugOF1NeIaUrznpjtAVD",
+        "url": "https://upbolt.to/e/ujo0uj3q7v8o",
         "default": true,
-        "post": "11093",
+        "post": "11165",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwKbLvffn_LvkbmxH9Cw3B90xDrBU1wAvproAlHFpdI_CQR6MhJlHrxWEYu00h10ggqoX9-MN6bUA6bn4YNfDs8gNUicugAZuontSVf1FTmBl_dTTslfugOF1NeIaUrznpjtAVD",
+        "url": "https://upbolt.to/e/ujo0uj3q7v8o",
         "default": false,
-        "post": "11093",
+        "post": "11165",
         "nume": "2"
       }
     ],
@@ -27972,8 +28000,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Seitokai%20ni%20mo%20Ana%20wa%20Aru!.jpeg",
     "rating": "7.63",
     "votes": "",
-    "durasi": "10 eps",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Shounen",
       "Comedy",
@@ -28195,16 +28223,70 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Seitokai ni mo Ana wa Aru! Episode 11",
+        "slug": "seitokai-ni-mo-ana-wa-aru-episode-11",
+        "source": "https://samehadaku.ba/2026/12/19/seitokai-ni-mo-ana-wa-aru-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-19T18:00:30.076Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/enwd7x00h6te",
+            "default": true,
+            "post": "11166",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/enwd7x00h6te",
+            "default": false,
+            "post": "11166",
+            "nume": "2"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/DKE7IMl5E4",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/enwd7x00h6te",
+        "default": true,
+        "post": "11166",
+        "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/enwd7x00h6te",
+        "default": false,
+        "post": "11166",
+        "nume": "2"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
-        "url": "https://filedon.co/embed/pJR1JYD7tn",
-        "default": true,
+        "url": "https://filedon.co/embed/DKE7IMl5E4",
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 3
       }
     ],
     "id": 65,
@@ -34914,7 +34996,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Vertex%20Force.jpg",
     "rating": "5.9",
     "votes": "",
-    "durasi": "12 eps",
+    "durasi": "23 Menit",
     "episodes_count": 12,
     "genre": [
       "Action",
