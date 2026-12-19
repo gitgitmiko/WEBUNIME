@@ -6,8 +6,8 @@
     "tahun": "2016",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-shopaholic-louis-2016-lk21.jpg",
     "rating": "7.9",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "7 eps · S.1",
+    "episodes_count": 7,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -137,6 +137,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "Shopaholic Louis - Season 1 Episode 6 (2016)",
+        "slug": "shopaholic-louis-season-1-episode-6-2016",
+        "source": "https://tv1.nontondrama.vip/shopaholic-louis-season-1-episode-6-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/tmKpvb-4ne9jxBe1ukqujA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/eVcCdNFugRe4kfvfbkqo1g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/fy2VfffB68SwZpFTbc69zQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Shopaholic Louis - Season 1 Episode 7 (2016)",
+        "slug": "shopaholic-louis-season-1-episode-7-2016",
+        "source": "https://tv1.nontondrama.vip/shopaholic-louis-season-1-episode-7-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/sle8g26M2enVg1mSxnghzA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/65HtmgZtg2c2zju4N6m_Kw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/at0j8vYaf77sohENRyBuPw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -144,21 +204,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/XEdm1kLc2I1oe5IC-qsLjQ",
+        "url": "https://videonode.de/iframe3/p2p/sle8g26M2enVg1mSxnghzA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/O-2nq6NaLMWDBwG9ofNFjg",
+        "url": "https://videonode.de/iframe3/cast/65HtmgZtg2c2zju4N6m_Kw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/N1RrjDiSx4BGd2OaXyVdUg",
+        "url": "https://videonode.de/iframe3/hydrax/at0j8vYaf77sohENRyBuPw",
         "default": false
       }
     ],
