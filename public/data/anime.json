@@ -10853,7 +10853,7 @@
     "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
     "rating": "8.8",
     "votes": null,
-    "durasi": "12 eps",
+    "durasi": "23 Menit",
     "episodes_count": 12,
     "genre": [
       "Action",
@@ -11703,8 +11703,8 @@
     "thumbnail": "https://i3.wp.com/samehadaku.li/wp-content/uploads/2026/10/1792300942-7580-160025.jpg?resize=247,350",
     "rating": "6.7",
     "votes": null,
-    "durasi": "23 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Adventure",
       "Shounen"
@@ -12379,62 +12379,54 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "#Zombie Sagashitemasu Episode 11",
+        "slug": "zombie-sagashitemasu-episode-11",
+        "source": "https://samehadaku.ba/2026/12/19/zombie-sagashitemasu-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-19T17:00:26.056Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://vkspeed.com/embed-pl046phkik4h.html",
+            "default": true,
+            "post": "11163",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://vkspeed.com/embed-pl046phkik4h.html",
+            "default": false,
+            "post": "11163",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 2,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzHc9oTN-plC7Lgjk_wIy9QpZ2OmqrrSQupIP66xMJP7PIXIXDjMUTTIIVyoPZI2LQghsNTVftf-p8ZOYBYicfsmFAQBZTPOx0srk9eTz_3TvCfOxog4SAIOqRjCrvYX2vL9e0",
-        "default": false,
-        "post": "55936",
-        "nume": "3"
-      },
-      {
         "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://sametv.online/embed/6738a1260bda1de869b1b0667f3fb659",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://vkspeed.com/embed-pl046phkik4h.html",
         "default": true,
-        "post": "55936",
+        "post": "11163",
         "nume": "1"
       },
       {
-        "no": 3,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/sNaWboym60",
+        "no": 2,
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://vkspeed.com/embed-pl046phkik4h.html",
         "default": false,
-        "post": "55936",
-        "nume": "4"
-      },
-      {
-        "no": 4,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/DLhBCZYa#AGHD8W29rbn2RLDEilbWMtYcf5OLB8NUVQef4D_YTjs",
-        "default": false,
-        "post": "55936",
-        "nume": "5"
-      },
-      {
-        "no": 5,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/OGQCmAwJ#RsrXfGqHN4L0Ee4kZb66QLB_Dv9T3Djv84vPpbzOw98",
-        "default": false,
-        "post": "55936",
-        "nume": "6"
-      },
-      {
-        "no": 6,
-        "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/PLpG1BAa#qF0oaadF9fn4FLoSBG33vsCpVKqpEFdcKGL8t0aOl6Y",
-        "default": false,
-        "post": "55936",
-        "nume": "7"
+        "post": "11163",
+        "nume": "2"
       }
     ],
     "id": 39,
