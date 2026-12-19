@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Udta Teer",
+    "judul": "Udta Teer (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-udta-teer-2026-lk21.jpg",
+    "rating": "6.7",
+    "quality": "HD",
+    "durasi": "2j 15m",
+    "genre": [
+      "Comedy",
+      "Action"
+    ],
+    "sinopsis": "Seorang mata-mata Pakistan yang menderita amnesia terbangun dengan keyakinan bahwa dirinya adalah seorang perwira kontra-terorisme India yang patriotik.\n\nBudget: $6,994,512\nWorldwide Gross: $7,047,239\n\nSubtitle: workkeerr\n\nSutradara: Aakash Kaushik\n\nBintang Film: Ayushmann Khurrana, Sara Ali Khan, Rahul Bose, Supriya Pilgaonkar, Brijendra Kala\n\nNegara: India\n\nVotes: 1.900\n\nRelease: 23 Oct 2026\n\nUpdated: 19 Dec 2026 04:26:02",
+    "slug": "udta-teer-2026",
+    "source": "https://tv13.lk21official.cc/udta-teer-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/ZL3kQrhHkrGy_3dXFOA3eg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/9m1t9kXwRvvo8uqO7vAHsg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/72JFnEjFnQB7eHbT7kahQQ",
+        "default": false
+      }
+    ],
+    "id": 732,
+    "is_new": true
+  },
+  {
     "nama": "O.M: Operation Mole",
     "judul": "O.M: Operation Mole (2026)",
     "tahun": "2026",
@@ -38,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 731,
-    "is_new": true
+    "id": 731
   },
   {
     "nama": "Medley",
