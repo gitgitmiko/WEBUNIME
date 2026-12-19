@@ -32671,8 +32671,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Magical%E2%98%85Explorer.jpg",
     "rating": "6.9",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 12,
+    "durasi": "13 eps",
+    "episodes_count": 13,
     "genre": [
       "Adventure",
       "Comedy",
@@ -33404,62 +33404,54 @@
             "source": "anoboy"
           }
         ]
+      },
+      {
+        "episode": 13,
+        "title": "Magical★Explorer Episode 13",
+        "slug": "magical%e2%98%85explorer-episode-13",
+        "source": "https://samehadaku.ba/2026/12/19/magical%e2%98%85explorer-episode-13-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-19T17:30:24.302Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/zrc3k02rb1ff",
+            "default": true,
+            "post": "11164",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/zrc3k02rb1ff",
+            "default": false,
+            "post": "11164",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://sametv.online/embed/e307325d32526676c6ad47193440f9ce",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/zrc3k02rb1ff",
         "default": true,
-        "post": "55939",
+        "post": "11164",
         "nume": "1"
       },
       {
         "no": 2,
-        "server": "vip-x265",
-        "label": "VIP x265",
-        "url": "https://sametv.online/embed/31f56fa1de2be80fb5bceb24fe6b95cb",
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/zrc3k02rb1ff",
         "default": false,
-        "post": "55939",
+        "post": "11164",
         "nume": "2"
-      },
-      {
-        "no": 3,
-        "server": "vip-streaming",
-        "label": "VIP STREAMING",
-        "url": "https://filedon.co/embed/lIc310ng7p",
-        "default": false,
-        "post": "55939",
-        "nume": "3"
-      },
-      {
-        "no": 4,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/LS51UQwJ#Ni0cPyvMOPf9ljw55OKOEdIdsYqlR2raTu1RSlcI4oA",
-        "default": false,
-        "post": "55939",
-        "nume": "4"
-      },
-      {
-        "no": 5,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/HbgFkLxJ#s2-EQp-QNwG1IXP3XNfpMUe4CDj4gn0T-Yx-vPYJGUI",
-        "default": false,
-        "post": "55939",
-        "nume": "5"
-      },
-      {
-        "no": 6,
-        "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/LaxyySTK#knDSAR1tf_mysUbw3i2QegdLoregLd_wfWG2Dmz64dw",
-        "default": false,
-        "post": "55939",
-        "nume": "6"
       }
     ],
     "id": 73,
@@ -34290,7 +34282,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Marronnier%20Oukoku%20no%20Shichinin%20no%20Kishi.jpg",
     "rating": "6.4",
     "votes": "",
-    "durasi": "11 eps",
+    "durasi": "25 Menit",
     "episodes_count": 11,
     "genre": [
       "Comedy",
@@ -34770,6 +34762,46 @@
             "default": false,
             "post": "11162",
             "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzOl7HorQXP_VIFOWWf4w7E6HLXuPMpFFIO06Q5RhGAWcNW7Fs12v3T72bApc5SmK1843LyGTtEXy8GVrMWfb55PghOeVLqWP1ldX4qnqayxg2-BGrfIzWwhFGeCClVxniSrK9s",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/DgtIHHcL8k15",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/qM537O0N6081",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/rB366Wq1pkt8",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 7,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/R0m25443xsRH",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -34807,8 +34839,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Vertex%20Force.jpg",
     "rating": "5.9",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Sci-Fi"
@@ -35249,6 +35281,55 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/iM37CwfWDiIo",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 12,
+        "title": "Vertex Force Episode 12",
+        "slug": "vertex-force-episode-12",
+        "source": "https://anoboy.art/2026/12/vertex-force-episode-12-selesai/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx3D3A1ZOvl_GOlCSBhDBNqjhpz46tloCgmWEtuJygg1hJMpbITBvSyAoUP2HUidsiqVL6_4tBKkGCPRZ45PFkx6LQfLIiyPih6ZoyBLegVn0bGcjbeWlmFQ0PxO7W51UFDGo8",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/OT3MVxvxsX2S",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/oVPiQm10wHoV",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/H8wVJG2eg3YP",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/ST7bQgI3l2Wh",
             "default": false,
             "source": "anoboy"
           }
