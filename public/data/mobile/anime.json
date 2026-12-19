@@ -992314,8 +992314,8 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791042288-4220-160133.jpg?resize=247,350",
     "rating": "7.17",
     "votes": 196673,
-    "durasi": "181 eps",
-    "episodes_count": 181,
+    "durasi": "182 eps",
+    "episodes_count": 182,
     "genre": [
       "Action",
       "Comedy",
@@ -997974,13 +997974,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 182,
+        "title": "Black Clover Episode 182",
+        "slug": "black-clover-episode-182",
+        "source": "https://oploverz.xin/series/black-clover/episode/182",
+        "date": "",
+        "released_at": "2026-12-19T15:44:20.429Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/NGNqoNlSWI",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/tIuDz133Yz",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/TG0iC5lmL7",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/0YKDpg1LxQ",
+        "url": "https://filedon.co/embed/NGNqoNlSWI",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -997988,7 +998022,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/v3YypzKZHy",
+        "url": "https://filedon.co/embed/tIuDz133Yz",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -997996,7 +998030,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/4m87TgDNdQ",
+        "url": "https://filedon.co/embed/TG0iC5lmL7",
         "default": false,
         "source": "oploverz",
         "no": 3
