@@ -34958,6 +34958,14 @@
             "url": "https://www.yourupload.com/embed/R0m25443xsRH",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "no": 8,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx_kSGXa8Z3klvOvwv7B4i8j333NF9EkOI3FyU-IT5oKCGVIDnFKD8byuP3qSYAJbtWH9amkAsT3h3numdRYFYFWx1URmr7jSGgv3pcvrtVMJypg-ZGhxxPJ3k0vV2OJwzQpwY",
+            "default": false,
+            "source": "anoboy"
           }
         ]
       }
@@ -35525,8 +35533,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Kashita%20Maryoku%20wa%20Revo%20Barai%20de%20Kyousei%20Choushuu.jpg",
     "rating": "6.2",
     "votes": "",
-    "durasi": "22 Menit",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Fantasy"
@@ -36123,64 +36131,70 @@
             "no": 7
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 12",
+        "slug": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-episode-12",
+        "source": "https://samehadaku.ba/2026/12/19/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-19T18:30:25.323Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/0yebzlwjdqwk",
+            "default": true,
+            "post": "11167",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/0yebzlwjdqwk",
+            "default": false,
+            "post": "11167",
+            "nume": "2"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/kBgpXXdXCL",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dyGsaGwwu5gtVq_h3pfFTcXz7vsHX12-2YLcDLdvTApdiqyTXaIG2NfSiJ47hWwOAyytR-OqL1PZ7qRR4hpMpXFMXYjGW7ow-NuO8td3fWEwJbMbyjMMAJmFB5z7us-uTOAaXRe",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/0yebzlwjdqwk",
         "default": true,
-        "source": "anoboy"
+        "post": "11167",
+        "nume": "1"
       },
       {
         "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy PC 720",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dx29dTOyJcKtAAtkC1MllBbDSu-yLQPYOgBEz7N1kzNw-Dlj6t-xG4OesbU0i04ZrIKwRQedrBU2YPpNuKsHaMjOIfmSezQZOeLg02H3SG8G9OW465ZJb9KM1GI6H4PdE2x7A_J",
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/0yebzlwjdqwk",
         "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/2KKkd7jisO8n",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/WBXsAO0Gu21A",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/4i3t0iqFwxl0",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 6,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/Wp1o7p8qJ47T",
-        "default": false,
-        "source": "anoboy"
+        "post": "11167",
+        "nume": "2"
       },
       {
         "server": "oploverz",
         "label": "Oploverz Filedon",
-        "url": "https://filedon.co/embed/JgNPcuZri4",
+        "url": "https://filedon.co/embed/kBgpXXdXCL",
         "default": false,
         "source": "oploverz",
-        "no": 7
+        "no": 3
       }
     ],
     "id": 77,
@@ -587083,6 +587097,38 @@
             "server": "anoboy",
             "label": "Anoboy PC 720",
             "url": "https://www.blogger.com/video.g?token=AD6v5dx-Rbjrgc0yYIqrmnHumv-Qw8-Dg0xf9vMcqclu9Q4pLMfhWh8e_i1vX_WSfGwAC7Qb6dOyI8V3ZVwpW4ImP9GpHjuatiVaMF6t2oiYR3pZ5EhHQvltiMlSCctBZpojgH8_ww",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 13,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/UIr16x4UA7Og",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 14,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/2WKH3A6G081Y",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 15,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/LB1vkh41qMOk",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 16,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/3O8vYV5Ps28r",
             "default": false,
             "source": "anoboy"
           }
