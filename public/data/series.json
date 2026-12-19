@@ -1,6 +1,83 @@
 [
   {
     "type": "series",
+    "nama": "Liao Zhai",
+    "judul": "Liao Zhai (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-liao-zhai-2026-lk21.jpg",
+    "rating": "7.3",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "Fantasy",
+      "Sci-fi"
+    ],
+    "sinopsis": "Sebuah kepala terpenggal milik seorang wanita cantik yang misterius muncul di pasar yang ramai. Seorang roh rubah, yang terperangkap dalam kedalaman nafsu manusia yang berbahaya, berjuang untuk melepaskan diri dari takdirnya. Ketika Hakim Dunia Bawah turun untuk menukar kepala dan hati, kekacauan pun meletus. Sebuah boneka kertas hidup kembali dengan sapuan kuas terakhir, boneka kayu tumbuh memiliki jantung yang berdetak, dan pohon layu bergerak-gerak karena kerinduan terlarang. Di dunia ini, di mana batas antara daging dan fantasi kabur, sihir kuno dan kebodohan manusia bertabrakan—mengungkap bahwa bahkan benda-benda yang paling tak bernyawa pun mungkin mendambakan sebuah jiwa.\n\nSutradara: Sha Weiqi\n\nBintang Film: Zhang Miaoyi, Chang Huasen\n\nNegara: China\n\nVotes: 4",
+    "slug": "liao-zhai-2026",
+    "source": "https://tv1.nontondrama.vip/liao-zhai-2026",
+    "list_source": "https://tv13.lk21official.cc/liao-zhai-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Liao Zhai - Season 1 Episode 1 (2026)",
+        "slug": "liao-zhai-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/liao-zhai-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/8SuUgG-t96EHCEoo2yWeEw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/S_bSuSIG0hQXlOYraAWI9A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/RvgymExVqc7TFq9n3ATcDA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/8SuUgG-t96EHCEoo2yWeEw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/S_bSuSIG0hQXlOYraAWI9A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/RvgymExVqc7TFq9n3ATcDA",
+        "default": false
+      }
+    ],
+    "id": 820,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "The Perfect Match",
     "judul": "The Perfect Match (2017)",
     "tahun": "2017",
