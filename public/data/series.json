@@ -277806,8 +277806,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2025/10/film-boston-blue-2025-lk21.jpg",
     "rating": "6.6",
-    "durasi": "27 eps · S.2",
-    "episodes_count": 27,
+    "durasi": "28 eps · S.2",
+    "episodes_count": 28,
     "seasons_count": 2,
     "genre": [
       "Crime",
@@ -278760,6 +278760,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "Boston Blue - Season 2 Episode 8 (2025)",
+        "slug": "boston-blue-season-2-episode-8-2025",
+        "source": "https://tv1.nontondrama.vip/boston-blue-season-2-episode-8-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/akHSsCcd2UVlyAgTWGtwYA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/f0l0XlQGjuIiWHWrHPATCQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/T20sKq2Hj4pg0GwZHnH3ZQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -278767,21 +278797,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/CfJCt-_qfehokZ1jtH4l-w",
+        "url": "https://videonode.de/iframe3/p2p/akHSsCcd2UVlyAgTWGtwYA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/CjsxZCPU5UR00wvZn6MEAA",
+        "url": "https://videonode.de/iframe3/cast/f0l0XlQGjuIiWHWrHPATCQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/23-zkxFffj1doNRL7TwX8A",
+        "url": "https://videonode.de/iframe3/hydrax/T20sKq2Hj4pg0GwZHnH3ZQ",
         "default": false
       }
     ],
