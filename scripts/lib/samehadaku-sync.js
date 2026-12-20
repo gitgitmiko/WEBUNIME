@@ -864,6 +864,12 @@ async function applyTerbaruToCatalog(page, dataDir, listings) {
 
   // Grup: slug → episode terbaru yang muncul di feed
   const byAnime = new Map();
+  // Semua nomor episode per slug di feed: rilis batch (mis. 10 eps sekaligus) ikut di-scrape.
+  const feedNums = new Map();
+  for (const item of listings) {
+    if (!feedNums.has(item.slug)) feedNums.set(item.slug, new Set());
+    feedNums.get(item.slug).add(Number(item.episode));
+  }
   for (const item of listings) {
     const cur = byAnime.get(item.slug);
     if (!cur) {
@@ -930,11 +936,12 @@ async function applyTerbaruToCatalog(page, dataDir, listings) {
           epRow.released_at = epRow.released_at || new Date().toISOString();
         }
 
-        // Scrape players untuk episode feed (+ episode lain yang sudah ada link, max 3 terbaru utk anime baru)
+        // Scrape players: semua episode yang muncul di feed + 3 terbaru
+        const inFeed = feedNums.get(item.slug);
         const toFetch = detail.episodes
           .filter((e) => e.source)
           .sort((a, b) => b.episode - a.episode)
-          .slice(0, 3);
+          .filter((e, idx) => idx < 3 || inFeed.has(Number(e.episode)));
         for (let j = 0; j < toFetch.length; j++) {
           await scrapeEpisodePlayers(page, toFetch[j]);
           if (j < toFetch.length - 1) await sleep(DETAIL_DELAY_MS);
@@ -995,6 +1002,28 @@ async function applyTerbaruToCatalog(page, dataDir, listings) {
         const knownNums = new Set((current.episodes || []).map((e) => Number(e.episode)));
         const feedEp = Number(item.episode);
         if (knownNums.has(feedEp)) {
+          // Episode feed yang tersimpan tanpa server (mis. dulu di luar batas 3 terbaru): scrape ulang.
+          const inFeed = feedNums.get(item.slug);
+          const empty = (current.episodes || []).filter(
+            (e) => e.source && !e.players?.length && inFeed.has(Number(e.episode))
+          );
+          let healed = 0;
+          for (const ep of empty) {
+            try {
+              await scrapeEpisodePlayers(page, ep);
+              if (ep.players?.length) healed += 1;
+            } catch (err) {
+              console.warn(`[samehadaku-sync] ${item.slug} #${ep.episode}: ${err.message}`);
+            }
+            await sleep(DETAIL_DELAY_MS);
+          }
+          if (healed) {
+            current.players = preferPlayers(current.episodes);
+            updatedAnime += 1;
+            touched.push(item.slug);
+            changed = true;
+            console.log(`[samehadaku-sync] isi server ${item.slug} ${healed}/${empty.length} episode`);
+          }
           if (needsEpisodeBackfill(current)) {
             const filled = await completeFromWatchPage(page, current);
             if (filled || !isBrokenThumb(current.thumbnail)) {

@@ -1652,6 +1652,8 @@ function fillEpisodeSelect(selectEl, item, selectedSlug = null) {
   if (!eps.length) return null;
   const pick =
     eps.find((e) => e.slug === selectedSlug) ||
+    // slug feed terbaru (x-episode-3) beda dengan katalog (x-episode-3-subtitle-indonesia)
+    (selectedSlug && eps.find((e) => Number(e.episode) === parseEpisodeNum(selectedSlug))) ||
     [...eps].reverse().find((e) => e.players?.length) ||
     eps[eps.length - 1];
   selectEl.value = pick.slug;
