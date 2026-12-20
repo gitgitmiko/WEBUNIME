@@ -16603,8 +16603,8 @@
     "thumbnail": "https://samehadaku.ba/wp-content/uploads/2026/10/Ao-Ashi-2.jpg",
     "rating": "7.8",
     "votes": null,
-    "durasi": "11 eps",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Shounen",
       "School",
@@ -17401,77 +17401,66 @@
             "no": 8
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Ao Ashi S2 Episode 12",
+        "slug": "ao-ashi-s2-episode-12",
+        "source": "https://oploverz.xin/series/ao-ashi-s2/episode/12",
+        "date": "",
+        "released_at": "2026-12-20T11:06:22.696Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/DsNOkogbL3",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/zzsHskfQq5",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/GnkuiGQ3E0",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "vip-hd",
-        "label": "VIP HD",
-        "url": "https://sametv.online/embed/aa4cf2154b8257497e70e6684411adc3",
-        "default": true,
-        "post": "55955",
-        "nume": "1"
-      },
-      {
-        "no": 2,
-        "server": "blogspot",
-        "label": "Blogspot",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dy5QcxYWuMiTM8-5udF_dI9Q4SBPnFuKmiPqiPAW_p0GMDcOnH3E0-zUCxJHGdksLFXTLpMjuGoug2xY0bUJ1TJyVjUjCgwY2ZkljR0dkRbPG3TgxZUQ9zBpSXhdEstXxmu-rzb&origin=sameguru2.blogspot.com",
-        "default": false,
-        "post": "55955",
-        "nume": "3"
-      },
-      {
-        "no": 3,
-        "server": "mega",
-        "label": "Mega 480p",
-        "url": "https://mega.nz/embed/ThxHBaJS#A2tHPu7FZ3gfxlB2KKTtbNORpe24eND15zd-ItElvDY",
-        "default": false,
-        "post": "55955",
-        "nume": "5"
-      },
-      {
-        "no": 4,
-        "server": "mega",
-        "label": "Mega 720p",
-        "url": "https://mega.nz/embed/utYk1DqK#TS0i40f0kryYaKbl7QzT-Fdj9CMUjwBbwhzdgntTUlE",
-        "default": false,
-        "post": "55955",
-        "nume": "6"
-      },
-      {
-        "no": 5,
-        "server": "mega",
-        "label": "Mega 1080p",
-        "url": "https://mega.nz/embed/aghGnKTT#oFS21DLDcpymHRKLSj9H3dP_N04gYFrguwFBc-RhbSU",
-        "default": false,
-        "post": "55955",
-        "nume": "7"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/EDnP5s2CyE",
-        "default": false,
+        "url": "https://filedon.co/embed/DsNOkogbL3",
+        "default": true,
         "source": "oploverz",
-        "no": 6
+        "no": 1
       },
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/R9ZY6p4gkF",
+        "url": "https://filedon.co/embed/zzsHskfQq5",
         "default": false,
         "source": "oploverz",
-        "no": 7
+        "no": 2
       },
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/j4tcs2TlGd",
+        "url": "https://filedon.co/embed/GnkuiGQ3E0",
         "default": false,
         "source": "oploverz",
-        "no": 8
+        "no": 3
       }
     ],
     "id": 47,
