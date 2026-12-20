@@ -290,8 +290,7 @@
         "nume": "5"
       }
     ],
-    "id": 1,
-    "is_new": true
+    "id": 1
   },
   {
     "type": "anime",
@@ -2382,8 +2381,8 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791725900-9691-160135.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Yozakura-san Chi no Daisakusen 2nd Season Part 2.",
     "related": [],
@@ -2418,6 +2417,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2 Episode 11",
+        "slug": "yozakura-san-chi-no-daisakusen-2nd-season-part-2-episode-11",
+        "source": "https://samehadaku.ba/2026/12/20/yozakura-san-chi-no-daisakusen-2nd-season-part-2-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-20T09:30:26.943Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/fkmg2rc0xfv1",
+            "default": true,
+            "post": "11181",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/fkmg2rc0xfv1",
+            "default": false,
+            "post": "11181",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -2425,18 +2452,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dy35sjxP3Q85Lf1UG9svlSEkHE0Y26CerI4uB7Llm4PN305ylVSjjFSNN9vOr-t2ln0pnUBcAy_O0FCUGItwE5ZBRxZWiY43tixWu6NOsGYayB7DP2VvjHZ5CNDBDnKg3SqLVk",
+        "url": "https://upbolt.to/e/fkmg2rc0xfv1",
         "default": true,
-        "post": "11096",
+        "post": "11181",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dy35sjxP3Q85Lf1UG9svlSEkHE0Y26CerI4uB7Llm4PN305ylVSjjFSNN9vOr-t2ln0pnUBcAy_O0FCUGItwE5ZBRxZWiY43tixWu6NOsGYayB7DP2VvjHZ5CNDBDnKg3SqLVk",
+        "url": "https://upbolt.to/e/fkmg2rc0xfv1",
         "default": false,
-        "post": "11096",
+        "post": "11181",
         "nume": "2"
       }
     ],
