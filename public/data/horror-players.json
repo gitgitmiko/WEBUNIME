@@ -1174,7 +1174,7 @@
     "film": "Salmokji: Whispering Water (2026)",
     "source": "https://tv13.lk21official.cc/salmokji-whispering-water-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:05:05.509Z",
+    "scraped_at": "2026-12-20T17:05:20.832Z",
     "players": [
       {
         "no": 1,
@@ -11854,7 +11854,7 @@
     "film": "The Designer (2026)",
     "source": "https://tv13.lk21official.cc/designer-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:05:02.972Z",
+    "scraped_at": "2026-12-20T17:05:17.042Z",
     "players": [
       {
         "no": 1,
@@ -11884,7 +11884,7 @@
     "film": "JINX (2026)",
     "source": "https://tv13.lk21official.cc/jinx-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:54.081Z",
+    "scraped_at": "2026-12-20T17:05:04.887Z",
     "players": [
       {
         "no": 1,
@@ -11914,7 +11914,7 @@
     "film": "Red Snow (2026)",
     "source": "https://tv13.lk21official.cc/red-snow-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:52.165Z",
+    "scraped_at": "2026-12-20T17:05:02.017Z",
     "players": [
       {
         "no": 1,
@@ -11944,7 +11944,7 @@
     "film": "Midnight Incense (2026)",
     "source": "https://tv13.lk21official.cc/midnight-incense-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:49.314Z",
+    "scraped_at": "2026-12-20T17:04:58.288Z",
     "players": [
       {
         "no": 1,
@@ -11974,7 +11974,7 @@
     "film": "Victorian Psycho (2026)",
     "source": "https://tv13.lk21official.cc/victorian-psycho-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:43.912Z",
+    "scraped_at": "2026-12-20T17:04:50.516Z",
     "players": [
       {
         "no": 1,
@@ -12004,7 +12004,7 @@
     "film": "You Can&#039;t Leave (2026)",
     "source": "https://tv13.lk21official.cc/you-cant-leave-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:43.277Z",
+    "scraped_at": "2026-12-20T17:04:49.747Z",
     "players": [
       {
         "no": 1,
@@ -12034,7 +12034,7 @@
     "film": "Confessions of a Shaman (2026)",
     "source": "https://tv13.lk21official.cc/confessions-shaman-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:38.476Z",
+    "scraped_at": "2026-12-20T17:04:43.489Z",
     "players": [
       {
         "no": 1,
@@ -12064,7 +12064,7 @@
     "film": "AnyMart (2026)",
     "source": "https://tv13.lk21official.cc/anymart-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:35.936Z",
+    "scraped_at": "2026-12-20T17:04:40.100Z",
     "players": [
       {
         "no": 1,
@@ -12094,7 +12094,7 @@
     "film": "Killing Time (2026)",
     "source": "https://tv13.lk21official.cc/killing-time-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:32.136Z",
+    "scraped_at": "2026-12-20T17:04:34.970Z",
     "players": [
       {
         "no": 1,
@@ -12124,7 +12124,7 @@
     "film": "Samakdo (2026)",
     "source": "https://tv13.lk21official.cc/samakdo-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-20T16:04:30.126Z",
+    "scraped_at": "2026-12-20T17:04:32.590Z",
     "players": [
       {
         "no": 1,
@@ -12145,6 +12145,36 @@
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
         "url": "https://videonode.de/iframe3/hydrax/3WCTH_lS-PELbJDXV6-MpQ",
+        "default": false
+      }
+    ]
+  },
+  "invisible-half-2026": {
+    "slug": "invisible-half-2026",
+    "film": "The Invisible Half (2026)",
+    "source": "https://tv13.lk21official.cc/invisible-half-2026",
+    "catalog": "horror",
+    "scraped_at": "2026-12-20T17:04:30.978Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/K9n-8JXrT1zjuHgYNQbQhA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/q50gRKxlunKmtg1sb35PVQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/nTCJo-03xZ3_nendwAPyKQ",
         "default": false
       }
     ]

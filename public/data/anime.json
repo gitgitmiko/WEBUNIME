@@ -3272,8 +3272,8 @@
     "thumbnail": "https://i3.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791132901-6816-159862.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "1 eps",
-    "episodes_count": 1,
+    "durasi": "2 eps",
+    "episodes_count": 2,
     "genre": [],
     "sinopsis": "Anime Kanojo no Tomodachi.",
     "related": [],
@@ -3308,6 +3308,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Kanojo no Tomodachi Episode 12",
+        "slug": "kanojo-no-tomodachi-episode-12",
+        "source": "https://samehadaku.ba/2026/12/20/kanojo-no-tomodachi-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-20T17:00:29.800Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/jaw0sbh68svq",
+            "default": true,
+            "post": "11196",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/jaw0sbh68svq",
+            "default": false,
+            "post": "11196",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -3315,18 +3343,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://upbolt.to/e/2dp3pnir4uu0",
+        "url": "https://upbolt.to/e/jaw0sbh68svq",
         "default": true,
-        "post": "11110",
+        "post": "11196",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://upbolt.to/e/2dp3pnir4uu0",
+        "url": "https://upbolt.to/e/jaw0sbh68svq",
         "default": false,
-        "post": "11110",
+        "post": "11196",
         "nume": "2"
       }
     ],
@@ -3341,7 +3369,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Hotel%20Inhumans%20Season%202.jpg",
     "rating": "6.7",
     "votes": "",
-    "durasi": "12 eps",
+    "durasi": "23 Menit",
     "episodes_count": 12,
     "genre": [
       "Action",
@@ -4325,8 +4353,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/77317cf6-2df4-4e80-a615-e8c8e6e1797b.jpg",
     "rating": "6.85",
     "votes": "",
-    "durasi": "11 eps",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Fantasy",
       "Comedy",
@@ -4538,16 +4566,54 @@
             "no": 1
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Dark Summoner to Dekiteiru Episode 12",
+        "slug": "dark-summoner-to-dekiteiru-episode-12",
+        "source": "https://samehadaku.ba/2026/12/20/dark-summoner-to-dekiteiru-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-20T17:00:26.900Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/owvseno2h93y",
+            "default": true,
+            "post": "11198",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/owvseno2h93y",
+            "default": false,
+            "post": "11198",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
       {
-        "server": "oploverz",
-        "label": "Oploverz Filedon",
-        "url": "https://filedon.co/embed/H2PhAzdL2i",
+        "no": 1,
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://upbolt.to/e/owvseno2h93y",
         "default": true,
-        "source": "oploverz",
-        "no": 1
+        "post": "11198",
+        "nume": "1"
+      },
+      {
+        "no": 2,
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://upbolt.to/e/owvseno2h93y",
+        "default": false,
+        "post": "11198",
+        "nume": "2"
       }
     ],
     "oploverz_slugs": [
@@ -16246,8 +16312,8 @@
     "thumbnail": "https://i2.wp.com/samehadaku.li/wp-content/uploads/2026/12/01as-Kanata20kara.jpg?resize=247,350",
     "rating": "6.5",
     "votes": null,
-    "durasi": "23 Menit",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Adventure",
       "Fantasy",
@@ -16865,6 +16931,31 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/qlr888K8qaRG",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 12,
+        "title": "Kanata kara Episode 12",
+        "slug": "kanata-kara-episode-12",
+        "source": "https://anoboy.art/2026/12/kanata-kara-episode-12/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzivZQoPnhKehbdZz2-1Yofx96-XB9lRaX2R-bpWoaV90qv3325HE751LyiWZS5zsnjrfsfkxk857-IJL2zXojNS32HZ4w27gd0bNvdRBZ-IjFLIvt_O4eccgGJodp1uDQg0Sw",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
             "default": false,
             "source": "anoboy"
           }
@@ -20677,7 +20768,7 @@
     "rating": "8.3",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 10,
+    "episodes_count": 11,
     "genre": [
       "Action",
       "Adventure",
@@ -21439,72 +21530,62 @@
             "no": 8
           }
         ]
+      },
+      {
+        "episode": 11,
+        "title": "Dragon Ball Super: Beerus Episode 11",
+        "slug": "dragon-ball-super-beerus-episode-11",
+        "source": "https://samehadaku.ba/2026/12/20/dragon-ball-super-beerus-episode-11-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-20T17:00:28.321Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
+            "default": true,
+            "post": "11197",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
+            "default": false,
+            "post": "11197",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/81SdVFi74iQA",
+        "server": "hd-1",
+        "label": "HD-1",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
         "default": true,
-        "source": "anoboy"
+        "post": "11197",
+        "nume": "1"
       },
       {
         "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/EmH0PrGR0SjA",
+        "server": "hd-2",
+        "label": "HD-2",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
         "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/mkpP01aK8ngI",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/y4E4bsAaU5Q3",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwSEBd7mOLK8iZk6EvY42cq_53q2wspcrx1L_mj7WXY7Mqk1cV-5HdsJLdKsV3AlsCspfefdv_SHdhO6Vtj9l5t9H4xilygH64eUDP-1RDIkplvhMly1XaFhkrmIEDIFNdiqYZI",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/TlhFaMrTgn",
-        "default": false,
-        "source": "oploverz",
-        "no": 6
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/URFmewuEgh",
-        "default": false,
-        "source": "oploverz",
-        "no": 7
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/HockfagmQx",
-        "default": false,
-        "source": "oploverz",
-        "no": 8
+        "post": "11197",
+        "nume": "2"
       }
     ],
     "id": 53,
@@ -32506,7 +32587,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Tank%20Chair.jpg",
     "rating": "6.4",
     "votes": "",
-    "durasi": "12 eps",
+    "durasi": "24 Menit",
     "episodes_count": 12,
     "genre": [
       "Action",
