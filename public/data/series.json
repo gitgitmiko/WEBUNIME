@@ -103,8 +103,7 @@
         "default": false
       }
     ],
-    "id": 824,
-    "is_new": true
+    "id": 824
   },
   {
     "type": "series",
@@ -4960,8 +4959,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-true-love-disguise-2026-lk21.jpg",
     "rating": "9.0",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "9 eps · S.1",
+    "episodes_count": 9,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -5211,6 +5210,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "True Love in Disguise - Season 1 Episode 9 (2026)",
+        "slug": "true-love-disguise-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/true-love-disguise-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/vQWVCKCKW5_E2Z3LGOQIKA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/cR16Sas5g8adYvJa_FEg7A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/rJ4p8orZXY6gs7lJUYlZCg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -5218,21 +5247,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/xY-WfzEHlnBT0ZA7xu0ZBg",
+        "url": "https://videonode.de/iframe3/p2p/vQWVCKCKW5_E2Z3LGOQIKA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/S-5kJbMzBVYtjH8MrLE2Yg",
+        "url": "https://videonode.de/iframe3/cast/cR16Sas5g8adYvJa_FEg7A",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/A6eeMFkRTswFZCGXQpk9Dw",
+        "url": "https://videonode.de/iframe3/hydrax/rJ4p8orZXY6gs7lJUYlZCg",
         "default": false
       }
     ],
@@ -276805,8 +276834,8 @@
     "tahun": "2025",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2025/10/film-sheriff-country-2025-lk21.jpg",
     "rating": "6.2",
-    "durasi": "25 eps · S.2",
-    "episodes_count": 25,
+    "durasi": "27 eps · S.2",
+    "episodes_count": 27,
     "seasons_count": 2,
     "genre": [
       "Crime",
@@ -277685,6 +277714,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 7,
+        "title": "Sheriff Country - Season 2 Episode 7 (2025)",
+        "slug": "sheriff-country-season-2-episode-7-2025",
+        "source": "https://tv1.nontondrama.vip/sheriff-country-season-2-episode-7-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/vs11VeJM8jHg65Jj-_SQlg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/fw8jEpdV6RdMAFZetFBSYg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/DhrgquZAua5WknASU5baNg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "Sheriff Country - Season 2 Episode 8 (2025)",
+        "slug": "sheriff-country-season-2-episode-8-2025",
+        "source": "https://tv1.nontondrama.vip/sheriff-country-season-2-episode-8-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/pkaHp6ngvKrn4DEjmRUCJg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/3hDoW-bQc1KQUpPe2wOYyQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/tPMLHWFT2OlBTe4-buN8uw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -277692,21 +277781,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/a0Tm9TQGiGl13MxP5lCVTg",
+        "url": "https://videonode.de/iframe3/p2p/pkaHp6ngvKrn4DEjmRUCJg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/9a30GHntKlkSUPHMiA-M6g",
+        "url": "https://videonode.de/iframe3/cast/3hDoW-bQc1KQUpPe2wOYyQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/63OW7qqRZ4HNeyg64comGw",
+        "url": "https://videonode.de/iframe3/hydrax/tPMLHWFT2OlBTe4-buN8uw",
         "default": false
       }
     ],
