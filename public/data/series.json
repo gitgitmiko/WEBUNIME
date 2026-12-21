@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-last-note-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -256,6 +256,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "Last Note - Season 1 Episode 9 (2026)",
+        "slug": "last-note-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/last-note-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/yXw35lA15_HVvbtog2L97Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/b25-nudT1fZ6WGF1o4qPvw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Gh_t988Kwf1FUksnNkOmyA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "Last Note - Season 1 Episode 10 (2026)",
+        "slug": "last-note-season-1-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/last-note-season-1-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/FV5WclHjGcoK7JcA9iob6A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/KUK3wiYiOlcenGKZK6wkoQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/OCGFALMqEK-hnud3b31INg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -263,21 +323,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/JfqPLPk22xAmf6CD1TfAFw",
+        "url": "https://videonode.de/iframe3/p2p/FV5WclHjGcoK7JcA9iob6A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/jUvg4LlXwozpMHFoTCL3nA",
+        "url": "https://videonode.de/iframe3/cast/KUK3wiYiOlcenGKZK6wkoQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/nhg-l4LIKgjSYMeODkMcZw",
+        "url": "https://videonode.de/iframe3/hydrax/OCGFALMqEK-hnud3b31INg",
         "default": false
       }
     ],
