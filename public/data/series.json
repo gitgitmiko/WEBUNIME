@@ -71518,8 +71518,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-sword-silence-2026-lk21.jpg",
     "rating": "9.6",
-    "durasi": "11 eps · S.1",
-    "episodes_count": 11,
+    "durasi": "12 eps · S.1",
+    "episodes_count": 12,
     "seasons_count": 1,
     "genre": [
       "Action",
@@ -71860,6 +71860,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 12,
+        "title": "Sword & Silence - Season 1 Episode 12 (2026)",
+        "slug": "sword-silence-season-1-episode-12-2026",
+        "source": "https://tv1.nontondrama.vip/sword-silence-season-1-episode-12-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/yO_p_vyync5nqXuumTmYHQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/6GFtiavZ9Gczi75UiyZYtA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/hYAscI4DwCElPwZqSUWXww",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -71867,21 +71897,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/7EBjBPI82jX5aE9gwjiwQQ",
+        "url": "https://videonode.de/iframe3/p2p/yO_p_vyync5nqXuumTmYHQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/BDSxbZfGipfTJEnxu-HpqA",
+        "url": "https://videonode.de/iframe3/cast/6GFtiavZ9Gczi75UiyZYtA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/r8fLmmcOxUpedkZZWyKrrQ",
+        "url": "https://videonode.de/iframe3/hydrax/hYAscI4DwCElPwZqSUWXww",
         "default": false
       }
     ],
