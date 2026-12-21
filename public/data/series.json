@@ -6,8 +6,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/01/film-harry-potter-wizards-baking-2024-lk21.jpg",
     "rating": "7.3",
-    "durasi": "10 eps · S.2",
-    "episodes_count": 10,
+    "durasi": "11 eps · S.2",
+    "episodes_count": 11,
     "seasons_count": 2,
     "genre": [
       "Reality-TV"
@@ -316,6 +316,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 5,
+        "title": "Harry Potter: Wizards of Baking - Season 2 Episode 5 (2024)",
+        "slug": "harry-potter-wizards-baking-season-2-episode-5-2024",
+        "source": "https://tv1.nontondrama.vip/harry-potter-wizards-baking-season-2-episode-5-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/A07AK_OVt1IH_4iZE0_o1A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/7T_Jj6FC2cE9f8v6zXxW4g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Rukhq1rwfgozzABz460zjA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -323,21 +353,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/XwbZm74SIenQqqXBK_S9_w",
+        "url": "https://videonode.de/iframe3/p2p/A07AK_OVt1IH_4iZE0_o1A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/si4ywMQWEt9A2Kd92nQ1wA",
+        "url": "https://videonode.de/iframe3/cast/7T_Jj6FC2cE9f8v6zXxW4g",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/eGGC9HIQc065KlBnMrMhFw",
+        "url": "https://videonode.de/iframe3/hydrax/Rukhq1rwfgozzABz460zjA",
         "default": false
       }
     ],
