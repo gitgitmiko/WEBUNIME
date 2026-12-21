@@ -1,13 +1,88 @@
 [
   {
     "type": "series",
+    "nama": "The Thorn",
+    "judul": "The Thorn (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-thorn-2026-lk21.jpg",
+    "rating": "0.0",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Two childhood friends vow to become police officers after losing their families to criminals, but fate sends them down opposing paths.\n\nBintang Film: Charles Lin, Yan Zidong\n\nNegara: China",
+    "slug": "thorn-2026",
+    "source": "https://tv1.nontondrama.vip/thorn-2026",
+    "list_source": "https://tv13.lk21official.cc/thorn-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "The Thorn - Season 1 Episode 1 (2026)",
+        "slug": "thorn-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/thorn-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Fo6l2saaTydeVWLz62huYg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-DkLNfuymadHgU80QD77WA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/n-ii5WtHtANszFVvsE6rjg",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/Fo6l2saaTydeVWLz62huYg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/-DkLNfuymadHgU80QD77WA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/n-ii5WtHtANszFVvsE6rjg",
+        "default": false
+      }
+    ],
+    "id": 826,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Last Note",
     "judul": "Last Note (2026)",
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-last-note-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "10 eps · S.1",
-    "episodes_count": 10,
+    "durasi": "11 eps · S.1",
+    "episodes_count": 11,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -316,6 +391,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "Last Note - Season 1 Episode 11 (2026)",
+        "slug": "last-note-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/last-note-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/4KTRzawhigXIu0Nb8JeqIA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/YgP5P0sEd2Ubatl6RznEpw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/bOlm7HQDBWaQw_REHv-QiA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -323,21 +428,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/FV5WclHjGcoK7JcA9iob6A",
+        "url": "https://videonode.de/iframe3/p2p/4KTRzawhigXIu0Nb8JeqIA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/KUK3wiYiOlcenGKZK6wkoQ",
+        "url": "https://videonode.de/iframe3/cast/YgP5P0sEd2Ubatl6RznEpw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/OCGFALMqEK-hnud3b31INg",
+        "url": "https://videonode.de/iframe3/hydrax/bOlm7HQDBWaQw_REHv-QiA",
         "default": false
       }
     ],
