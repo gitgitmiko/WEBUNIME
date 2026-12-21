@@ -6,8 +6,8 @@
     "tahun": "2021",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/03/film-csi-vegas-2021-lk21-d21.jpg",
     "rating": "7.5",
-    "durasi": "35 eps · S.3",
-    "episodes_count": 35,
+    "durasi": "36 eps · S.3",
+    "episodes_count": 36,
     "seasons_count": 3,
     "genre": [
       "Drama",
@@ -1026,6 +1026,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 10,
+        "title": "CSI: Vegas - Season 3 Episode 10 (2021)",
+        "slug": "csi-vegas-season-3-episode-10-2021",
+        "source": "https://tv1.nontondrama.vip/csi-vegas-season-3-episode-10-2021",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/tA93bjBMoyAN13mZfKpSag",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/mYZU7ju0P3qJonkFqQbcEw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/IMh4vhGNcX_1k3gb81aSKw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1033,21 +1063,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/3Gi7c9U5Mo70FyKekFDMUQ",
+        "url": "https://videonode.de/iframe3/p2p/tA93bjBMoyAN13mZfKpSag",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/hzuJXfAoDESOos4u8_BX4A",
+        "url": "https://videonode.de/iframe3/cast/mYZU7ju0P3qJonkFqQbcEw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/p4Qm9GeDE5z6eugCenbkKw",
+        "url": "https://videonode.de/iframe3/hydrax/IMh4vhGNcX_1k3gb81aSKw",
         "default": false
       }
     ],
