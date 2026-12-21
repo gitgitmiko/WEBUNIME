@@ -6,8 +6,8 @@
     "tahun": "2021",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2023/03/film-csi-vegas-2021-lk21-d21.jpg",
     "rating": "7.5",
-    "durasi": "33 eps · S.3",
-    "episodes_count": 33,
+    "durasi": "35 eps · S.3",
+    "episodes_count": 35,
     "seasons_count": 3,
     "genre": [
       "Drama",
@@ -966,6 +966,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 8,
+        "title": "CSI: Vegas - Season 3 Episode 8 (2021)",
+        "slug": "csi-vegas-season-3-episode-8-2021",
+        "source": "https://tv1.nontondrama.vip/csi-vegas-season-3-episode-8-2021",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/YfbcM6CfnQpucHL7m3qfXw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/1Ruiz1LMk_cjL2Opo5fZcw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/0wJGdK6shGzP4SWGvXL3AQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episode": 9,
+        "title": "CSI: Vegas - Season 3 Episode 9 (2021)",
+        "slug": "csi-vegas-season-3-episode-9-2021",
+        "source": "https://tv1.nontondrama.vip/csi-vegas-season-3-episode-9-2021",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/3Gi7c9U5Mo70FyKekFDMUQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/hzuJXfAoDESOos4u8_BX4A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/p4Qm9GeDE5z6eugCenbkKw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -973,21 +1033,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/MfoVlFAsAYpXEoctxkILPw",
+        "url": "https://videonode.de/iframe3/p2p/3Gi7c9U5Mo70FyKekFDMUQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/ercaOperCJx01jsgjEDWoA",
+        "url": "https://videonode.de/iframe3/cast/hzuJXfAoDESOos4u8_BX4A",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/d847SnQ50uUdkUVQxBiHoQ",
+        "url": "https://videonode.de/iframe3/hydrax/p4Qm9GeDE5z6eugCenbkKw",
         "default": false
       }
     ],
