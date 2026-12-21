@@ -6,8 +6,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/01/film-harry-potter-wizards-baking-2024-lk21.jpg",
     "rating": "7.3",
-    "durasi": "2 eps · S.2",
-    "episodes_count": 7,
+    "durasi": "10 eps · S.2",
+    "episodes_count": 10,
     "seasons_count": 2,
     "genre": [
       "Reality-TV"
@@ -199,6 +199,36 @@
       },
       {
         "season": 2,
+        "episode": 1,
+        "title": "Harry Potter: Wizards of Baking - Season 2 Episode 1 (2024)",
+        "slug": "harry-potter-wizards-baking-season-2-episode-1-2024",
+        "source": "https://tv1.nontondrama.vip/harry-potter-wizards-baking-season-2-episode-1-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/b5mt__rAim9cqMVBhkxRsQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/lOo3Vc1At1kM2ePucktb9w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/YglbFfU8jm6-myqCUPmtBg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 2,
         "episode": 2,
         "title": "Harry Potter: Wizards of Baking - Season 2 Episode 2 (2024)",
         "slug": "harry-potter-wizards-baking-season-2-episode-2-2024",
@@ -226,6 +256,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 3,
+        "title": "Harry Potter: Wizards of Baking - Season 2 Episode 3 (2024)",
+        "slug": "harry-potter-wizards-baking-season-2-episode-3-2024",
+        "source": "https://tv1.nontondrama.vip/harry-potter-wizards-baking-season-2-episode-3-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/YPep_oDDLKepuG7ng7OH2A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/50LLgAXQuCckDsmm7xglGA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/pyV77UUIRX2tXJ1toBy4gA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episode": 4,
+        "title": "Harry Potter: Wizards of Baking - Season 2 Episode 4 (2024)",
+        "slug": "harry-potter-wizards-baking-season-2-episode-4-2024",
+        "source": "https://tv1.nontondrama.vip/harry-potter-wizards-baking-season-2-episode-4-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/XwbZm74SIenQqqXBK_S9_w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/si4ywMQWEt9A2Kd92nQ1wA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/eGGC9HIQc065KlBnMrMhFw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -233,26 +323,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/t-7ydHgAkUfENwRI3xKE_g",
+        "url": "https://videonode.de/iframe3/p2p/XwbZm74SIenQqqXBK_S9_w",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/tk5pSGfiR0b7ER1lbo8Sww",
+        "url": "https://videonode.de/iframe3/cast/si4ywMQWEt9A2Kd92nQ1wA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/G77vTwar9xjQWcvqQjFx1g",
+        "url": "https://videonode.de/iframe3/hydrax/eGGC9HIQc065KlBnMrMhFw",
         "default": false
       }
     ],
-    "id": 827,
-    "is_new": true
+    "id": 827
   },
   {
     "type": "series",
