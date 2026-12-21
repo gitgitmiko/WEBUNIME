@@ -6,8 +6,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/01/film-harry-potter-wizards-baking-2024-lk21.jpg",
     "rating": "7.3",
-    "durasi": "11 eps · S.2",
-    "episodes_count": 11,
+    "durasi": "13 eps · S.3",
+    "episodes_count": 13,
     "seasons_count": 2,
     "genre": [
       "Reality-TV"
@@ -346,6 +346,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 6,
+        "title": "Harry Potter: Wizards of Baking - Season 2 Episode 6 (2024)",
+        "slug": "harry-potter-wizards-baking-season-2-episode-6-2024",
+        "source": "https://tv1.nontondrama.vip/harry-potter-wizards-baking-season-2-episode-6-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/5uKaTg_5eF6lE0NensTc3g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/lcSk8n1B1Y5julaHzxNCMg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/bYaRueExDO0mEmg5K2bQQw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episode": 1,
+        "title": "Harry Potter: Wizards of Baking - Season 3 Episode 1 (2024)",
+        "slug": "harry-potter-wizards-baking-season-3-episode-1-2024",
+        "source": "https://tv1.nontondrama.vip/harry-potter-wizards-baking-season-3-episode-1-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/DxYJbgUhJZpBLleefB4bxg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/5R_6g_d6cXXmSmvoWyjE1A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/86FTveXUJMt2W--rtAke3w",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -353,21 +413,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/A07AK_OVt1IH_4iZE0_o1A",
+        "url": "https://videonode.de/iframe3/p2p/DxYJbgUhJZpBLleefB4bxg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/7T_Jj6FC2cE9f8v6zXxW4g",
+        "url": "https://videonode.de/iframe3/cast/5R_6g_d6cXXmSmvoWyjE1A",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Rukhq1rwfgozzABz460zjA",
+        "url": "https://videonode.de/iframe3/hydrax/86FTveXUJMt2W--rtAke3w",
         "default": false
       }
     ],
