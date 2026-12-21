@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-last-note-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -106,6 +106,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Last Note - Season 1 Episode 4 (2026)",
+        "slug": "last-note-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/last-note-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/k7TU5nUMtDM95lXouxAaYw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/0ml6-8nxBzrmfmubLsu70Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/GtOlkkmn7XPVeMnkY0fm3Q",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -113,21 +143,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/QK0klhTsR1g-DYjR9znpSg",
+        "url": "https://videonode.de/iframe3/p2p/k7TU5nUMtDM95lXouxAaYw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/V6KmvE5Tn5JkmQZTveFcLg",
+        "url": "https://videonode.de/iframe3/cast/0ml6-8nxBzrmfmubLsu70Q",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Pj7k6id0fAsttjXB28CzLw",
+        "url": "https://videonode.de/iframe3/hydrax/GtOlkkmn7XPVeMnkY0fm3Q",
         "default": false
       }
     ],
