@@ -63437,8 +63437,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-substitute-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "9 eps · S.1",
+    "episodes_count": 9,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -63689,6 +63689,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "The Substitute - Season 1 Episode 9 (2026)",
+        "slug": "substitute-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/substitute-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Uh9m3oj0MIsQ94zfTRJH9Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/s-OY5vMvHr8LwxcvbQwscA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/pS_aExmluzFGa5HaHLW9Lg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -63696,21 +63726,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/1-1n9x-8X31zVXL9vEdhfA",
+        "url": "https://videonode.de/iframe3/p2p/Uh9m3oj0MIsQ94zfTRJH9Q",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/Wzngtz4K90iWEAhvDU2Fpg",
+        "url": "https://videonode.de/iframe3/cast/s-OY5vMvHr8LwxcvbQwscA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/ylhaB6iqDBuL2YEmDdQUMA",
+        "url": "https://videonode.de/iframe3/hydrax/pS_aExmluzFGa5HaHLW9Lg",
         "default": false
       }
     ],
