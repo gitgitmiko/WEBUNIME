@@ -34804,7 +34804,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Mezametara%20Saikyou%20Soubi%20to%20Uchuusenmochi%20Datta%20node.jpg",
     "rating": "6.9",
     "votes": "",
-    "durasi": "12 eps",
+    "durasi": "23 Menit",
     "episodes_count": 12,
     "genre": [
       "Action",
@@ -41636,7 +41636,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Psyren.jpg",
     "rating": "7.1",
     "votes": "",
-    "durasi": "9 eps",
+    "durasi": "23 Menit",
     "episodes_count": 9,
     "genre": [
       "Action",
@@ -42158,7 +42158,7 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Tensei%20Goblin%20dakedo%20Shitsumon%20Aru.jpg",
     "rating": "6.8",
     "votes": "",
-    "durasi": "12 eps",
+    "durasi": "23 Menit",
     "episodes_count": 12,
     "genre": [
       "Fantasy",
@@ -42830,12 +42830,60 @@
             "nume": "2"
           },
           {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxCVig80zDhtxlgk-lTeUF1pP-0FDXbHb-Fbj6VJw2ttlq0evH0OlzM8M-PEDxgiS9SswgL8A5mgrH4JQMOH0kwialPKpse6BQFOVUHlv5neNdLEjdZgtTcqaBzydN2uaUnunE1",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxZIDDWRvC8KpR3hRoItcoBbQZJm6Hnm5XEVRfTDCRo4t3aEtMVdXjmULhR23JeylBBJ_4-q__qMd-5P4mMIPWlzo9lR3oi-tK1jvJeXmZeWL6zeMLMF7aHiynlClUyjM4SRQ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/RJrYjk2lEVKG",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/yRZU5CZv9FC2",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 7,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/anX8sRgKN1qF",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 8,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/ZkaKZVttJwiJ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/embed/FpRvt6Hb7E",
             "default": false,
             "source": "oploverz",
-            "no": 3
+            "no": 9
           }
         ]
       }
@@ -42860,12 +42908,60 @@
         "nume": "2"
       },
       {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxCVig80zDhtxlgk-lTeUF1pP-0FDXbHb-Fbj6VJw2ttlq0evH0OlzM8M-PEDxgiS9SswgL8A5mgrH4JQMOH0kwialPKpse6BQFOVUHlv5neNdLEjdZgtTcqaBzydN2uaUnunE1",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dxZIDDWRvC8KpR3hRoItcoBbQZJm6Hnm5XEVRfTDCRo4t3aEtMVdXjmULhR23JeylBBJ_4-q__qMd-5P4mMIPWlzo9lR3oi-tK1jvJeXmZeWL6zeMLMF7aHiynlClUyjM4SRQ",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/RJrYjk2lEVKG",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/yRZU5CZv9FC2",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 7,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/anX8sRgKN1qF",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 8,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/ZkaKZVttJwiJ",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
         "url": "https://filedon.co/embed/FpRvt6Hb7E",
         "default": false,
         "source": "oploverz",
-        "no": 3
+        "no": 9
       }
     ],
     "id": 72,
