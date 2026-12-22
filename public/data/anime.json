@@ -10633,8 +10633,8 @@
     "thumbnail": "https://i3.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791303844-5053-160339.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "2 eps",
-    "episodes_count": 2,
+    "durasi": "3 eps",
+    "episodes_count": 3,
     "genre": [
       "Adaptasi novel",
       "Isekai",
@@ -10701,6 +10701,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni “Kyouka Point” wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Episode 12",
+        "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaij-episode-12",
+        "source": "https://samehadaku.ba/2026/12/22/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-w-4/",
+        "date": "",
+        "released_at": "2026-12-22T16:30:21.838Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/dmyfennidelb",
+            "default": true,
+            "post": "11214",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/dmyfennidelb",
+            "default": false,
+            "post": "11214",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -10708,18 +10736,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://upbolt.to/e/k97jjeb4sx4a",
+        "url": "https://upbolt.to/e/dmyfennidelb",
         "default": true,
-        "post": "11122",
+        "post": "11214",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://upbolt.to/e/k97jjeb4sx4a",
+        "url": "https://upbolt.to/e/dmyfennidelb",
         "default": false,
-        "post": "11122",
+        "post": "11214",
         "nume": "2"
       }
     ],
@@ -33991,8 +34019,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Chii%20Fuyo.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "23 Menit",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Comedy",
@@ -34498,6 +34526,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/pj5b5n62oi72",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 12,
+        "title": "Chii Fuyo Episode 12",
+        "slug": "chii-fuyo-episode-12",
+        "source": "https://anoboy.art/2026/12/chii-fuyo-episode-12-selesai/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzkJU5fZqX0fKBEUwe6GcpOjeJKAha62MyUTec2gjItIRzd-ce-hEURcIGKlV4OZpxfvPHwybPmnBx3HXEEM05KenO44-82AI_-MeHSOJsCwetx1gzpEhWycnl4P8ErBojTtw",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxg-mROUDeFzzEqmW_X-I8Wnggp3l8pyOjSbqOJsnOyYR2gtbjvT7NN1dxpCMSpi31k82xZ_l2fxs-Roi2X_6IimmnxV_BeVDFL2YlLwWNeSaAOIUnAlaP0MkdCBg-sQj0Qzmnn",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/wFq98l46MzUj",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/C1AJReDc5V0t",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/6TfXWAtDKkTp",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/uNPBQ9b453iV",
             "default": false,
             "source": "anoboy"
           }
