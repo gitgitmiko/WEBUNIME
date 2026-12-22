@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-quiztopia-2026-lk21.jpg",
     "rating": "5.1",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -76,6 +76,96 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Quiztopia - Season 1 Episode 3 (2026)",
+        "slug": "quiztopia-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/quiztopia-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/xLXJxaYSYC23ZaYwka8PPg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/QJuRZyhvjvLRkZWO-on6IA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/l8V7sqd87XGabVntgP8Clw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Quiztopia - Season 1 Episode 4 (2026)",
+        "slug": "quiztopia-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/quiztopia-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/o3G1rCf6RyFPVWYUpV_zvA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/-WDqsBVTz-v5lr57uxWl8w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ODNmitdGnxJ6kS1NcA_jWg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Quiztopia - Season 1 Episode 5 (2026)",
+        "slug": "quiztopia-season-1-episode-5-2026",
+        "source": "https://tv1.nontondrama.vip/quiztopia-season-1-episode-5-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/k0uGuTkj1yPo_eDK65AH6Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/JX08z_5LTpCbWQtzVu8QIg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/M2LgeoVc3lsDT4tpPvCJYQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -83,26 +173,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/32To2rxdIW-DVRAIm3JUeQ",
+        "url": "https://videonode.de/iframe3/p2p/k0uGuTkj1yPo_eDK65AH6Q",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/0I9Np4up1YB4jLjY0Eotuw",
+        "url": "https://videonode.de/iframe3/cast/JX08z_5LTpCbWQtzVu8QIg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/cuwgGe9vKbkU6hjGn8onUw",
+        "url": "https://videonode.de/iframe3/hydrax/M2LgeoVc3lsDT4tpPvCJYQ",
         "default": false
       }
     ],
-    "id": 829,
-    "is_new": true
+    "id": 829
   },
   {
     "type": "series",
