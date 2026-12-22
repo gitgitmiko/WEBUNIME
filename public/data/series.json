@@ -433045,8 +433045,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/07/film-love-menu-2026-lk21.jpg",
     "rating": "7.8",
-    "durasi": "38 eps · S.1",
-    "episodes_count": 38,
+    "durasi": "39 eps · S.1",
+    "episodes_count": 39,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -434191,6 +434191,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 39,
+        "title": "Love on the Menu - Season 1 Episode 39 (2026)",
+        "slug": "love-menu-season-1-episode-39-2026",
+        "source": "https://tv1.nontondrama.vip/love-menu-season-1-episode-39-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/68qNyNHVDRBs5pn-Nz1FAw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/aaV0FEcy9DNxlIrHz3e5Aw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/qbplM3jiDbActtO3wXxkyg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -434198,21 +434228,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/XJ-rTWMJy79fg6Qs3xY-Sw",
+        "url": "https://videonode.de/iframe3/p2p/68qNyNHVDRBs5pn-Nz1FAw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/OF8CmcThT5YgallWDr7y0A",
+        "url": "https://videonode.de/iframe3/cast/aaV0FEcy9DNxlIrHz3e5Aw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Ph65hSdHgGGLyVhLMagrBg",
+        "url": "https://videonode.de/iframe3/hydrax/qbplM3jiDbActtO3wXxkyg",
         "default": false
       }
     ],
