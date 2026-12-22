@@ -1,5 +1,46 @@
 [
   {
+    "nama": "Jimmy",
+    "judul": "Jimmy (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-jimmy-2026-lk21.jpg",
+    "rating": "7.6",
+    "quality": "HD",
+    "durasi": "2j 0m",
+    "genre": [
+      "Drama",
+      "History"
+    ],
+    "sinopsis": "Sebuah gambaran tentang kehidupan aktor Amerika James Stewart, yang kisah inspiratifnya tentang keberanian, tujuan hidup, dan keyakinan akan memikat hati semua orang.\n\nBudget: $15,000,000\nWorldwide Gross: $2,081,851\n\nSubtitle: workkeerr\n\nSutradara: Aaron Burns\n\nBintang Film: KJ Apa, Jason Alexander, Max Casella, Sarah Drew, Julian Works\n\nNegara: United States\n\nVotes: 1.400\n\nRelease: 06 Nov 2026\n\nUpdated: 22 Dec 2026 17:10:02",
+    "slug": "jimmy-2026",
+    "source": "https://tv14.lk21official.cc/jimmy-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/jyXZ3JfUlJZSs5qMQYz7nw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/pX3fxQylslYkjSiR_wW1dA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/lOhLplvr82x4UnMC_mPzjA",
+        "default": false
+      }
+    ],
+    "id": 756,
+    "is_new": true
+  },
+  {
     "nama": "George Michael: The Faith Tour",
     "judul": "George Michael: The Faith Tour (2026)",
     "tahun": "2026",
@@ -37,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 754,
-    "is_new": true
+    "id": 754
   },
   {
     "nama": "Killing Castro",
@@ -78,8 +118,7 @@
         "default": false
       }
     ],
-    "id": 755,
-    "is_new": true
+    "id": 755
   },
   {
     "nama": "All of a Sudden",

@@ -10887,7 +10887,7 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791912505-7625-159669.jpg",
     "rating": "7.4",
     "votes": null,
-    "durasi": "3 eps",
+    "durasi": "25 Menit",
     "episodes_count": 3,
     "genre": [
       "Comedy",
@@ -23602,7 +23602,7 @@
     "rating": "6.92",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 11,
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Fantasy",
@@ -24321,13 +24321,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Tsuihou sareta Cheat Fuyo Majutsushi Episode 12",
+        "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-episode-12",
+        "source": "https://oploverz.xin/series/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-chii-fuyo/episode/12",
+        "date": "",
+        "released_at": "2026-12-22T17:29:10.433Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/lRw6bflrzr",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/QLHru0MMpn",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/lurwW9Ugqb",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/ZiRdP2KTIq",
+        "url": "https://filedon.co/embed/lRw6bflrzr",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -24335,7 +24369,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/M2Fz5CQNDh",
+        "url": "https://filedon.co/embed/QLHru0MMpn",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -24343,7 +24377,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/TOcyciObgU",
+        "url": "https://filedon.co/embed/lurwW9Ugqb",
         "default": false,
         "source": "oploverz",
         "no": 3
@@ -34677,8 +34711,8 @@
     "thumbnail": "https://anoboy.art/img/upload/01as-Battle%20Spirits%20Re%20Zekkai%20no%20Kuu.jpeg",
     "rating": "5.6",
     "votes": "",
-    "durasi": "24 Menit",
-    "episodes_count": 10,
+    "durasi": "11 eps",
+    "episodes_count": 11,
     "genre": [
       "Fantasy",
       "Historical"
@@ -35233,6 +35267,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/WGf0X6cjKiX7",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 11,
+        "title": "Battle Spirits [Re]: Zekkai no Kuu Episode 11",
+        "slug": "battle-spirits-re-zekkai-no-kuu-episode-11",
+        "source": "https://anoboy.art/2026/12/battle-spirits-re-zekkai-no-kuu-episode-11/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dww88vYt0HQAbrVwxKd1D6qSLaGvyHUxlwwICoW_lWGmsFslVaCXkgBd06m_lLwMmcULLmrMaAJuotV1zQijPxmLj8-JV6J47eZegUBw3ptYj1Wjk2_yURn5C1n7ZfeykvK_yY",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/hgoo2sMIIfXu",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/6sJGlPEZ2h5M",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/Z5mwXx3vepSV",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/7v5IynAy78Ru",
             "default": false,
             "source": "anoboy"
           }
