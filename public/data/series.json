@@ -1,6 +1,111 @@
 [
   {
     "type": "series",
+    "nama": "Quiztopia",
+    "judul": "Quiztopia (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-quiztopia-2026-lk21.jpg",
+    "rating": "5.1",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Di Jepang alternatif, seorang pembawa acara yang karismatik menyelenggarakan sebuah kuis mematikan di mana pemenangnya bisa mendapatkan apa pun yang diinginkan, sedangkan yang kalah harus membayar harga yang sangat mahal. Dunianya pun hancur berantakan ketika para pemberontak menargetkannya.\n\nSutradara: Teruyuki Yoshida\n\nBintang Film: Takayuki Yamada, Kana Kurashina, Riko Ishida, Koji Seto, Eiko Koike\n\nNegara: Japan\n\nVotes: 5",
+    "slug": "quiztopia-2026",
+    "source": "https://tv1.nontondrama.vip/quiztopia-2026",
+    "list_source": "https://tv14.lk21official.cc/quiztopia-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Quiztopia - Season 1 Episode 1 (2026)",
+        "slug": "quiztopia-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/quiztopia-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ZHxmmbaPRP7WJ42ydJUGWg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/IYPQqIhZTSpsLCxc2n4I1A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/VB1OfipCl9jmBHqK5eZ-yw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Quiztopia - Season 1 Episode 2 (2026)",
+        "slug": "quiztopia-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/quiztopia-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/32To2rxdIW-DVRAIm3JUeQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/0I9Np4up1YB4jLjY0Eotuw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/cuwgGe9vKbkU6hjGn8onUw",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/32To2rxdIW-DVRAIm3JUeQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/0I9Np4up1YB4jLjY0Eotuw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/cuwgGe9vKbkU6hjGn8onUw",
+        "default": false
+      }
+    ],
+    "id": 829,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "CSI: Vegas",
     "judul": "CSI: Vegas (2021)",
     "tahun": "2021",
