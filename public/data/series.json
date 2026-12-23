@@ -130756,8 +130756,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/10/film-nocturne-2026-lk21.jpg",
     "rating": "6.1",
-    "durasi": "9 eps · S.1",
-    "episodes_count": 9,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -131039,6 +131039,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "Nocturne - Season 1 Episode 10 (2026)",
+        "slug": "nocturne-season-1-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/nocturne-season-1-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/MvnB5jPt4MDa7dndSoapIA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/QZjeq-xqYlZJIsgrzaFYfw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/JV6ZsFLVXhVKIf3UqAI-Ag",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -131046,21 +131076,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/4ntGq-prh8x4yuLwQ87Rgg",
+        "url": "https://videonode.de/iframe3/p2p/MvnB5jPt4MDa7dndSoapIA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/PB_hSuw-xZxS1kNu2nhZVg",
+        "url": "https://videonode.de/iframe3/cast/QZjeq-xqYlZJIsgrzaFYfw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/BZLuhipWDzwUaPyKTOylDQ",
+        "url": "https://videonode.de/iframe3/hydrax/JV6ZsFLVXhVKIf3UqAI-Ag",
         "default": false
       }
     ],
