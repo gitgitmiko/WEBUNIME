@@ -64787,8 +64787,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-nine-six-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "9 eps · S.1",
+    "episodes_count": 9,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -65025,6 +65025,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "Nine to Six - Season 1 Episode 9 (2026)",
+        "slug": "nine-six-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/nine-six-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/T8DWRsZAFAN81Q61BOOkCA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/vZY32RKlEFBrkxxh_cRKCg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Fps_-5uiEano6hm-MIu27Q",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -65032,14 +65062,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/issDbBLozjuHqHOWquy0AA",
+        "url": "https://videonode.de/iframe3/p2p/T8DWRsZAFAN81Q61BOOkCA",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/vZY32RKlEFBrkxxh_cRKCg",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/E4NIee9OT35wH5aPKNjHZQ",
+        "url": "https://videonode.de/iframe3/hydrax/Fps_-5uiEano6hm-MIu27Q",
         "default": false
       }
     ],
