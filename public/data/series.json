@@ -6,8 +6,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2025/12/film-maxton-hall-the-world-between-us-2024-lk21.jpg",
     "rating": "7.5",
-    "durasi": "2 eps · S.3",
-    "episodes_count": 14,
+    "durasi": "16 eps · S.3",
+    "episodes_count": 16,
     "seasons_count": 3,
     "genre": [
       "Drama",
@@ -416,6 +416,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 3,
+        "episode": 3,
+        "title": "Maxton Hall: The World Between Us - Season 3 Episode 3 (2024)",
+        "slug": "maxton-hall-world-between-us-season-3-episode-3-2024",
+        "source": "https://tv1.nontondrama.vip/maxton-hall-world-between-us-season-3-episode-3-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/S3Mii3Bv6TUgv9by1xCL5A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/_7awirBNRBNtFnLFQ37kfg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/yWAUgLfBAqBQNWwKAfOrCw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 3,
+        "episode": 4,
+        "title": "Maxton Hall: The World Between Us - Season 3 Episode 4 (2024)",
+        "slug": "maxton-hall-world-between-us-season-3-episode-4-2024",
+        "source": "https://tv1.nontondrama.vip/maxton-hall-world-between-us-season-3-episode-4-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/4fRx0QLf9GHRdP2UWg4lJA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/QTmsdPdJkZ3Fj7_GDONsIg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8AQq10pYlJ0RaOb5CaJMCw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -423,26 +483,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/me_sfGhhHh56atNIuNthrg",
+        "url": "https://videonode.de/iframe3/p2p/4fRx0QLf9GHRdP2UWg4lJA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/Wj50eIjIeGVzIpjxAwTRHg",
+        "url": "https://videonode.de/iframe3/cast/QTmsdPdJkZ3Fj7_GDONsIg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/K68z3qcxgeEVHn6OxJQrzg",
+        "url": "https://videonode.de/iframe3/hydrax/8AQq10pYlJ0RaOb5CaJMCw",
         "default": false
       }
     ],
-    "id": 830,
-    "is_new": true
+    "id": 830
   },
   {
     "type": "series",
