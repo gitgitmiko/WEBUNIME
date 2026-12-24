@@ -1,6 +1,113 @@
 [
   {
     "type": "series",
+    "nama": "The Demon Master",
+    "judul": "The Demon Master (2018)",
+    "tahun": "2018",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-demon-master-2018-lk21.jpg",
+    "rating": "0.0",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ],
+    "sinopsis": "An Chu Xia and Han Qi Lu have a lot ups and downs in their relationship but end up getting engaged. A crisis hits the engaged couple on that day which later causes Qi Lu to lose his memory so he can’t remember his fiancee. What will Chu Xia do when her husband can't remember her?\n\nBintang Film: Jia Zhengyu, Yu Xintian, Li Cenyi\n\nNegara: China",
+    "slug": "demon-master-2018",
+    "source": "https://tv1.nontondrama.vip/demon-master-2018",
+    "list_source": "https://tv14.lk21official.cc/demon-master-2018",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "The Demon Master - Season 1 Episode 1 (2018)",
+        "slug": "demon-master-season-1-episode-1-2018",
+        "source": "https://tv1.nontondrama.vip/demon-master-season-1-episode-1-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/VYIEH6itlZDu6yhl-2EUMg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ZSoW9Vd6UIbYDDchjIIWPw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/X4RXSWgW_437qAZY0-Bsnw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "The Demon Master - Season 1 Episode 2 (2018)",
+        "slug": "demon-master-season-1-episode-2-2018",
+        "source": "https://tv1.nontondrama.vip/demon-master-season-1-episode-2-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/I5ckhPBU6UZdZXVcnqwjeA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/J4cp7bKlnnoAa3bERSTIcw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/GmhkObsPmUJYCRWHZx7aEA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/I5ckhPBU6UZdZXVcnqwjeA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/J4cp7bKlnnoAa3bERSTIcw",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/GmhkObsPmUJYCRWHZx7aEA",
+        "default": false
+      }
+    ],
+    "id": 831,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Maxton Hall: The World Between Us",
     "judul": "Maxton Hall: The World Between Us (2024)",
     "tahun": "2024",
