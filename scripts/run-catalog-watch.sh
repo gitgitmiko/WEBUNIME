@@ -73,5 +73,8 @@ fi
 # Simpan poster judul baru di server sebelum situs sumber sempat menghapusnya.
 log "cache poster"
 run node scripts/cache-posters.js || log "cache poster gagal"
+# Tandai link server episode terbaru yang mati, supaya player langsung memilih yang hidup.
+log "cek server player"
+run node scripts/check-player-health.js || log "cek server player gagal"
 log "selesai (fail=$fail)"
 exit "$fail"

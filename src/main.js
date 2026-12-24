@@ -1792,6 +1792,7 @@ async function openModal(movie, opts = {}) {
   movie = (await hydrateItem(movie)) || movie;
   activeMovie = movie;
   activeEpisode = null;
+  prefetchPlayerHealth(movie);
   const modal = $("#modal");
   const { story, facts } = parseSinopsisDetail(movie.sinopsis);
 
@@ -1877,6 +1878,7 @@ function closeModal() {
 
 let currentServerUrl = null;
 let embedRequestId = 0;
+let embedLoadTimer = null;
 
 function serverLabel(url) {
   const p = currentPlayers().find((x) => x.url === url);
@@ -2028,6 +2030,21 @@ async function showEmbed(url) {
     if (reqId !== embedRequestId || currentServerUrl !== url) return;
 
     applyPlayerFramePolicy(embedPath);
+    clearTimeout(embedLoadTimer);
+    frame.onload = () => {
+      if (reqId !== embedRequestId) return;
+      try {
+        // load milik about:blank (reset sebelumnya), bukan server baru
+        if (frame.contentWindow?.location?.href === "about:blank") return;
+      } catch {
+        /* lintas origin = halaman server sudah termuat */
+      }
+      clearTimeout(embedLoadTimer);
+      autoServerQueue = []; // sudah termuat: jangan pindah server sendiri lagi
+    };
+    embedLoadTimer = setTimeout(() => {
+      if (reqId === embedRequestId) tryNextAutoServer(url);
+    }, EMBED_LOAD_TIMEOUT_MS);
     frame.src = embedPath;
     frame.classList.remove("hidden");
     $("#playerPoster").classList.add("hidden");
@@ -2038,6 +2055,7 @@ async function showEmbed(url) {
   } catch (err) {
     if (reqId !== embedRequestId) return;
     console.error(err);
+    if (tryNextAutoServer(url)) return;
     $("#playerHint").textContent = `Gagal memuat player — coba ganti server. (${err.message})`;
     overlay.classList.remove("hidden");
     frame.classList.add("hidden");
@@ -2059,48 +2077,169 @@ function playerMatchText(player) {
   return `${player?.server || ""} ${player?.label || ""} ${player?.url || ""}`.toLowerCase();
 }
 
-/** Pilih server awal: film→Hydrax; anime→Wibufile 1080p. */
+/** Urutan resolusi: 1080 dulu (4K paling belakang di antara yang berlabel — berat untuk HP). */
+const RESOLUTION_ORDER = [1080, 720, 480, 360, 240, 2160];
+
+function playerResolution(player) {
+  const t = `${player?.label || ""} ${player?.server || ""}`.toLowerCase();
+  if (/\b4k\b|2160/.test(t)) return 2160;
+  const m = t.match(/\b(1080|720|480|360|240)\s*p?\b/);
+  if (m) return Number(m[1]);
+  if (/full\s*hd|\bfhd\b/.test(t)) return 1080;
+  return 0;
+}
+
+/** Host stabil sebagai penentu bila resolusi sama (film LK21 tidak berlabel resolusi). */
+function hostRank(movie, player) {
+  const text = playerMatchText(player);
+  if ((player?.server || "").toLowerCase() === "p2p") return 99;
+  const isAnimeType = movie?.type === "anime" || movie?.type === "anime-movie";
+  const order = isAnimeType
+    ? [/wibufile/, /blogspot|blogger/, /vip/]
+    : [/hydrax|abyss/, /turbovip/, /cast/];
+  const i = order.findIndex((re) => re.test(text));
+  return i < 0 ? order.length + (player?.default ? 0 : 1) : i;
+}
+
+/** Server diurutkan: hidup dulu, lalu resolusi terbaik, lalu host paling stabil. */
+function rankPlayers(movie, players) {
+  const resRank = (p) => {
+    const i = RESOLUTION_ORDER.indexOf(playerResolution(p));
+    return i < 0 ? RESOLUTION_ORDER.length : i;
+  };
+  return (players || [])
+    .map((p, i) => ({ p, i }))
+    .sort(
+      (a, b) =>
+        (playerHealth.get(a.p.url) === "dead") - (playerHealth.get(b.p.url) === "dead") ||
+        resRank(a.p) - resRank(b.p) ||
+        hostRank(movie, a.p) - hostRank(movie, b.p) ||
+        a.i - b.i,
+    )
+    .map(({ p }) => p);
+}
+
 function pickPreferredPlayer(movie, players) {
   if (!players?.length) return null;
   const forced = room?.media?.serverUrl && players.find((p) => p.url === room.media.serverUrl);
-  if (forced) return forced;
-  const isAnimeType =
-    movie?.type === "anime" || movie?.type === "anime-movie";
-  const prefer = (preds) => {
-    for (const pred of preds) {
-      const hit = players.find(pred);
-      if (hit) return hit;
-    }
-    return null;
-  };
+  return forced || rankPlayers(movie, players)[0];
+}
 
-  let picked = null;
-  if (isAnimeType) {
-    picked = prefer([
-      (p) => /wibufile/.test(playerMatchText(p)) && /1080/.test(playerMatchText(p)),
-      (p) => /wibufile/.test(playerMatchText(p)) && /720/.test(playerMatchText(p)),
-      (p) => /wibufile/.test(playerMatchText(p)),
-      (p) => /1080/.test(String(p.label || "")),
-      (p) => /blogspot|blogger/.test(playerMatchText(p)),
-      (p) => /vip/.test(playerMatchText(p)),
-    ]);
-  } else {
-    picked = prefer([
-      (p) => /hydrax|abyss/.test(playerMatchText(p)),
-      (p) => /turbovip/.test(playerMatchText(p)),
-      (p) => /cast/.test(playerMatchText(p)),
-    ]);
+/* ---------- Pilih server otomatis + cek server hidup ---------- */
+const playerHealth = new Map(); // url -> ok | dead | slow | unknown (dari /api/v1/player-health)
+const healthInflight = new Map();
+/** Tunggu hasil cek paling lama segini; lewat dari itu langsung putar urutan teratas. */
+const AUTO_HEALTH_WAIT_MS = 1200;
+/** Iframe tidak selesai dimuat dalam waktu ini → coba server berikutnya. */
+const EMBED_LOAD_TIMEOUT_MS = 15000;
+let autoServerQueue = [];
+let autoServerReq = 0;
+
+function defaultPlayerEpisode(movie) {
+  if (!isSeries(movie)) return null;
+  if (activeEpisode?.players?.length) return activeEpisode;
+  return [...episodeOptions(movie)].reverse().find((e) => e.players?.length) || null;
+}
+
+/** Cek beberapa kandidat teratas di server (hasil di-cache server & klien). */
+function fetchPlayerHealth(movie, episode, players) {
+  const urls = rankPlayers(movie, players)
+    .slice(0, 6)
+    .map((p) => p.url)
+    .filter((u) => u && !playerHealth.has(u));
+  if (!movie?.slug || !urls.length) return Promise.resolve();
+  const key = urls.join("|");
+  if (!healthInflight.has(key)) {
+    const req = fetch("/api/v1/player-health", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        collection: resolveCollection(movie),
+        slug: movie.slug,
+        episodeSlug: episode?.slug || null,
+        urls,
+      }),
+    })
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((d) => {
+        for (const [u, st] of Object.entries(d?.status || {})) playerHealth.set(u, st);
+      })
+      .catch(() => {})
+      .finally(() => healthInflight.delete(key));
+    healthInflight.set(key, req);
   }
+  return healthInflight.get(key);
+}
 
-  return (
-    picked ||
-    players.find(
-      (p) => p.default && (p.server || "").toLowerCase() !== "p2p"
-    ) ||
-    players.find((p) => (p.server || "").toLowerCase() !== "p2p") ||
-    players.find((p) => p.default) ||
-    players[0]
+/** Cek lebih dulu saat detail dibuka, supaya tombol Putar langsung jalan. */
+function prefetchPlayerHealth(movie) {
+  const ep = defaultPlayerEpisode(movie);
+  fetchPlayerHealth(movie, ep, ep?.players || movie?.players || []);
+}
+
+function setServerDropdownValue(url) {
+  const players = currentPlayers(activeMovie);
+  setNfDropdownValue(
+    $("#playerServerDropdown"),
+    "playerServerValue",
+    players.map((p) => ({ value: p.url, label: formatServerName(p) })),
+    url,
   );
+}
+
+function fillServerDropdown(players, selectedUrl) {
+  const wrap = $("#playerServerDropdown");
+  populateNfDropdown(wrap, {
+    valueId: "playerServerValue",
+    selectedValue: selectedUrl,
+    items: players.map((p) => ({ value: p.url, label: formatServerName(p) })),
+    onSelect: (url) => {
+      autoServerReq += 1; // batalkan pilihan otomatis yang masih menunggu
+      autoServerQueue = [];
+      selectServer(url);
+    },
+  });
+  wrap.classList.remove("hidden");
+}
+
+/** Pilih & putar server terbaik yang hidup; sisanya jadi antrean cadangan. */
+async function autoStartServer(movie, players, preferred = null) {
+  const reqId = ++autoServerReq;
+  autoServerQueue = [];
+  if (room) {
+    const pick = preferred || pickPreferredPlayer(movie, players);
+    setServerDropdownValue(pick.url);
+    selectServer(pick.url);
+    return;
+  }
+  const unchecked = players.some((p) => !playerHealth.has(p.url));
+  if (unchecked) {
+    $("#playerHint").textContent = "Mencari server terbaik…";
+    await Promise.race([
+      fetchPlayerHealth(movie, defaultPlayerEpisode(movie), players),
+      new Promise((r) => setTimeout(r, AUTO_HEALTH_WAIT_MS)),
+    ]);
+    if (reqId !== autoServerReq) return;
+  }
+  let ranked = rankPlayers(movie, players);
+  if (preferred && playerHealth.get(preferred.url) !== "dead") {
+    ranked = [preferred, ...ranked.filter((p) => p !== preferred)];
+  }
+  const alive = ranked.filter((p) => playerHealth.get(p.url) !== "dead");
+  const list = alive.length ? alive : ranked;
+  autoServerQueue = list.slice(1).map((p) => p.url);
+  setServerDropdownValue(list[0].url);
+  selectServer(list[0].url);
+}
+
+/** Server sekarang gagal → lanjut ke cadangan berikutnya (hanya saat dipilih otomatis). */
+function tryNextAutoServer(failedUrl) {
+  if (room || currentServerUrl !== failedUrl || !autoServerQueue.length) return false;
+  const next = autoServerQueue.shift();
+  setServerDropdownValue(next);
+  selectServer(next);
+  $("#playerHint").textContent = `${serverLabel(failedUrl)} gagal — mencoba ${serverLabel(next)}…`;
+  return true;
 }
 
 function setupServers(movie) {
@@ -2114,20 +2253,9 @@ function setupServers(movie) {
     return false;
   }
 
-  const initial = pickPreferredPlayer(movie, players);
-
-  populateNfDropdown(wrap, {
-    valueId: "playerServerValue",
-    selectedValue: initial.url,
-    items: players.map((p) => ({
-      value: p.url,
-      label: formatServerName(p),
-    })),
-    onSelect: (url) => selectServer(url),
-  });
-
-  wrap.classList.remove("hidden");
-  selectServer(initial.url);
+  const ranked = rankPlayers(movie, players);
+  fillServerDropdown(ranked, pickPreferredPlayer(movie, players).url);
+  autoStartServer(movie, ranked);
   return true;
 }
 
@@ -2161,7 +2289,11 @@ function pickContinuityPlayer(players, preferredUrl, preferredServer) {
   }
   const key = String(preferredServer || "").toLowerCase();
   if (key) {
-    const sameServer = players.find((p) => (p.server || "").toLowerCase() === key);
+    // Host sama (mis. "mega") punya beberapa resolusi: ambil yang terbaik.
+    const sameServer = rankPlayers(
+      activeMovie,
+      players.filter((p) => (p.server || "").toLowerCase() === key),
+    )[0];
     if (sameServer) return sameServer;
   }
   return pickPreferredPlayer(activeMovie, players);
@@ -2247,20 +2379,11 @@ function goToEpisode(slug, { auto = false } = {}) {
   }
 
   const pick = pickContinuityPlayer(players, preferredUrl, preferredServer);
-  populateNfDropdown($("#playerServerDropdown"), {
-    valueId: "playerServerValue",
-    selectedValue: pick.url,
-    items: players.map((p) => ({
-      value: p.url,
-      label: formatServerName(p),
-    })),
-    onSelect: (url) => selectServer(url),
-  });
-  $("#playerServerDropdown").classList.remove("hidden");
+  fillServerDropdown(rankPlayers(show, players), pick.url);
+  autoStartServer(show, players, pick);
   if (auto) {
     $("#playerHint").textContent = `Auto next → ${episodeLabel(ep)}`;
   }
-  selectServer(pick.url);
   recordWatchHistory(show);
   renderEpisodeList(show, ep.slug);
   return true;
@@ -2396,6 +2519,9 @@ function closePlayer() {
   player.classList.remove("is-playing", "is-embed");
   currentServerUrl = null;
   autoNextArmed = false;
+  autoServerReq += 1;
+  autoServerQueue = [];
+  clearTimeout(embedLoadTimer);
   clearTimeout(epNavPinTimer);
   clearEmbed();
   clearInterval(playerTimer);

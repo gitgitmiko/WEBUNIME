@@ -12,6 +12,7 @@ import {
 import { createCatalogReadRouter } from "./catalog-api.js";
 import { catalogBackend } from "./catalog-source.js";
 import { createImageCacheRouter } from "./image-cache.js";
+import { createPlayerHealthRouter } from "./player-health.js";
 import { createUserLibraryRouter } from "./user-library-api.js";
 import { ensureUserLibrarySchema } from "./user-library.js";
 import { createWatchPartyRouter, initWatchParty } from "./watch-party.js";
@@ -62,6 +63,7 @@ app.use(createLoginGuard());
 app.use("/api/v1", createCatalogReadRouter());
 app.use("/api/v1", createUserLibraryRouter());
 app.use("/api/v1", createWatchPartyRouter());
+app.use("/api/v1", createPlayerHealthRouter());
 app.use(embedProxyMiddleware);
 
 app.use(
