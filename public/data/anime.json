@@ -11645,8 +11645,8 @@
     "thumbnail": "https://i1.wp.com/animasu.love/wp-content/uploads/2026/10/159754.jpg",
     "rating": "8.4",
     "votes": null,
-    "durasi": "23 Menit",
-    "episodes_count": 2,
+    "durasi": "3 eps",
+    "episodes_count": 3,
     "genre": [
       "Comedy",
       "Romance",
@@ -11786,6 +11786,31 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/K4U53ntMkKyo",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 13,
+        "title": "Koori no Jouheki Season 2 Episode 13",
+        "slug": "koori-no-jouheki-s2-episode-13",
+        "source": "https://anoboy.art/2026/12/koori-no-jouheki-season-2-episode-13-selesai/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw7KstJ5DVC52Hu4cIoAtWA9vt629RzCqil5Kxkne2twTA7fcWNvY6sTTVuZHOOpTfNhEz2ibV-_32cFSfsQ6jnY-wlXLqN_OjG51QLmZKbP-gxlo6vm_yZuWtwvpMcK1by-AE",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxcCrExOURzDBmgrOwOTOX2myBbAclznjsr9DOYM5CjmS6D33GapSjorUmZUC0dZa5l8ZRj-cAI0eZ5NXKpl2vAiPsbwvwjQXtnf_d0x4L3pb55msPMzDKkO-xXBBWbrypz279_",
             "default": false,
             "source": "anoboy"
           }
@@ -164768,7 +164793,7 @@
     "rating": "7.02",
     "votes": 5657,
     "durasi": "23 Menit",
-    "episodes_count": 25,
+    "episodes_count": 26,
     "genre": [
       "Action",
       "Adventure",
@@ -166634,56 +166659,34 @@
             "no": 6
           }
         ]
+      },
+      {
+        "episode": 26,
+        "title": "Tsuihou sareta Tensei Juukishi wa Game Episode 26",
+        "slug": "tsuihou-sareta-tensei-juukishi-wa-game-episode-26",
+        "source": "https://oploverz.xin/series/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru/episode/26",
+        "date": "",
+        "released_at": "2026-12-24T16:25:13.397Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/7g9GOP5Ehr",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
       }
     ],
     "players": [
       {
-        "no": 1,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dzXb7c-Fw7cbNHmMDhMKseO08bGxYGd8TWJEndytu8y-yIG_L93VV5kU0dB4dcETD1dLeqaDDibldDCWNLigdzrafDhxmDGBAly6R4mYEVIK_Ly7Spz3cTHcu5ZFnUhPsSpdyQG",
-        "default": true,
-        "source": "anoboy"
-      },
-      {
-        "no": 2,
-        "server": "anoboy",
-        "label": "Anoboy YUP 720p",
-        "url": "https://www.yourupload.com/embed/v35Yjku3qF54",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy YUP 480p",
-        "url": "https://www.yourupload.com/embed/yuaLn5CU1B31",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 4,
-        "server": "anoboy",
-        "label": "Anoboy YUP 360p",
-        "url": "https://www.yourupload.com/embed/6a554xr3cD6p",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "no": 5,
-        "server": "anoboy",
-        "label": "Anoboy YUP 240p",
-        "url": "https://www.yourupload.com/embed/nRa2Qsuia7ou",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
-        "url": "https://filedon.co/embed/nEOS290tD0",
-        "default": false,
+        "url": "https://filedon.co/embed/7g9GOP5Ehr",
+        "default": true,
         "source": "oploverz",
-        "no": 6
+        "no": 1
       }
     ],
     "id": 143,
