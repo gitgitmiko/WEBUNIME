@@ -36329,8 +36329,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-loveless-heroine-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "8 eps · S.1",
+    "episodes_count": 8,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -36505,6 +36505,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Loveless Heroine - Season 1 Episode 7 (2026)",
+        "slug": "loveless-heroine-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/loveless-heroine-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/N958NGe_W-0PCXtClrbjRQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/n7DWE_WM8HXJDSd4kT-GLw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/xjC1t8Ao2zMEQ_Jp9LLabA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 8,
+        "title": "Loveless Heroine - Season 1 Episode 8 (2026)",
+        "slug": "loveless-heroine-season-1-episode-8-2026",
+        "source": "https://tv1.nontondrama.vip/loveless-heroine-season-1-episode-8-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/3w98Nwf4pXNn4WnzWED7-Q",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/i6bFFoJ6_fax9TI6PagFkQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/V9-Te91AavFLdoTXxmu6dQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -36512,14 +36572,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/qO__ESCVY9s7G6GTl3QwVw",
+        "url": "https://videonode.de/iframe3/p2p/3w98Nwf4pXNn4WnzWED7-Q",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/i6bFFoJ6_fax9TI6PagFkQ",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/wvTeRyGg1t3kwTe9wlqT_A",
+        "url": "https://videonode.de/iframe3/hydrax/V9-Te91AavFLdoTXxmu6dQ",
         "default": false
       }
     ],
