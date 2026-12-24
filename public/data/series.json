@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tall-tales-murder-2026-lk21.jpg",
     "rating": "6.5",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -48,6 +48,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Tall Tales & Murder - Season 1 Episode 2 (2026)",
+        "slug": "tall-tales-murder-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/tall-tales-murder-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Jy4GfGhKl_7WVR-p0yokKw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/6eP167Q7HFEO2awTDAxkug",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/NoHqiIlWlXfZHXnshUIzOw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Tall Tales & Murder - Season 1 Episode 3 (2026)",
+        "slug": "tall-tales-murder-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/tall-tales-murder-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/mhAe_bqwXlcHfNsbpr37zw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/xlVjM_--xmTWZFb4QGDm8Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/pPX-rzH8YrTM8KBQkap76g",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -55,26 +115,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/qhMumKauUkxAhdauPcj7yA",
+        "url": "https://videonode.de/iframe3/p2p/mhAe_bqwXlcHfNsbpr37zw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/Lg_eJ2VC6R6jGBvlPDSebw",
+        "url": "https://videonode.de/iframe3/cast/xlVjM_--xmTWZFb4QGDm8Q",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/ZKLHBt_wyeN5YqJ_Lj3EUA",
+        "url": "https://videonode.de/iframe3/hydrax/pPX-rzH8YrTM8KBQkap76g",
         "default": false
       }
     ],
-    "id": 833,
-    "is_new": true
+    "id": 833
   },
   {
     "type": "series",
