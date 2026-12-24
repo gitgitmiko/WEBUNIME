@@ -6,8 +6,8 @@
     "tahun": "2018",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-this-love-checkmate-2018-lk21.jpg",
     "rating": "6.6",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Comedy"
@@ -76,6 +76,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Is this Love Checkmate!? - Season 1 Episode 3 (2018)",
+        "slug": "this-love-checkmate-season-1-episode-3-2018",
+        "source": "https://tv1.nontondrama.vip/this-love-checkmate-season-1-episode-3-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/bpkHLvJdZte0zGM4G9jZUQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Y4ek6UkrBlvAOHjr5axeSw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/nEx3tyCHDynSWa7bVTqCtg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Is this Love Checkmate!? - Season 1 Episode 4 (2018)",
+        "slug": "this-love-checkmate-season-1-episode-4-2018",
+        "source": "https://tv1.nontondrama.vip/this-love-checkmate-season-1-episode-4-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Mh15tsiCUSIbxgOgHTst6g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/IJb4H3bZuxLA5NATi99njw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/o74aS5bbmhqlMv5PMxFB8A",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -83,26 +143,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/ovewg-A9-dPFaNl1rA679g",
+        "url": "https://videonode.de/iframe3/p2p/Mh15tsiCUSIbxgOgHTst6g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/qxupJeyPpcQqOzkOx79Gaw",
+        "url": "https://videonode.de/iframe3/cast/IJb4H3bZuxLA5NATi99njw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/BSvJmRoPqHfh5w2ren2fjA",
+        "url": "https://videonode.de/iframe3/hydrax/o74aS5bbmhqlMv5PMxFB8A",
         "default": false
       }
     ],
-    "id": 832,
-    "is_new": true
+    "id": 832
   },
   {
     "type": "series",
