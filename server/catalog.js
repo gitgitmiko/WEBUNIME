@@ -1,5 +1,7 @@
+import { isDeepStrictEqual } from "node:util";
 import { getPool } from "./db.js";
 import {
+  ITEM_COLLECTIONS,
   itemMeta,
   itemSlug,
   isDocName,
@@ -12,6 +14,20 @@ function payloadJson(value) {
   return JSON.stringify(value);
 }
 
+/**
+ * Slug yang isinya berubah, bila daftar dan urutan judul sama dengan di database; null = koleksi harus ditulis ulang
+ * (urutan tampil = urutan id, jadi judul baru di tengah/atas tidak bisa sekadar disisipkan).
+ */
+export function changedSlugs(rows, bySlug) {
+  const slugs = [...bySlug.keys()];
+  if (rows.length !== slugs.length || rows.some((r, i) => r.slug !== slugs[i])) return null;
+  // Lewat JSON dulu: undefined dan semacamnya hilang, sama seperti yang tersimpan.
+  return rows
+    .filter((r) => !isDeepStrictEqual(parsePayload(r.payload), JSON.parse(payloadJson(bySlug.get(r.slug)))))
+    .map((r) => r.slug);
+}
+
+/** Samakan koleksi dengan `items`, hanya menulis yang berubah: impor jalan tiap 30 menit dan tiap tulisan masuk binlog. */
 export async function replaceCollection(collection, items) {
   if (!isItemCollection(collection)) {
     throw new Error(`Koleksi tidak dikenal: ${collection}`);
@@ -22,7 +38,7 @@ export async function replaceCollection(collection, items) {
 
   const pool = getPool();
   const conn = await pool.getConnection();
-  let upserted = 0;
+  let written = 0;
   // Dedup by slug (entry terakhir menang) — feed latest kadang dobel
   const bySlug = new Map();
   for (const item of items) {
@@ -33,25 +49,29 @@ export async function replaceCollection(collection, items) {
 
   try {
     await conn.beginTransaction();
-    await conn.execute(`DELETE FROM catalog_items WHERE collection = ?`, [collection]);
+    const [rows] = await conn.query(
+      `SELECT id, slug, payload FROM catalog_items WHERE collection = ? FOR UPDATE`,
+      [collection]
+    );
+    rows.sort((x, y) => x.id - y.id); // bukan ORDER BY: payload besar menghabiskan sort buffer MySQL
+    const changed = changedSlugs(rows, bySlug);
+    if (!changed) await conn.execute(`DELETE FROM catalog_items WHERE collection = ?`, [collection]);
 
-    for (const [slug, item] of bySlug) {
+    for (const slug of changed ?? bySlug.keys()) {
+      const item = bySlug.get(slug);
       const meta = itemMeta(item);
+      const values = [meta.title, meta.year, meta.thumbnail, meta.rating, payloadJson(item), collection, slug];
       await conn.execute(
-        `INSERT INTO catalog_items
-          (collection, slug, title, year, thumbnail, rating, payload)
-         VALUES (?, ?, ?, ?, ?, ?, CAST(? AS JSON))`,
-        [
-          collection,
-          slug,
-          meta.title,
-          meta.year,
-          meta.thumbnail,
-          meta.rating,
-          payloadJson(item),
-        ]
+        changed
+          ? `UPDATE catalog_items
+                SET title = ?, year = ?, thumbnail = ?, rating = ?, payload = CAST(? AS JSON)
+              WHERE collection = ? AND slug = ?`
+          : `INSERT INTO catalog_items
+              (title, year, thumbnail, rating, payload, collection, slug)
+             VALUES (?, ?, ?, ?, CAST(? AS JSON), ?, ?)`,
+        values
       );
-      upserted += 1;
+      written += 1;
     }
     await conn.commit();
   } catch (err) {
@@ -60,7 +80,7 @@ export async function replaceCollection(collection, items) {
   } finally {
     conn.release();
   }
-  return { collection, count: upserted };
+  return { collection, count: bySlug.size, written };
 }
 
 export async function putDoc(name, payload) {
@@ -320,9 +340,9 @@ export async function searchCatalog({ q = "", limit = 40 } = {}) {
     `SELECT id, collection FROM catalog_items
      WHERE collection NOT IN ('anime-latest', 'series-latest')
        AND (title LIKE ? OR slug LIKE ?)
-     ORDER BY id ASC
+     ORDER BY FIELD(collection, ?), id ASC
      LIMIT ?`,
-    [like, like, safeLimit]
+    [like, like, ITEM_COLLECTIONS, safeLimit]
   );
   const rows = await payloadsByIds(
     pool,

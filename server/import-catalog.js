@@ -29,7 +29,7 @@ async function importFile(name, kind) {
   if (kind === "items") {
     if (!Array.isArray(data)) throw new Error(`${name}.json harus array`);
     const r = await replaceCollection(name, data);
-    console.log(`OK items ${name}: ${r.count}`);
+    console.log(`OK items ${name}: ${r.count} (${r.written} ditulis)`);
     return r;
   }
   const r = await putDoc(name, data);
