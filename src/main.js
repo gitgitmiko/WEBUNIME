@@ -4316,6 +4316,14 @@ function showRoomsError(err) {
 }
 
 function bindRooms() {
+  // Server dipilih otomatis; daftar server disembunyikan kecuali pengguna membukanya.
+  $("#playerServerToggle")?.addEventListener("click", (e) => {
+    const on = $("#player").classList.toggle("show-servers");
+    e.currentTarget.setAttribute("aria-pressed", on ? "true" : "false");
+    e.currentTarget.title = on ? "Sembunyikan pilihan server" : "Tampilkan pilihan server";
+    if (!on) closeNfDropdowns();
+  });
+
   $("#playerPartyBtn")?.addEventListener("click", () => {
     startRoomFromPlayer().catch((err) => {
       console.error(err);
