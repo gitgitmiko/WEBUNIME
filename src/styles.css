@@ -4779,3 +4779,101 @@ body.is-searching .search-results {
     transform: scale(0.95);
   }
 }
+
+/* ---------- PLAYER: info tayangan & layout HP potret ---------- */
+.player-info {
+  display: none;
+}
+
+@media (max-width: 720px) and (orientation: portrait) {
+  .player {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* Video 16:9 di atas, bukan kotak setinggi layar dengan bingkai hitam besar. */
+  .player-stage {
+    flex: 0 0 auto;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 0;
+    overflow: visible;
+  }
+
+  .player-frame,
+  .player-poster,
+  .room-lock {
+    border-radius: inherit;
+  }
+
+  .player-poster {
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .play-circle {
+    width: 64px;
+    height: 64px;
+  }
+
+  .play-circle svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .player-hint {
+    font-size: 0.75rem;
+  }
+
+  /* Navigasi episode di bawah video, selalu terlihat (tak ada hover di HP). */
+  .player-ep-nav:not(.hidden) {
+    top: calc(100% + 0.75rem);
+    bottom: auto;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .player-ep-btn span,
+  .player-auto-next-label {
+    display: inline;
+  }
+
+  .player-ep-btn,
+  .player-auto-next {
+    padding: 0.5rem 0.9rem;
+  }
+
+  .player-info {
+    display: block;
+    padding: 1.1rem 1rem 2rem;
+  }
+
+  .player:has(#playerEpNav:not(.hidden)) .player-info {
+    padding-top: 4.5rem;
+  }
+
+  .player-info-title {
+    margin: 0 0 0.35rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .player-info-meta {
+    margin: 0 0 0.8rem;
+    color: rgba(244, 244, 245, 0.7);
+    font-size: 0.82rem;
+  }
+
+  .player-info-meta:empty,
+  .player-info-desc:empty {
+    display: none;
+  }
+
+  .player-info-desc {
+    margin: 0;
+    color: rgba(244, 244, 245, 0.82);
+    font-size: 0.88rem;
+    line-height: 1.55;
+    white-space: pre-line;
+  }
+}

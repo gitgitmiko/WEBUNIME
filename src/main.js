@@ -1420,6 +1420,12 @@ function playerEpisodeSuffix(ep, item = activeMovie) {
   return ep.title ? ` · ${ep.title}` : "";
 }
 
+/** Label ringkas dropdown player: judul series sudah ada di bar atas. */
+function playerEpisodeLabel(ep) {
+  if (ep?.episode == null) return episodeLabel(ep);
+  return ep.season != null && ep.season !== "" ? `S${ep.season} · Episode ${ep.episode}` : `Episode ${ep.episode}`;
+}
+
 function episodeListCopy(ep) {
   const primary = ep.episode != null ? `Episode ${ep.episode}` : episodeLabel(ep);
   const raw = String(ep.title || "")
@@ -2174,7 +2180,7 @@ function syncEpisodeDropdown(slug) {
   if (!wrap || wrap.classList.contains("hidden")) return;
   const valueEl = $("#playerEpisodeValue");
   const ep = getEpisodeBySlug(activeMovie, slug);
-  if (valueEl) valueEl.textContent = episodeLabel(ep);
+  if (valueEl) valueEl.textContent = playerEpisodeLabel(ep);
   $$("#playerEpisodeMenu .nf-dropdown-option").forEach((btn) => {
     const on = btn.dataset.value === slug;
     btn.classList.toggle("is-active", on);
@@ -2337,7 +2343,7 @@ function setupPlayerEpisodes(movie) {
     selectedValue: pick.slug,
     items: eps.map((ep) => ({
       value: ep.slug,
-      label: episodeLabel(ep),
+      label: playerEpisodeLabel(ep),
     })),
     onSelect: (slug) => goToEpisode(slug),
   });
@@ -2361,6 +2367,9 @@ async function openPlayer(movie) {
   const player = $("#player");
   $("#playerTitle").textContent = `${movie.nama}${playerEpisodeSuffix(activeEpisode, movie)}`;
   $("#playerPoster").style.backgroundImage = cssUrl(imgSrc(movie.thumbnail));
+  $("#playerInfoTitle").textContent = movie.judul || movie.nama || "";
+  $("#playerInfoMeta").textContent = metaLine(movie).replace(/^.*?Cocok untukmu · /, movie.rating ? `★ ${movie.rating} · ` : "");
+  $("#playerInfoDesc").textContent = parseSinopsisDetail(movie.sinopsis).story || shortSinopsis(movie.sinopsis);
   $("#playerPoster").classList.remove("hidden");
   $(".player-overlay", player).classList.remove("hidden");
   $("#playerProgress").classList.remove("hidden");
