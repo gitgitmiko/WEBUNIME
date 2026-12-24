@@ -23641,5 +23641,27 @@
         "default": false
       }
     ]
+  },
+  "when-evil-lurks-2023": {
+    "slug": "when-evil-lurks-2023",
+    "film": "When Evil Lurks (2023)",
+    "source": "https://tv14.lk21official.cc/when-evil-lurks-2023",
+    "scraped_at": "2026-12-24T14:54:59.685Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/9jwkv5-5t6U1zJ7Np41IVg",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/Itv4_kllRDGvX45dI79XsA",
+        "default": false
+      }
+    ]
   }
 }
