@@ -35117,8 +35117,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-one-all-all-murder-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Mystery"
@@ -35217,6 +35217,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "One for All, All for Murder - Season 1 Episode 4 (2026)",
+        "slug": "one-all-all-murder-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/one-all-all-murder-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/sKaUiIt5VpfGxdxWC17dMA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/AnoczCQVk09a-UWgMumyHQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/tJzWkdTmhNTnrleSY-U4VQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -35224,21 +35254,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/2JlBlUz6JQ46ydURWXiHJQ",
+        "url": "https://videonode.de/iframe3/p2p/sKaUiIt5VpfGxdxWC17dMA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/Qk_MPJbZWh7uufZDSiZQMQ",
+        "url": "https://videonode.de/iframe3/cast/AnoczCQVk09a-UWgMumyHQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/msX3ndWkeTJRs-9ob8B7_A",
+        "url": "https://videonode.de/iframe3/hydrax/tJzWkdTmhNTnrleSY-U4VQ",
         "default": false
       }
     ],
