@@ -11540,8 +11540,8 @@
     "thumbnail": "https://i1.wp.com/animasu.love/wp-content/uploads/2026/07/158711.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "2 eps",
-    "episodes_count": 2,
+    "durasi": "3 eps",
+    "episodes_count": 3,
     "genre": [
       "Adaptasi komik",
       "Berjuang",
@@ -11612,26 +11612,72 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 26,
+        "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru Episode 26",
+        "slug": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru-episode-26",
+        "source": "https://samehadaku.ba/2026/12/25/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru-episode-26-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-25T12:30:24.480Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "blogger",
+            "label": "Blogger 480p",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw3FfaawH5k5GijddF6j1Uzw3I5b3Czb_4XCVUlqxyycgZZUR0_CuG2UJI5InecXpRzZ9qJnOGKm6IdZsHHsd0Q0Td7wsLO5s_HqaDfsUdZYBlPQHQa7d9WqYKrLb3TlOtGbe8",
+            "default": true,
+            "post": "11227",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/YipViQ5Q#dBWYk_bZ_JP9TEd0ylAp7dLQl7VUwcJ-YhmX3cAhajw",
+            "default": false,
+            "post": "11227",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "abyssplayer",
+            "label": "Abyssplayer 1080p",
+            "url": "https://player.abyssplayer.com/-0-BSQm3r",
+            "default": false,
+            "post": "11227",
+            "nume": "3"
+          }
+        ]
       }
     ],
     "players": [
       {
         "no": 1,
-        "server": "hd-1",
-        "label": "HD-1",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwxdCrRxXx1S79aKiQbZFgN2gNCQAck3J7JFn-Xn8bplnM-Rqzj1ef0CefrOw0lBwZ0xypm0zp-hDz_cQJ2wRreePy3iOx130QfB-uS0WmFW7zRgyurj5VP0nHSG1BXbBt1bs6J",
+        "server": "blogger",
+        "label": "Blogger 480p",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dw3FfaawH5k5GijddF6j1Uzw3I5b3Czb_4XCVUlqxyycgZZUR0_CuG2UJI5InecXpRzZ9qJnOGKm6IdZsHHsd0Q0Td7wsLO5s_HqaDfsUdZYBlPQHQa7d9WqYKrLb3TlOtGbe8",
         "default": true,
-        "post": "11148",
+        "post": "11227",
         "nume": "1"
       },
       {
         "no": 2,
-        "server": "hd-2",
-        "label": "HD-2",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dwxdCrRxXx1S79aKiQbZFgN2gNCQAck3J7JFn-Xn8bplnM-Rqzj1ef0CefrOw0lBwZ0xypm0zp-hDz_cQJ2wRreePy3iOx130QfB-uS0WmFW7zRgyurj5VP0nHSG1BXbBt1bs6J",
+        "server": "mega",
+        "label": "Mega 720p",
+        "url": "https://mega.nz/embed/YipViQ5Q#dBWYk_bZ_JP9TEd0ylAp7dLQl7VUwcJ-YhmX3cAhajw",
         "default": false,
-        "post": "11148",
+        "post": "11227",
         "nume": "2"
+      },
+      {
+        "no": 3,
+        "server": "abyssplayer",
+        "label": "Abyssplayer 1080p",
+        "url": "https://player.abyssplayer.com/-0-BSQm3r",
+        "default": false,
+        "post": "11227",
+        "nume": "3"
       }
     ],
     "id": 10
