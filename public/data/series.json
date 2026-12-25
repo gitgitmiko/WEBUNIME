@@ -78975,8 +78975,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2024/07/film-good-partner-gutpateuneo-2024-lk21-d21.jpg",
     "rating": "8.5",
-    "durasi": "26 eps · S.2",
-    "episodes_count": 26,
+    "durasi": "27 eps · S.2",
+    "episodes_count": 27,
     "seasons_count": 2,
     "genre": [
       "Drama",
@@ -79732,6 +79732,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 11,
+        "title": "Good Partner (Gutpateuneo) - Season 2 Episode 11 (2024)",
+        "slug": "good-partner-gutpateuneo-season-2-episode-11-2024",
+        "source": "https://tv1.nontondrama.vip/good-partner-gutpateuneo-season-2-episode-11-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/R4KiANEFi1XJRVlWivNubA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/hLr8ZA_p5HnJuUeLeyIJpA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/dITmb-0Ffx_MKhohUegHBA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -79739,21 +79769,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/mA4AAhZCzvmu937gkhkpCg",
+        "url": "https://videonode.de/iframe3/p2p/R4KiANEFi1XJRVlWivNubA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/J9kecQseMPk-yuRP3HLgZw",
+        "url": "https://videonode.de/iframe3/cast/hLr8ZA_p5HnJuUeLeyIJpA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/-sajM2YUxEUW-xBcLcqUOQ",
+        "url": "https://videonode.de/iframe3/hydrax/dITmb-0Ffx_MKhohUegHBA",
         "default": false
       }
     ],
