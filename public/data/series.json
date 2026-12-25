@@ -11239,8 +11239,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-true-love-disguise-2026-lk21.jpg",
     "rating": "9.0",
-    "durasi": "13 eps · S.1",
-    "episodes_count": 13,
+    "durasi": "14 eps · S.1",
+    "episodes_count": 14,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -11640,6 +11640,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 14,
+        "title": "True Love in Disguise - Season 1 Episode 14 (2026)",
+        "slug": "true-love-disguise-season-1-episode-14-2026",
+        "source": "https://tv1.nontondrama.vip/true-love-disguise-season-1-episode-14-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/BmNl_L6LH8fFYHjM5FXQyw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/d7zm6TA2QEw2iikj9JJpbA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/rZE2xIKP2-UamL4iZiPUxA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -11647,21 +11677,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/TtZ3txCTMNhrweDn0fy3XA",
+        "url": "https://videonode.de/iframe3/p2p/BmNl_L6LH8fFYHjM5FXQyw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/FXTEck7Htzv2R2L5Zegkzg",
+        "url": "https://videonode.de/iframe3/cast/d7zm6TA2QEw2iikj9JJpbA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/E6XVox8Hm051lLN255SB_g",
+        "url": "https://videonode.de/iframe3/hydrax/rZE2xIKP2-UamL4iZiPUxA",
         "default": false
       }
     ],
