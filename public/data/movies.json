@@ -1,5 +1,45 @@
 [
   {
+    "nama": "The Fantastic Journey of Margot & Marguerite",
+    "judul": "The Fantastic Journey of Margot & Marguerite (2020)",
+    "tahun": "2020",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-fantastic-journey-margot-marguerite-2020-lk21.jpg",
+    "rating": "6.1",
+    "quality": "HD",
+    "durasi": "1j 27m",
+    "genre": [
+      "Comedy"
+    ],
+    "sinopsis": "Margot dan Marguerite adalah dua gadis berusia 12 tahun yang tampaknya tidak berbeda dari anak-anak sebayanya yang menghadapi masalah keluarga dan pertemanan yang biasa. Meskipun wajah dan bentuk tubuh mereka tampak serupa, mereka mengenakan pakaian dan gaya rambut yang berbeda, namun perbedaan terbesar di antara mereka adalah bahwa salah satunya hidup di tahun 1942 dan yang lainnya di tahun 2020. Ketika kedua gadis itu merangkak masuk ke dalam sebuah peti kayu, mereka secara ajaib terlempar ke garis waktu satu sama lain, dan karena penampilan mereka sangat mirip, keluarga serta teman-teman mereka tidak menyadari pertukaran tersebut.\n\nWorldwide Gross: $1,822,472\n\nSubtitle: workkeerr\n\nSutradara: Pierre Core\n\nBintang Film: Alice Pol, Clovis Cornillac, Lila Gueneau, Anaelle Othenin-Girard, Frederic Deleersnyder\n\nNegara: France\n\nVotes: 384\n\nRelease: 14 Jul 2020\n\nUpdated: 26 Dec 2026 08:09:03",
+    "slug": "fantastic-journey-margot-marguerite-2020",
+    "source": "https://tv14.lk21official.cc/fantastic-journey-margot-marguerite-2020",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/mJDHZyQvdyZvTE-Yh5aguw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/O4ULQLGLrJPZklNUrG95_A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/s5z5V0I0aw5WCirHIX7uHA",
+        "default": false
+      }
+    ],
+    "id": 788,
+    "is_new": true
+  },
+  {
     "nama": "Cosmic Samson",
     "judul": "Cosmic Samson (2026)",
     "tahun": "2026",
@@ -39,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 787,
-    "is_new": true
+    "id": 787
   },
   {
     "nama": "Mission: Cross 2",
