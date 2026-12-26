@@ -29743,8 +29743,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-gift-2026-1-lk21.jpg",
     "rating": "2.0",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "7 eps · S.1",
+    "episodes_count": 7,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -29933,6 +29933,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Gift (New) - Season 1 Episode 7 (2026)",
+        "slug": "gift-new-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/gift-new-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/kjyxR0mEVmflp0HUwRIikQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/MxxCe0COelQfoRVYs7gamw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/EL80ZYIzIyBN20wBNzMjtA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -29940,21 +29970,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/oZbDczv5TFsqAsQMXgR2eg",
+        "url": "https://videonode.de/iframe3/p2p/kjyxR0mEVmflp0HUwRIikQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/KQwQlu5NicEH3uMFmmmp_g",
+        "url": "https://videonode.de/iframe3/cast/MxxCe0COelQfoRVYs7gamw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/E0jcW64qhi0padhYo0-BTA",
+        "url": "https://videonode.de/iframe3/hydrax/EL80ZYIzIyBN20wBNzMjtA",
         "default": false
       }
     ],

@@ -41709,24 +41709,120 @@
         "released_at": "2026-12-26T10:06:35.003Z",
         "players": [
           {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dx4h5nCWrOf79KJnkfawGVZfYLb2cNgDUhtVMJXeosyikyOxih6bxWvTMKgSQzIV6NMo8AwD_0yjUnXc-wc_9xXKNEk7K2nzwqFfIMuwY-jXZc2gV4TpEu6do1q4Oe6JFvR3JU",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzQdt79Cow2GxZmf-VpdJXxh4ltRAgMoR8FCCVXOEFnb9-D92X48SP9H2ehVm0TgIkDe7yVnwlDr2xVaLdAeoiocGRE7ia4dy5AiP45715-6RseDrPSKDLabYzD_FCEHZDj2hbA",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/mbyNxuU9hI7x",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/pojLmCLB1HG6",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/VSXbENB8AQZI",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/Z9btaztqSuqP",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
             "server": "oploverz",
             "label": "Oploverz Filedon",
             "url": "https://filedon.co/embed/xn6Y7y0sl5",
-            "default": true,
+            "default": false,
             "source": "oploverz",
-            "no": 1
+            "no": 7
           }
         ]
       }
     ],
     "players": [
       {
+        "no": 1,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dx4h5nCWrOf79KJnkfawGVZfYLb2cNgDUhtVMJXeosyikyOxih6bxWvTMKgSQzIV6NMo8AwD_0yjUnXc-wc_9xXKNEk7K2nzwqFfIMuwY-jXZc2gV4TpEu6do1q4Oe6JFvR3JU",
+        "default": true,
+        "source": "anoboy"
+      },
+      {
+        "no": 2,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzQdt79Cow2GxZmf-VpdJXxh4ltRAgMoR8FCCVXOEFnb9-D92X48SP9H2ehVm0TgIkDe7yVnwlDr2xVaLdAeoiocGRE7ia4dy5AiP45715-6RseDrPSKDLabYzD_FCEHZDj2hbA",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/mbyNxuU9hI7x",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/pojLmCLB1HG6",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/VSXbENB8AQZI",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/Z9btaztqSuqP",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
         "server": "oploverz",
         "label": "Oploverz Filedon",
         "url": "https://filedon.co/embed/xn6Y7y0sl5",
-        "default": true,
+        "default": false,
         "source": "oploverz",
-        "no": 1
+        "no": 7
       }
     ],
     "id": 68,
@@ -47347,7 +47443,7 @@
     "rating": "6.4",
     "votes": "",
     "durasi": "25 Menit",
-    "episodes_count": 11,
+    "episodes_count": 12,
     "genre": [
       "Comedy",
       "Historical",
@@ -47872,6 +47968,63 @@
             "server": "anoboy",
             "label": "Anoboy PC 720",
             "url": "https://www.blogger.com/video.g?token=AD6v5dx_kSGXa8Z3klvOvwv7B4i8j333NF9EkOI3FyU-IT5oKCGVIDnFKD8byuP3qSYAJbtWH9amkAsT3h3numdRYFYFWx1URmr7jSGgv3pcvrtVMJypg-ZGhxxPJ3k0vV2OJwzQpwY",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 12,
+        "title": "Marronnier Oukoku no Shichinin no Kishi Episode 12",
+        "slug": "marronnier-oukoku-no-shichinin-no-kishi-episode-12",
+        "source": "https://anoboy.art/2026/12/marronnier-oukoku-no-shichinin-no-kishi-episode-12/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzzhNhOCU-7bmNrthGS6_ekJPCZP7VllwOIPzdXoFYpNGzdjsTPBdIVp4OgeeEOnKY62tLQTHJRiX-QThWR5Ol4DYr-aJFGm0REiKWoFvs_CWE3EnoVXHKiAkMedkupW6q3PESF",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxyNr_CZJ95telXwyF8ekgk1IY7KMjl3zaCCyXI_g_ybdniAqi_d47-sQudYg1y-hGrwU8Qo8BzxWSVnv6jQbgjTwMcgYnVNpQBh3pTm6YrZc8Xeg2GL6npp--zmguWxTEC-lJ8",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/q5nYkOpLeiWf",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/3GVr2QkT9qU5",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/URALx2jKOFmS",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/0yND17CoKPDo",
             "default": false,
             "source": "anoboy"
           }
