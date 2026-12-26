@@ -1,5 +1,48 @@
 [
   {
+    "nama": "Hail Mary",
+    "judul": "Hail Mary (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-hail-mary-2026-lk21.jpg",
+    "rating": "7.8",
+    "quality": "HD",
+    "durasi": "2j 30m",
+    "genre": [
+      "Thriller",
+      "Crime",
+      "Mystery",
+      "Action"
+    ],
+    "sinopsis": "Madhu, seorang sopir bus sekolah di Kochi, yang kehidupan tenangnya berubah secara tak terduga ketika Kepolisian Kerala kembali menyelidiki kasus lama yang sudah tertunda selama 23 tahun terkait seorang gadis yang hilang.\n\nSubtitle: workkeerr\n\nSutradara: Vishnu Revikumar\n\nBintang Film: Kunchacko Boban, Suraj Venjaramoodu, Jagadish, Hakkim Shajahan, Suhasini Maniratnam\n\nNegara: India\n\nVotes: 1.800\n\nRelease: 26 Nov 2026\n\nUpdated: 26 Dec 2026 08:28:02",
+    "slug": "hail-mary-2026",
+    "source": "https://tv14.lk21official.cc/hail-mary-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/F0KuEUU0D0UFQLEtYPgdNA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/GKLsfhLMADVRsm3T3lA44Q",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/jLeFFnF74PLNtwBUJCSYtQ",
+        "default": false
+      }
+    ],
+    "id": 789,
+    "is_new": true
+  },
+  {
     "nama": "The Fantastic Journey of Margot & Marguerite",
     "judul": "The Fantastic Journey of Margot & Marguerite (2020)",
     "tahun": "2020",
@@ -36,8 +79,7 @@
         "default": false
       }
     ],
-    "id": 788,
-    "is_new": true
+    "id": 788
   },
   {
     "nama": "Cosmic Samson",
