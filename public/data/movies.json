@@ -1,5 +1,46 @@
 [
   {
+    "nama": "The King of Algiers",
+    "judul": "The King of Algiers (2023)",
+    "tahun": "2023",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-king-algiers-2023-lk21.jpg",
+    "rating": "5.8",
+    "quality": "HD",
+    "durasi": "1j 38m",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "sinopsis": "Omar, yang lebih dikenal sebagai Omar si Stroberi, adalah seorang perampok gaya lama. Terpaksa melarikan diri ke Aljazair, ia mencari nafkah dari kejahatan kecil-kecilan, ditemani oleh sahabat karibnya yang terkenal, Roger. Setelah puluhan tahun menguasai dunia kriminal Prancis, mereka harus beradaptasi dengan kehidupan baru mereka bersama, yang hingga kini dipenuhi dengan kemaksiatan dan kekerasan.\n\nBudget: $5,490,000\n\nSubtitle: workkeerr\n\nSutradara: Elias Belkeddar\n\nBintang Film: Reda Kateb, Benoit Magimel, Meriem Amiar, Haroun Attalah, Amani Bentarki\n\nNegara: France\n\nVotes: 872\n\nRelease: 24 May 2023\n\nUpdated: 26 Dec 2026 12:15:02",
+    "slug": "king-algiers-2023",
+    "source": "https://tv14.lk21official.cc/king-algiers-2023",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/xRKFHWfUItM19DDKuJ4vlA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/HqRBI7RIn-vsOfGxr40dcA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/A9g9yCmhEh7bvepLbP1lrA",
+        "default": false
+      }
+    ],
+    "id": 797,
+    "is_new": true
+  },
+  {
     "nama": "Village of Eight Gravestones",
     "judul": "Village of Eight Gravestones (2026)",
     "tahun": "2026",
@@ -37,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 795,
-    "is_new": true
+    "id": 795
   },
   {
     "nama": "Fatherland",
@@ -78,8 +118,7 @@
         "default": false
       }
     ],
-    "id": 796,
-    "is_new": true
+    "id": 796
   },
   {
     "nama": "Adhure Hum Adhure Tum",
