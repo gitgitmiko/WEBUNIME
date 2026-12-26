@@ -1,5 +1,48 @@
 [
   {
+    "nama": "Cosmic Samson",
+    "judul": "Cosmic Samson (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-cosmic-samson-2026-lk21.jpg",
+    "rating": "6.3",
+    "quality": "HD",
+    "durasi": "1j 59m",
+    "genre": [
+      "Sci-fi",
+      "Fantasy",
+      "Comedy",
+      "Action"
+    ],
+    "sinopsis": "Samson Joseph adalah seorang calon sutradara yang belum berhasil menembus titik balik dalam kariernya. Suatu hari, sebuah peristiwa tak terduga terjadi dalam hidupnya, yang sepenuhnya mengubah nasibnya.\n\nSubtitle: workkeerr\n\nSutradara: Abhijith Joseph\n\nBintang Film: Sandeep Pradeep, Govind Krishna, Anuraj OB, Riyaa Jithu, Mukesh\n\nNegara: India\n\nVotes: 311\n\nRelease: 27 Nov 2026\n\nUpdated: 26 Dec 2026 07:32:03",
+    "slug": "cosmic-samson-2026",
+    "source": "https://tv14.lk21official.cc/cosmic-samson-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/G5YxF7lyrJb27ZUsiW1iSA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/QRy49eQuHxrvBB0we6h5NQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/bzeUpgPH3vdaPl5fmpMgIQ",
+        "default": false
+      }
+    ],
+    "id": 787,
+    "is_new": true
+  },
+  {
     "nama": "Mission: Cross 2",
     "judul": "Mission: Cross 2 (2026)",
     "tahun": "2026",
@@ -37,8 +80,7 @@
         "default": false
       }
     ],
-    "id": 786,
-    "is_new": true
+    "id": 786
   },
   {
     "nama": "God Skin",
