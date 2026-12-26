@@ -1,5 +1,86 @@
 [
   {
+    "nama": "Parkour(s)",
+    "judul": "Parkour(s) (2020)",
+    "tahun": "2020",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-parkours-2020-lk21.jpg",
+    "rating": "4.9",
+    "quality": "HD",
+    "durasi": "1j 21m",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "sinopsis": "Parkour(s) - Pada suatu pagi, berbagai karakter—mulai dari pedagang kaki lima, pekerja dapur, penyanyi, hingga tokoh lainnya—berangkat menuju aula pernikahan dengan tujuan dan latar belakang masing-masing.\n\nSubtitle: workkeerr\n\nSutradara: Fatma Zohra Zamoum\n\nBintang Film: Adila Bendimerad, Nazim Halladja, Houda Hachemi, Nadjia Debahi-Laaraf, Mohamed Bounoughaz\n\nNegara: Egypt\n\nVotes: 11\n\nRelease: 24 Jun 2020\n\nUpdated: 26 Dec 2026 09:25:04",
+    "slug": "parkours-2020",
+    "source": "https://tv14.lk21official.cc/parkours-2020",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/1Hu6mvC1EnbEipdYOa9mOw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/fFFxaJSC3trVZ2JRjKwu6A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/mAw_o3hhXByAffupxBJZwg",
+        "default": false
+      }
+    ],
+    "id": 790,
+    "is_new": true
+  },
+  {
+    "nama": "Nakhrewaalii",
+    "judul": "Nakhrewaalii (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-nakhrewaalii-2026-lk21.jpg",
+    "rating": "5.8",
+    "quality": "HD",
+    "durasi": "2j 7m",
+    "genre": [
+      "Romance"
+    ],
+    "sinopsis": "Sumit Mishra berpura-pura menjadi perempuan untuk memenangkan hati orang yang disukainya, Paridhi.\n\nSubtitle: workkeerr\n\nSutradara: Rahul Shanklya\n\nBintang Film: Ansh Duggal, Pragati Srivastava, Akash Makhija, Gopal Datt, Kumud Mishra\n\nNegara: India\n\nVotes: 72\n\nRelease: 30 Oct 2026\n\nUpdated: 26 Dec 2026 09:03:02",
+    "slug": "nakhrewaalii-2026",
+    "source": "https://tv14.lk21official.cc/nakhrewaalii-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/KB29TXstrCOUcdIUQysXUw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/k7Efdf4QMqDoy-hnMkD4Jg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/AcTqp1FfJmsdRqv5o5tfcA",
+        "default": false
+      }
+    ],
+    "id": 791,
+    "is_new": true
+  },
+  {
     "nama": "Hail Mary",
     "judul": "Hail Mary (2026)",
     "tahun": "2026",
@@ -39,8 +120,7 @@
         "default": false
       }
     ],
-    "id": 789,
-    "is_new": true
+    "id": 789
   },
   {
     "nama": "The Fantastic Journey of Margot & Marguerite",
