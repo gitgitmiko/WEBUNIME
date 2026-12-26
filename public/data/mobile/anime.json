@@ -22719,7 +22719,7 @@
     "rating": "8.8",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 12,
+    "episodes_count": 13,
     "genre": [
       "Action",
       "Fantasy",
@@ -23507,6 +23507,63 @@
             "server": "anoboy",
             "label": "Anoboy YUP 240p",
             "url": "https://www.yourupload.com/embed/324I7T07lnMF",
+            "default": false,
+            "source": "anoboy"
+          }
+        ]
+      },
+      {
+        "episode": 13,
+        "title": "Black Clover Season 2 Episode 13",
+        "slug": "black-clover-season-2-episode-13",
+        "source": "https://anoboy.art/2026/12/black-clover-season-2-episode-13-selesai/",
+        "date": "",
+        "players": [
+          {
+            "no": 1,
+            "server": "anoboy",
+            "label": "Anoboy 360",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzXdxS2I42g9GHTqYlykbkDvHFmRNM30iQZmTVcaSviTKRMrTWSARDk8J39IFCvWB3MTBLuviQH_GsQ_Ct-Ad5yGNSUY8W8sm_AKOrfjibSDgj4BzjDOrS2Fk-pqsG6KwzaLTI",
+            "default": true,
+            "source": "anoboy"
+          },
+          {
+            "no": 2,
+            "server": "anoboy",
+            "label": "Anoboy PC 720",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxbYnVo6IjtxuFIl4MhbJ0ELeDXFUz_27-FOFxBrMzAK7QVRW6gSP9lqa24u4QpNj4JUAtmzdfW4EwCI-Ug4_8js13769tgtGSzwiTWllWWV7e5OptpHjSwQjBhwovS5ucnSVQ",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 3,
+            "server": "anoboy",
+            "label": "Anoboy YUP 720p",
+            "url": "https://www.yourupload.com/embed/ePQQpqeSxOQc",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 4,
+            "server": "anoboy",
+            "label": "Anoboy YUP 480p",
+            "url": "https://www.yourupload.com/embed/ESdC5pKWOEKm",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 5,
+            "server": "anoboy",
+            "label": "Anoboy YUP 360p",
+            "url": "https://www.yourupload.com/embed/5PZWm3NIHdCv",
+            "default": false,
+            "source": "anoboy"
+          },
+          {
+            "no": 6,
+            "server": "anoboy",
+            "label": "Anoboy YUP 240p",
+            "url": "https://www.yourupload.com/embed/7TLS81NaapoN",
             "default": false,
             "source": "anoboy"
           }
@@ -1006067,8 +1006124,8 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791042288-4220-160133.jpg?resize=247,350",
     "rating": "7.17",
     "votes": 196673,
-    "durasi": "182 eps",
-    "episodes_count": 182,
+    "durasi": "183 eps",
+    "episodes_count": 183,
     "genre": [
       "Action",
       "Comedy",
@@ -1011761,13 +1011818,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 183,
+        "title": "Black Clover Episode 183",
+        "slug": "black-clover-episode-183",
+        "source": "https://oploverz.xin/series/black-clover/episode/183",
+        "date": "",
+        "released_at": "2026-12-26T17:13:18.519Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/u9I1dVAeFC",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/z1cEyOZFAK",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/avN7pB4Fvd",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/K49RpOeNx8",
+        "url": "https://filedon.co/embed/u9I1dVAeFC",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1011775,7 +1011866,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/X683XNSj2x",
+        "url": "https://filedon.co/embed/z1cEyOZFAK",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -1011783,7 +1011874,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/ReOJ4peLeD",
+        "url": "https://filedon.co/embed/avN7pB4Fvd",
         "default": false,
         "source": "oploverz",
         "no": 3
