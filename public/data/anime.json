@@ -12766,8 +12766,8 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791042288-4220-160133.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "2 eps",
-    "episodes_count": 2,
+    "durasi": "3 eps",
+    "episodes_count": 3,
     "genre": [],
     "sinopsis": "Anime Black Clover 2nd Season.",
     "related": [],
@@ -12830,6 +12830,43 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 13,
+        "title": "Black Clover 2nd Season Episode 13",
+        "slug": "black-clover-2nd-season-episode-13",
+        "source": "https://samehadaku.ba/2026/12/26/black-clover-2nd-season-episode-13-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-26T16:00:24.048Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://upbolt.to/e/lf5suov5hg0g",
+            "default": true,
+            "post": "11247",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://upbolt.to/e/lf5suov5hg0g",
+            "default": false,
+            "post": "11247",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "hd-3",
+            "label": "HD-3",
+            "url": "https://upbolt.to/e/lf5suov5hg0g",
+            "default": false,
+            "post": "11247",
+            "nume": "3"
+          }
+        ]
       }
     ],
     "players": [
@@ -12837,19 +12874,28 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://upbolt.to/e/h2uq7a7s5hz0",
+        "url": "https://upbolt.to/e/lf5suov5hg0g",
         "default": true,
-        "post": "11159",
+        "post": "11247",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://upbolt.to/e/h2uq7a7s5hz0",
+        "url": "https://upbolt.to/e/lf5suov5hg0g",
         "default": false,
-        "post": "11159",
+        "post": "11247",
         "nume": "2"
+      },
+      {
+        "no": 3,
+        "server": "hd-3",
+        "label": "HD-3",
+        "url": "https://upbolt.to/e/lf5suov5hg0g",
+        "default": false,
+        "post": "11247",
+        "nume": "3"
       }
     ],
     "id": 17
