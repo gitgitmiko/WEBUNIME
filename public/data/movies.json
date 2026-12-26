@@ -1,5 +1,45 @@
 [
   {
+    "nama": "Summerlight and Then Comes The Night",
+    "judul": "Summerlight and Then Comes The Night (2022)",
+    "tahun": "2022",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-summerlight-then-comes-night-2022-lk21.jpg",
+    "rating": "6.8",
+    "quality": "HD",
+    "durasi": "1j 52m",
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Desa ini penuh dengan kisah-kisah, dan jika kamu mendengarkan dengan saksama, mungkin desa ini akan menceritakan beberapa di antaranya kepadamu. Mungkin kisah tentang seorang pengusaha yang bermimpi dalam bahasa Latin, atau kisah tentang seorang anak laki-laki yang lembut yang mengukir burung-burung padang rumput, atau mungkin kisah tentang perselingkuhan di tempat terbuka yang berujung pada konsekuensi yang dahsyat.\n\nSubtitle: workkeerr\n\nSutradara: Elfar Adalsteins\n\nBintang Film: Sveinn Olafur Gunnarsson, Atli Oskar Fjalarsson, Sara Dogg Asgeirsdottir, Olafur Darri Olafsson, Svandis Dora Einarsdottir\n\nNegara: Belgium, Sweden\n\nVotes: 217\n\nRelease: 14 Oct 2022\n\nUpdated: 26 Dec 2026 21:45:03",
+    "slug": "summerlight-then-comes-night-2022",
+    "source": "https://tv14.lk21official.cc/summerlight-then-comes-night-2022",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/5Rs7QoZAa0Knaza_JMXz8g",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/aXXA6OG9cgElnRb85nf6aQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/1EbwlEsZvoTtSPtDVBrP9g",
+        "default": false
+      }
+    ],
+    "id": 800,
+    "is_new": true
+  },
+  {
     "nama": "The Unknown",
     "judul": "The Unknown (2026)",
     "tahun": "2026",
@@ -38,8 +78,7 @@
         "default": false
       }
     ],
-    "id": 798,
-    "is_new": true
+    "id": 798
   },
   {
     "nama": "Adult Supervision",
@@ -79,8 +118,7 @@
         "default": false
       }
     ],
-    "id": 799,
-    "is_new": true
+    "id": 799
   },
   {
     "nama": "The King of Algiers",
