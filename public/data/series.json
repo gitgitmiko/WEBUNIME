@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-harry-potter-2026-lk21.jpg",
     "rating": "8.5",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Sci-fi",
@@ -49,6 +49,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Harry Potter - Season 1 Episode 2 (2026)",
+        "slug": "harry-potter-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/harry-potter-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/mBzZYnQURg8iwmlQi7O41w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/D09zjLzO2cT71MiWLRG_kQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/-Ov1KAXyZv45U1TN_6xZMg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -56,26 +86,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/nDvpEIamSW1JyjcIjJ2ZqQ",
+        "url": "https://videonode.de/iframe3/p2p/mBzZYnQURg8iwmlQi7O41w",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/f1tIBFR6iLOvojQ1Urwnhw",
+        "url": "https://videonode.de/iframe3/cast/D09zjLzO2cT71MiWLRG_kQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/d0KcQKPkXb-Mze30Z_pCYA",
+        "url": "https://videonode.de/iframe3/hydrax/-Ov1KAXyZv45U1TN_6xZMg",
         "default": false
       }
     ],
-    "id": 834,
-    "is_new": true
+    "id": 834
   },
   {
     "type": "series",
