@@ -6,8 +6,8 @@
     "tahun": "2023",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-way-home-2026-lk21.jpg",
     "rating": "8.1",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Adventure",
@@ -50,6 +50,96 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "The Way Home - Season 1 Episode 2 (2026)",
+        "slug": "way-home-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/way-home-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/a-kNQMoCs8LnGKWTOKDewg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/h2D__e94ubuYHPCJqU5JKg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/1SrnMyJsxeMLNymOrMGlIA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "The Way Home - Season 1 Episode 3 (2026)",
+        "slug": "way-home-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/way-home-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/g28i5WckMT3U-IelFxFVgA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/XF0FWS1W2b2LAnyfsVW9dA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/jAujaTNW2qRw85aSatXuxg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "The Way Home - Season 1 Episode 4 (2026)",
+        "slug": "way-home-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/way-home-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/_9CZS4GAp47XczmVOstP1A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/E9CJeWgvY8t0oev9WxDKDA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ktdft_LTxyMXUJULZo5okw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -57,26 +147,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/zZwsaqHkpXT9qb3LskWYzg",
+        "url": "https://videonode.de/iframe3/p2p/_9CZS4GAp47XczmVOstP1A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/XyQgzp4HNbDIVXOCU8Q8Pw",
+        "url": "https://videonode.de/iframe3/cast/E9CJeWgvY8t0oev9WxDKDA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/0Fvt3EFEhdmNsg48KtzIxA",
+        "url": "https://videonode.de/iframe3/hydrax/ktdft_LTxyMXUJULZo5okw",
         "default": false
       }
     ],
-    "id": 837,
-    "is_new": true
+    "id": 837
   },
   {
     "type": "series",
