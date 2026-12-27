@@ -1345270,11 +1345270,19 @@
           },
           {
             "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/scN9F7qJaw",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
             "label": "Oploverz Filedon 480p",
             "url": "https://filedon.co/embed/2CpoyHzTAl",
             "default": false,
             "source": "oploverz",
-            "no": 2
+            "no": 3
           }
         ]
       }
@@ -1345290,11 +1345298,19 @@
       },
       {
         "server": "oploverz",
+        "label": "Oploverz Filedon 1080p",
+        "url": "https://filedon.co/embed/scN9F7qJaw",
+        "default": false,
+        "source": "oploverz",
+        "no": 2
+      },
+      {
+        "server": "oploverz",
         "label": "Oploverz Filedon 480p",
         "url": "https://filedon.co/embed/2CpoyHzTAl",
         "default": false,
         "source": "oploverz",
-        "no": 2
+        "no": 3
       }
     ],
     "oploverz_slugs": [
