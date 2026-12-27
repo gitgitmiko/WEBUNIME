@@ -6,8 +6,8 @@
     "tahun": "2023",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-way-home-2026-lk21.jpg",
     "rating": "8.1",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "9 eps · S.1",
+    "episodes_count": 9,
     "seasons_count": 1,
     "genre": [
       "Adventure",
@@ -200,6 +200,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "The Way Home - Season 1 Episode 7 (2026)",
+        "slug": "way-home-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/way-home-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/0beZuyQrq9mVNH6pVnUvJw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ScXw-POKO1R9guZU5Yq50w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Kwc7CiyabqWfGXtGz5nR9Q",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "The Way Home - Season 1 Episode 9 (2026)",
+        "slug": "way-home-season-1-episode-9-2026",
+        "source": "https://tv1.nontondrama.vip/way-home-season-1-episode-9-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/FNCM_PjkxNqp2w8Trr5p5w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/tHShewqHs6GayRJ78wBogw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/fTLNUTyUwpryPObANmKUTA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -207,21 +267,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/SV0lj0bEHPeo0C_nl9ygGA",
+        "url": "https://videonode.de/iframe3/p2p/FNCM_PjkxNqp2w8Trr5p5w",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/z2p0p3InsCj7U9EhN9y2oA",
+        "url": "https://videonode.de/iframe3/cast/tHShewqHs6GayRJ78wBogw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/9J6CXzarZdPBaN60D96Ufw",
+        "url": "https://videonode.de/iframe3/hydrax/fTLNUTyUwpryPObANmKUTA",
         "default": false
       }
     ],

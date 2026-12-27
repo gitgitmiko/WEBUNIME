@@ -1342123,8 +1342123,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/0ae76453-5d9b-4abe-9c41-9b013e199629.jpg",
     "rating": "8.05",
     "votes": "",
-    "durasi": "24 eps",
-    "episodes_count": 24,
+    "durasi": "25 eps",
+    "episodes_count": 25,
     "genre": [
       "Drama",
       "Shounen",
@@ -1343067,32 +1343067,50 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 25,
+        "title": "Diamond no Ace Season 4: Act II Part 2 Episode 25",
+        "slug": "diamond-no-ace-season-4-act-ii-part-2-episode-25",
+        "source": "https://oploverz.xin/series/diamond-no-ace-season-4-act-ii-part-2/episode/25",
+        "date": "",
+        "released_at": "2026-12-27T11:19:04.000Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/ocgJXc6V6i",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/2CpoyHzTAl",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/view/jbv2sW7OJ7",
+        "url": "https://filedon.co/embed/ocgJXc6V6i",
         "default": true,
         "source": "oploverz",
         "no": 1
       },
       {
         "server": "oploverz",
-        "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/view/Jj1MlZ2Hd5",
+        "label": "Oploverz Filedon 480p",
+        "url": "https://filedon.co/embed/2CpoyHzTAl",
         "default": false,
         "source": "oploverz",
         "no": 2
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/VLNMm47L3R",
-        "default": false,
-        "source": "oploverz",
-        "no": 3
       }
     ],
     "oploverz_slugs": [
