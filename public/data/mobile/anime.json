@@ -32231,7 +32231,7 @@
     "rating": "8.3",
     "votes": null,
     "durasi": "23 Menit",
-    "episodes_count": 11,
+    "episodes_count": 12,
     "genre": [
       "Action",
       "Adventure",
@@ -33053,6 +33053,34 @@
             "no": 6
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Dragon Ball Super: Beerus Episode 12",
+        "slug": "dragon-ball-super-beerus-episode-12",
+        "source": "https://samehadaku.ba/2026/12/27/dragon-ball-super-beerus-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-27T17:30:24.182Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R",
+            "default": true,
+            "post": "11254",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R",
+            "default": false,
+            "post": "11254",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -33060,51 +33088,19 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R",
         "default": true,
-        "post": "11197",
+        "post": "11254",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R",
         "default": false,
-        "post": "11197",
+        "post": "11254",
         "nume": "2"
-      },
-      {
-        "no": 3,
-        "server": "anoboy",
-        "label": "Anoboy 360",
-        "url": "https://www.blogger.com/video.g?token=AD6v5dxWh-mNEeOmLLARkS3QDiO9IVOH6o8GQthUNBuKCfsTwIyX80kRgE6sybI4sd1CMbrhxFZXZ3uk-lg2STU7G7TWS7vsEIIT7CPw1-gAGQAY8Cfw7qc2Sr5CvOgqio9ZF0SziBI",
-        "default": false,
-        "source": "anoboy"
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/ArHhihYWYz",
-        "default": false,
-        "source": "oploverz",
-        "no": 4
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/JwIVpxbJXB",
-        "default": false,
-        "source": "oploverz",
-        "no": 5
-      },
-      {
-        "server": "oploverz",
-        "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/rcBwr6NNPA",
-        "default": false,
-        "source": "oploverz",
-        "no": 6
       }
     ],
     "id": 54,
