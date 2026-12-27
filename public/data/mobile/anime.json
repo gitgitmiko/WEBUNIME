@@ -33268,6 +33268,22 @@
             "url": "https://www.yourupload.com/embed/PbUpXuiPBX51",
             "default": false,
             "source": "anoboy"
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/Aaq1yB7Ns1",
+            "default": false,
+            "source": "oploverz",
+            "no": 9
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/DLK26DWyxL",
+            "default": false,
+            "source": "oploverz",
+            "no": 10
           }
         ]
       }
@@ -33290,6 +33306,70 @@
         "default": false,
         "post": "11254",
         "nume": "2"
+      },
+      {
+        "no": 3,
+        "server": "anoboy",
+        "label": "Anoboy 360",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dzgTlk-whjK6i3feHUxgQmwVBtkwW6YstP0UuHgJEwoRXQjEpBTKJOxxDueQuArMegvHyGzF2TRWnmO0jgV7OUVDBnUvEPPy7Jgnd1-bK9AoNOYW26caUwBpTmteYU7rZAxTBO8",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 4,
+        "server": "anoboy",
+        "label": "Anoboy PC 720",
+        "url": "https://www.blogger.com/video.g?token=AD6v5dwrjl3gyeePxjhRcefudPcl-EnJr_lreBh6N-FPXx0DGD8YgwojZY2elQt4x_54RFdwZFvgxwdLvGOLmhd_jxf2go7rRJrLwseapfaCWnR9cup3ExLJ7lLtnKx8YS1FJpSipINk",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 5,
+        "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/5gYjWsBkzYps",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 6,
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/6cdSacc3zHWe",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 7,
+        "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/CH4HLFkRUCUi",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "no": 8,
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/PbUpXuiPBX51",
+        "default": false,
+        "source": "anoboy"
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Filedon 720p",
+        "url": "https://filedon.co/embed/Aaq1yB7Ns1",
+        "default": false,
+        "source": "oploverz",
+        "no": 9
+      },
+      {
+        "server": "oploverz",
+        "label": "Oploverz Filedon 480p",
+        "url": "https://filedon.co/embed/DLK26DWyxL",
+        "default": false,
+        "source": "oploverz",
+        "no": 10
       }
     ],
     "id": 54,
