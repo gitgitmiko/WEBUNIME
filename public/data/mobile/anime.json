@@ -13094,8 +13094,8 @@
     "thumbnail": "https://i0.wp.com/samehadaku.li/wp-content/uploads/2026/10/1791725900-9691-160135.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "2 eps",
-    "episodes_count": 2,
+    "durasi": "3 eps",
+    "episodes_count": 3,
     "genre": [],
     "sinopsis": "Anime Yozakura-san Chi no Daisakusen 2nd Season Part 2.",
     "related": [],
@@ -13158,6 +13158,34 @@
             "nume": "2"
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2 Episode 12",
+        "slug": "yozakura-san-chi-no-daisakusen-2nd-season-part-2-episode-12",
+        "source": "https://samehadaku.ba/2026/12/27/yozakura-san-chi-no-daisakusen-2nd-season-part-2-episode-12-subtitle-indonesia/",
+        "date": "",
+        "released_at": "2026-12-27T10:00:25.840Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "hd-1",
+            "label": "HD-1",
+            "url": "https://player.abyssplayer.com/Hqo_doRkc",
+            "default": true,
+            "post": "11252",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "hd-2",
+            "label": "HD-2",
+            "url": "https://player.abyssplayer.com/Hqo_doRkc",
+            "default": false,
+            "post": "11252",
+            "nume": "2"
+          }
+        ]
       }
     ],
     "players": [
@@ -13165,18 +13193,18 @@
         "no": 1,
         "server": "hd-1",
         "label": "HD-1",
-        "url": "https://upbolt.to/e/fkmg2rc0xfv1",
+        "url": "https://player.abyssplayer.com/Hqo_doRkc",
         "default": true,
-        "post": "11181",
+        "post": "11252",
         "nume": "1"
       },
       {
         "no": 2,
         "server": "hd-2",
         "label": "HD-2",
-        "url": "https://upbolt.to/e/fkmg2rc0xfv1",
+        "url": "https://player.abyssplayer.com/Hqo_doRkc",
         "default": false,
-        "post": "11181",
+        "post": "11252",
         "nume": "2"
       }
     ],
@@ -1266843,8 +1266871,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/1523aab1-5d08-44b6-b4b8-8a74a9786257.jpg",
     "rating": "7.5",
     "votes": "",
-    "durasi": "11 eps",
-    "episodes_count": 11,
+    "durasi": "12 eps",
+    "episodes_count": 12,
     "genre": [
       "Drama",
       "School",
@@ -1267248,13 +1267276,47 @@
             "no": 3
           }
         ]
+      },
+      {
+        "episode": 12,
+        "title": "Blue Box S2 Episode 12",
+        "slug": "blue-box-s2-episode-12",
+        "source": "https://oploverz.xin/series/blue-box-s2/episode/12",
+        "date": "",
+        "released_at": "2026-12-27T10:02:32.464Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 720p",
+            "url": "https://filedon.co/embed/wVk0dhSEQa",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 1080p",
+            "url": "https://filedon.co/embed/ygU9jRK0Kc",
+            "default": false,
+            "source": "oploverz",
+            "no": 2
+          },
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon 480p",
+            "url": "https://filedon.co/embed/DKVzMDhsDv",
+            "default": false,
+            "source": "oploverz",
+            "no": 3
+          }
+        ]
       }
     ],
     "players": [
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 720p",
-        "url": "https://filedon.co/embed/D5fEAl5ZO8",
+        "url": "https://filedon.co/embed/wVk0dhSEQa",
         "default": true,
         "source": "oploverz",
         "no": 1
@@ -1267262,7 +1267324,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 1080p",
-        "url": "https://filedon.co/embed/VlPCU23af8",
+        "url": "https://filedon.co/embed/ygU9jRK0Kc",
         "default": false,
         "source": "oploverz",
         "no": 2
@@ -1267270,7 +1267332,7 @@
       {
         "server": "oploverz",
         "label": "Oploverz Filedon 480p",
-        "url": "https://filedon.co/embed/jKUtKQFbXq",
+        "url": "https://filedon.co/embed/DKVzMDhsDv",
         "default": false,
         "source": "oploverz",
         "no": 3
