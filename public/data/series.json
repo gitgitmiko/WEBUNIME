@@ -6,8 +6,8 @@
     "tahun": "2018",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-taiwanese-tale-two-cities-2018-lk21.jpg",
     "rating": "7.4",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "6 eps · S.1",
+    "episodes_count": 6,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -46,6 +46,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "A Taiwanese Tale of Two Cities - Season 1 Episode 5 (2018)",
+        "slug": "taiwanese-tale-two-cities-season-1-episode-5-2018",
+        "source": "https://tv1.nontondrama.vip/taiwanese-tale-two-cities-season-1-episode-5-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ejSre9rB1cGAceS9MoCKmg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/NvPaOiSgbR_BN-DC9zsfxg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/mButZMrTWdx3vIT_kUbviA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "A Taiwanese Tale of Two Cities - Season 1 Episode 6 (2018)",
+        "slug": "taiwanese-tale-two-cities-season-1-episode-6-2018",
+        "source": "https://tv1.nontondrama.vip/taiwanese-tale-two-cities-season-1-episode-6-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/sMiXH2bBRpq1ZhsjTqSX2g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/tbIOn5x0tucvkBbZ0pzKdQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8fVS33cL7kUwwSecBjlt1w",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -53,26 +113,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/ExXP4s-o9BB9UWOCgzdUcA",
+        "url": "https://videonode.de/iframe3/p2p/sMiXH2bBRpq1ZhsjTqSX2g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/06jygX2WRY4wmEBXrT6wAw",
+        "url": "https://videonode.de/iframe3/cast/tbIOn5x0tucvkBbZ0pzKdQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/1-aZwwcRKlYiin4d8wv2NQ",
+        "url": "https://videonode.de/iframe3/hydrax/8fVS33cL7kUwwSecBjlt1w",
         "default": false
       }
     ],
-    "id": 841,
-    "is_new": true
+    "id": 841
   },
   {
     "type": "series",
