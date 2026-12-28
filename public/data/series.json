@@ -6,8 +6,8 @@
     "tahun": "2018",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-taiwanese-tale-two-cities-2018-lk21.jpg",
     "rating": "7.4",
-    "durasi": "8 eps · S.1",
-    "episodes_count": 8,
+    "durasi": "9 eps · S.1",
+    "episodes_count": 9,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -166,6 +166,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 9,
+        "title": "A Taiwanese Tale of Two Cities - Season 1 Episode 9 (2018)",
+        "slug": "taiwanese-tale-two-cities-season-1-episode-9-2018",
+        "source": "https://tv1.nontondrama.vip/taiwanese-tale-two-cities-season-1-episode-9-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/czs_PaNaqflaRYVngD3bkQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/RX_tS45GDxz_fhfjRbkbiQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/VWTRGqXrzXmGC2Ukp5Z68g",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -173,21 +203,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/SeFa282HCL8yAOC2sceeZw",
+        "url": "https://videonode.de/iframe3/p2p/czs_PaNaqflaRYVngD3bkQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/7GC4OFekP7DXpkJTMUI2gw",
+        "url": "https://videonode.de/iframe3/cast/RX_tS45GDxz_fhfjRbkbiQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/I-XTqFqjc3M1ysmIsGw0SQ",
+        "url": "https://videonode.de/iframe3/hydrax/VWTRGqXrzXmGC2Ukp5Z68g",
         "default": false
       }
     ],
