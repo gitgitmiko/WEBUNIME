@@ -6,8 +6,8 @@
     "tahun": "2006",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-iryu-team-medical-dragon-2006-lk21.jpg",
     "rating": "7.0",
-    "durasi": "9 eps · S.1",
-    "episodes_count": 9,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -286,6 +286,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "Iryu: Team Medical Dragon - Season 1 Episode 10 (2006)",
+        "slug": "iryu-team-medical-dragon-season-1-episode-10-2006",
+        "source": "https://tv1.nontondrama.vip/iryu-team-medical-dragon-season-1-episode-10-2006",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/oA2F7DmyHVqgwxHFYprL0A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/cIIpKW8kXu7iew4xp0yDJQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/CD8sp4WrNnxWvxlpiC4lGA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -293,21 +323,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Jr5tGBwYdxujKdBdzQk_sA",
+        "url": "https://videonode.de/iframe3/p2p/oA2F7DmyHVqgwxHFYprL0A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/XAeA9n-wwjJUNYdTkmts0Q",
+        "url": "https://videonode.de/iframe3/cast/cIIpKW8kXu7iew4xp0yDJQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/8J0VxT0yxo3rXjDgYKjXeg",
+        "url": "https://videonode.de/iframe3/hydrax/CD8sp4WrNnxWvxlpiC4lGA",
         "default": false
       }
     ],
