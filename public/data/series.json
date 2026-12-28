@@ -6,8 +6,8 @@
     "tahun": "2006",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-iryu-team-medical-dragon-2006-lk21.jpg",
     "rating": "7.0",
-    "durasi": "2 eps · S.1",
-    "episodes_count": 2,
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -76,6 +76,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Iryu: Team Medical Dragon - Season 1 Episode 3 (2006)",
+        "slug": "iryu-team-medical-dragon-season-1-episode-3-2006",
+        "source": "https://tv1.nontondrama.vip/iryu-team-medical-dragon-season-1-episode-3-2006",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/n0Viz_OWVqw5FlVwSk3XmQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/sVLQJF9rZGf8BTgFsmHIWA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/cYHE8HYQ0OVtLA_YrMkJ_A",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Iryu: Team Medical Dragon - Season 1 Episode 4 (2006)",
+        "slug": "iryu-team-medical-dragon-season-1-episode-4-2006",
+        "source": "https://tv1.nontondrama.vip/iryu-team-medical-dragon-season-1-episode-4-2006",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/pXols-ztwkX0TQoOQYEdPw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/FzduQFAPvXULyXUWx5wiaA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/P4SPA2HAfk633MJvtcqVqw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -83,26 +143,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/jbulNBpTrCdev6_5U0LEFw",
+        "url": "https://videonode.de/iframe3/p2p/pXols-ztwkX0TQoOQYEdPw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/aLKnThg0CpNlEubkxEBhtw",
+        "url": "https://videonode.de/iframe3/cast/FzduQFAPvXULyXUWx5wiaA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/xl8Y4KvwLM4c6jAM-0-rBw",
+        "url": "https://videonode.de/iframe3/hydrax/P4SPA2HAfk633MJvtcqVqw",
         "default": false
       }
     ],
-    "id": 843,
-    "is_new": true
+    "id": 843
   },
   {
     "type": "series",
