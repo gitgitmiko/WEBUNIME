@@ -36536,8 +36536,8 @@
     "tahun": "2016",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2021/11/film-signal-sigeuneol-2016-lk21-d21.jpg",
     "rating": "8.5",
-    "durasi": "23 eps · S.2",
-    "episodes_count": 23,
+    "durasi": "24 eps · S.2",
+    "episodes_count": 24,
     "seasons_count": 2,
     "genre": [
       "Drama",
@@ -37175,6 +37175,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 8,
+        "title": "Signal (Sigeuneol) - Season 2 Episode 8 (2016)",
+        "slug": "signal-sigeuneol-season-2-episode-8-2016",
+        "source": "https://tv1.nontondrama.vip/signal-sigeuneol-season-2-episode-8-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/d3XJKDnb_GyGjQ-O06cIgQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/S6OPTgMqk1jEVDyMIy4WxQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/OaHEH7mXHXdX_uJdM5gCvQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -37182,21 +37212,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/-HSng0qm9qJLBVKUQdDDVA",
+        "url": "https://videonode.de/iframe3/p2p/d3XJKDnb_GyGjQ-O06cIgQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/7CDCKVEWPph0tSj6AgqJBQ",
+        "url": "https://videonode.de/iframe3/cast/S6OPTgMqk1jEVDyMIy4WxQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/kuathz6i3AmSbnSm-ICVMg",
+        "url": "https://videonode.de/iframe3/hydrax/OaHEH7mXHXdX_uJdM5gCvQ",
         "default": false
       }
     ],
