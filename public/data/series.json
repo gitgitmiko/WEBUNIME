@@ -1,6 +1,82 @@
 [
   {
     "type": "series",
+    "nama": "Putri Kelas Atas",
+    "judul": "Putri Kelas Atas (2025)",
+    "tahun": "2025",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-putri-kelas-atas-2025-lk21.jpg",
+    "rating": "0.0",
+    "durasi": "4 eps · S.1",
+    "episodes_count": 4,
+    "seasons_count": 1,
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "sinopsis": "Amelia, seorang putri yang menyembunyikan identitas kerajaannya, masuk ke sekolah asrama dengan harapan dapat menjalani kehidupan remaja yang biasa-biasa saja. Ketika empat pemuda bersaing untuk merebut hatinya, ia harus menavigasi hubungan pertemanan, persaingan asmara, rahasia pribadi, dan tanggung jawab kerajaan sambil mencari tahu di mana sebenarnya hatinya berada.\n\nSutradara: Tam Suhaimi\n\nBintang Film: Azri Safix, Emma Sofea, Jay Iskandar, Mokhtar Mohsin, Razin Qidran\n\nNegara: Malaysia",
+    "slug": "putri-kelas-atas-2025",
+    "source": "https://tv1.nontondrama.vip/putri-kelas-atas-2025",
+    "list_source": "https://tv14.lk21official.cc/putri-kelas-atas-2025",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Putri Kelas Atas - Season 1 Episode 4 (2025)",
+        "slug": "putri-kelas-atas-season-1-episode-4-2025",
+        "source": "https://tv1.nontondrama.vip/putri-kelas-atas-season-1-episode-4-2025",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/5EvLyq-CvQExfRFYeg2vPQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/LPgVfll3nQIomUlBnPrYRg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ruCY1MgD-HVpxzmHmGTW9Q",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/5EvLyq-CvQExfRFYeg2vPQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/LPgVfll3nQIomUlBnPrYRg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/ruCY1MgD-HVpxzmHmGTW9Q",
+        "default": false
+      }
+    ],
+    "id": 844,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Iryu: Team Medical Dragon",
     "judul": "Iryu: Team Medical Dragon (2006)",
     "tahun": "2006",
