@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-style-wars-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "9 eps · S.1",
-    "episodes_count": 9,
+    "durasi": "10 eps · S.1",
+    "episodes_count": 10,
     "seasons_count": 1,
     "genre": [
       "Reality-TV"
@@ -286,6 +286,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 10,
+        "title": "Style Wars - Season 1 Episode 10 (2026)",
+        "slug": "style-wars-season-1-episode-10-2026",
+        "source": "https://tv1.nontondrama.vip/style-wars-season-1-episode-10-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/cqwBwWZVEQuwJ7mSNRVYGw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/9SKqbUmH40Y0UhZt32gGjw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/6grjh9VkzhlDiCquZ9Uy5g",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -293,21 +323,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/c0ypA82CJhnB__bhOgtCdg",
+        "url": "https://videonode.de/iframe3/p2p/cqwBwWZVEQuwJ7mSNRVYGw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/YM2hIodlqn6MGhjLAxc65w",
+        "url": "https://videonode.de/iframe3/cast/9SKqbUmH40Y0UhZt32gGjw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/GqRby_5EDgK34LQLSml2Ow",
+        "url": "https://videonode.de/iframe3/hydrax/6grjh9VkzhlDiCquZ9Uy5g",
         "default": false
       }
     ],
