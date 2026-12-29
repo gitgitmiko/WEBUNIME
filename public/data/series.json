@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-style-wars-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
     "seasons_count": 1,
     "genre": [
       "Reality-TV"
@@ -46,6 +46,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Style Wars - Season 1 Episode 2 (2026)",
+        "slug": "style-wars-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/style-wars-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/HIAqw_4Xwhp0fTmQ14mVoQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/vkO5CipGi-bszVG_UKNjIg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/PknqL7c-IKFAVgoPrYmp8w",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Style Wars - Season 1 Episode 3 (2026)",
+        "slug": "style-wars-season-1-episode-3-2026",
+        "source": "https://tv1.nontondrama.vip/style-wars-season-1-episode-3-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/OyD-jK8QJpSRdnuNPlwVCQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/5286AYzWkGjIGB74z5BVZA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/81cb5V2PrynynEO0jcDIYA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -53,26 +113,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/uL1GWE2suFUTcq2RrmDVJw",
+        "url": "https://videonode.de/iframe3/p2p/OyD-jK8QJpSRdnuNPlwVCQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/GawGvmfcJoqdHbD7oAHBHg",
+        "url": "https://videonode.de/iframe3/cast/5286AYzWkGjIGB74z5BVZA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/SCzl8apIGW1Kc9bFYDAb8w",
+        "url": "https://videonode.de/iframe3/hydrax/81cb5V2PrynynEO0jcDIYA",
         "default": false
       }
     ],
-    "id": 845,
-    "is_new": true
+    "id": 845
   },
   {
     "type": "series",
