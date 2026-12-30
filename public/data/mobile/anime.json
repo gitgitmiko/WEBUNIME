@@ -8,8 +8,8 @@
     "thumbnail": "https://samehadaku.casa/wp-content/uploads/2026/12/bx217433-VXjZRnGfZLE6.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "3 eps",
-    "episodes_count": 3,
+    "durasi": "4 eps",
+    "episodes_count": 4,
     "genre": [
       "Fantasy"
     ],
@@ -56,6 +56,61 @@
           },
           {
             "no": 4,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/YHUzjJoL#GaBUGXT6hqZ6eDxPCirEeTIfWphMOL-m0oI2JorRvug",
+            "default": false,
+            "post": "56328",
+            "nume": "7"
+          }
+        ]
+      },
+      {
+        "episode": null,
+        "title": "Monster Strike: Mera×Death Episode NaN",
+        "slug": "monster-strike-meraxdeath-episode-NaN",
+        "source": "https://samehadaku.casa/monster-strike-meraxdeath-episode-1-2/",
+        "date": "",
+        "released_at": "2026-12-30T09:30:26.836Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-hd",
+            "label": "VIP HD",
+            "url": "https://sametv.online/embed/b210e0b3503b5ec96029b8a1ba48f890/1798620479114",
+            "default": true,
+            "post": "56328",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/ceGUpiXu5u",
+            "default": false,
+            "post": "56328",
+            "nume": "4"
+          },
+          {
+            "no": 3,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/FGVGnLBT#33syyU0K49ygpyCFUpiryKi_5Vwl13dpJqjNaxlvO9c",
+            "default": false,
+            "post": "56328",
+            "nume": "5"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/1VcQTKoY#iovGRw0Yz8SBQwwnSoB2vntMTQ49vxW_QXo8pInDNbE",
+            "default": false,
+            "post": "56328",
+            "nume": "6"
+          },
+          {
+            "no": 5,
             "server": "mega",
             "label": "Mega 1080p",
             "url": "https://mega.nz/embed/YHUzjJoL#GaBUGXT6hqZ6eDxPCirEeTIfWphMOL-m0oI2JorRvug",
@@ -116,7 +171,7 @@
         "slug": "monster-strike-meraxdeath-episode-NaN",
         "source": "https://samehadaku.casa/monster-strike-meraxdeath-episode-1-2/",
         "date": "",
-        "released_at": "2026-12-30T09:30:26.836Z",
+        "released_at": "2026-12-30T10:00:29.197Z",
         "players": [
           {
             "no": 1,
