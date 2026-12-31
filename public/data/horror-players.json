@@ -11944,7 +11944,7 @@
     "film": "Midnight Incense (2026)",
     "source": "https://tv14.lk21official.cc/midnight-incense-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:47.086Z",
+    "scraped_at": "2026-12-31T09:04:43.463Z",
     "players": [
       {
         "no": 1,
@@ -11974,7 +11974,7 @@
     "film": "Victorian Psycho (2026)",
     "source": "https://tv14.lk21official.cc/victorian-psycho-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:41.635Z",
+    "scraped_at": "2026-12-31T09:04:37.966Z",
     "players": [
       {
         "no": 1,
@@ -12004,7 +12004,7 @@
     "film": "You Can&#039;t Leave (2026)",
     "source": "https://tv14.lk21official.cc/you-cant-leave-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:40.998Z",
+    "scraped_at": "2026-12-31T09:04:37.327Z",
     "players": [
       {
         "no": 1,
@@ -12034,7 +12034,7 @@
     "film": "Confessions of a Shaman (2026)",
     "source": "https://tv14.lk21official.cc/confessions-shaman-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:36.197Z",
+    "scraped_at": "2026-12-31T09:04:32.495Z",
     "players": [
       {
         "no": 1,
@@ -12064,7 +12064,7 @@
     "film": "AnyMart (2026)",
     "source": "https://tv14.lk21official.cc/anymart-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:33.658Z",
+    "scraped_at": "2026-12-31T09:04:29.920Z",
     "players": [
       {
         "no": 1,
@@ -12094,7 +12094,7 @@
     "film": "Killing Time (2026)",
     "source": "https://tv14.lk21official.cc/killing-time-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:30.145Z",
+    "scraped_at": "2026-12-31T09:04:26.337Z",
     "players": [
       {
         "no": 1,
@@ -12124,7 +12124,7 @@
     "film": "Samakdo (2026)",
     "source": "https://tv14.lk21official.cc/samakdo-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:28.226Z",
+    "scraped_at": "2026-12-31T09:04:24.411Z",
     "players": [
       {
         "no": 1,
@@ -12154,7 +12154,7 @@
     "film": "The Invisible Half (2026)",
     "source": "https://tv14.lk21official.cc/invisible-half-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:26.947Z",
+    "scraped_at": "2026-12-31T09:04:23.115Z",
     "players": [
       {
         "no": 1,
@@ -12184,7 +12184,7 @@
     "film": "The Mouths (2026)",
     "source": "https://tv14.lk21official.cc/mouths-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:22.796Z",
+    "scraped_at": "2026-12-31T09:04:18.902Z",
     "players": [
       {
         "no": 1,
@@ -12214,7 +12214,7 @@
     "film": "Split Rock (2026)",
     "source": "https://tv14.lk21official.cc/split-rock-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:18.649Z",
+    "scraped_at": "2026-12-31T09:04:14.644Z",
     "players": [
       {
         "no": 1,
@@ -12244,7 +12244,7 @@
     "film": "Village of Eight Gravestones (2026)",
     "source": "https://tv14.lk21official.cc/village-eight-gravestones-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:17.378Z",
+    "scraped_at": "2026-12-31T09:04:13.334Z",
     "players": [
       {
         "no": 1,
@@ -12274,7 +12274,7 @@
     "film": "The Rope Curse 4: Kuntilanak (2026)",
     "source": "https://tv14.lk21official.cc/rope-curse-4-kuntilanak-2026",
     "catalog": "horror",
-    "scraped_at": "2026-12-31T08:34:10.370Z",
+    "scraped_at": "2026-12-31T09:04:06.145Z",
     "players": [
       {
         "no": 1,
@@ -12295,6 +12295,36 @@
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
         "url": "https://videonode.de/iframe3/hydrax/IheN_my0YCtmW6A8PXaUTg",
+        "default": false
+      }
+    ]
+  },
+  "fresh-meat-2026": {
+    "slug": "fresh-meat-2026",
+    "film": "Fresh Meat (2026)",
+    "source": "https://tv14.lk21official.cc/fresh-meat-2026",
+    "catalog": "horror",
+    "scraped_at": "2026-12-31T09:04:04.848Z",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/YHI6wUhVBiV30FqsKTenlA",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/ogRLsOedkAJc-eoRuWxxTQ",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/1EFr5uz7J4GS9gHcF8lU4g",
         "default": false
       }
     ]
