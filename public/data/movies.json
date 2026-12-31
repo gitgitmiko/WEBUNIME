@@ -1,5 +1,45 @@
 [
   {
+    "nama": "Dolphins: My Close Encounters",
+    "judul": "Dolphins: My Close Encounters (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-dolphins-my-close-encounters-2026-lk21.jpg",
+    "rating": "7.5",
+    "quality": "HD",
+    "durasi": "1j 20m",
+    "genre": [
+      "Documentary"
+    ],
+    "sinopsis": "Ahli biologi kelautan asal Swiss, Angela Ziltener, telah menyelam bersama lumba-lumba liar di Laut Merah selama lebih dari 15 tahun. Apa yang awalnya dimulai sebagai penelitian ilmiah kemudian berkembang menjadi sebuah perjalanan yang sangat pribadi. Seiring keterlibatannya yang semakin dalam dalam dunia lumba-lumba, Angela dihadapkan pada sebuah pertanyaan yang lebih mendalam: Sebenarnya, siapa yang sedang mengamati siapa di sini?\n\nSubtitle: workkeerr\n\nSutradara: Barny Revill\n\nBintang Film: Angela Ziltener\n\nNegara: United Kingdom\n\nVotes: 165\n\nRelease: 28 Sep 2026\n\nUpdated: 31 Dec 2026 09:11:03",
+    "slug": "dolphins-my-close-encounters-2026",
+    "source": "https://tv14.lk21official.cc/dolphins-my-close-encounters-2026",
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/3uP7AxW6aEj0Prop75RBEw",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/fqpz5NEmOaj118mmfCOE1A",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/HM4pAsvP5_2gnvDmi8yPVw",
+        "default": false
+      }
+    ],
+    "id": 821,
+    "is_new": true
+  },
+  {
     "nama": "Fresh Meat",
     "judul": "Fresh Meat (2026)",
     "tahun": "2026",
@@ -36,8 +76,7 @@
         "default": false
       }
     ],
-    "id": 820,
-    "is_new": true
+    "id": 820
   },
   {
     "nama": "Always Yours, Never Mine",
