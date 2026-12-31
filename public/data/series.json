@@ -1,6 +1,112 @@
 [
   {
     "type": "series",
+    "nama": "Sentencing",
+    "judul": "Sentencing (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sentencing-2026-lk21.jpg",
+    "rating": "9.5",
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
+    "seasons_count": 1,
+    "genre": [
+      "Drama",
+      "Mystery"
+    ],
+    "sinopsis": "Jaksa Xu Rulin berhadapan dengan mantan muridnya, Luo Xun, yang kini menjadi pengacara. Seiring berjalannya persaingan di antara mereka, keduanya mulai memahami niat masing-masing dan menemukan titik temu dalam upaya bersama mereka untuk menegakkan keadilan.\n\nSutradara: Wang Zhi\n\nBintang Film: Wang Yang, Sun Qian, Chloe Xie, Tu Songyan, Dai Luwa\n\nNegara: China\n\nVotes: 2",
+    "slug": "sentencing-2026",
+    "source": "https://tv1.nontondrama.vip/sentencing-2026",
+    "list_source": "https://tv14.lk21official.cc/sentencing-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Sentencing - Season 1 Episode 1 (2026)",
+        "slug": "sentencing-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/3uVq95uhIEpg9yFFRB8orA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/RpevJiuMLwCiN3due2ORWg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/sj-KyYRFfXfnDmBjY5RjaQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Sentencing - Season 1 Episode 2 (2026)",
+        "slug": "sentencing-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/hboBCCjGTcL2Sa4Wd0BOOQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/t_je-R7N4wnfjkDU48q2vA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/erXRWrU6ancW_G8oGcKFrQ",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/hboBCCjGTcL2Sa4Wd0BOOQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/t_je-R7N4wnfjkDU48q2vA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/erXRWrU6ancW_G8oGcKFrQ",
+        "default": false
+      }
+    ],
+    "id": 848,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "The Sound of Your Heart: Reboot",
     "judul": "The Sound of Your Heart: Reboot (2018)",
     "tahun": "2018",
