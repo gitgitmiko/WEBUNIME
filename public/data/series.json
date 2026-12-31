@@ -6,8 +6,8 @@
     "tahun": "2018",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sound-your-heart-reboot-2018-lk21.jpg",
     "rating": "6.4",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -107,6 +107,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "The Sound of Your Heart: Reboot - Season 1 Episode 4 (2018)",
+        "slug": "sound-your-heart-reboot-season-1-episode-4-2018",
+        "source": "https://tv1.nontondrama.vip/sound-your-heart-reboot-season-1-episode-4-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/0DICmabcEuzKkBVhDO0OcA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/BJE0tYuuqhB6plltQk-BXA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/GECszNPtwHq5A5xUoXOwJQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "The Sound of Your Heart: Reboot - Season 1 Episode 5 (2018)",
+        "slug": "sound-your-heart-reboot-season-1-episode-5-2018",
+        "source": "https://tv1.nontondrama.vip/sound-your-heart-reboot-season-1-episode-5-2018",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/1vftkaYdI0ncUwsy0zvq9g",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/3X5rnQ0JZszELeg5D2TNdA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/5_Xs5GJEyAS7nVHw9iLZjg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -114,26 +174,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/q3h_7-dCSgSxYh2cnfvQxQ",
+        "url": "https://videonode.de/iframe3/p2p/1vftkaYdI0ncUwsy0zvq9g",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/DzjNj2v52bAM60fDCjJDHg",
+        "url": "https://videonode.de/iframe3/cast/3X5rnQ0JZszELeg5D2TNdA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/1eKHTP_CQ6Q1Z7rW8yK6hQ",
+        "url": "https://videonode.de/iframe3/hydrax/5_Xs5GJEyAS7nVHw9iLZjg",
         "default": false
       }
     ],
-    "id": 847,
-    "is_new": true
+    "id": 847
   },
   {
     "type": "series",
