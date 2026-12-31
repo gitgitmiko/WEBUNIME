@@ -351,8 +351,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-high-korea-under-influence-2026-lk21.jpg",
     "rating": "7.0",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Documentary",
@@ -452,6 +452,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "High Korea: Under the Influence - Season 1 Episode 4 (2026)",
+        "slug": "high-korea-under-influence-season-1-episode-4-2026",
+        "source": "https://tv1.nontondrama.vip/high-korea-under-influence-season-1-episode-4-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Oftjt6Sfxx7QssadsM0qHQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/1wBMF6oiV0JLAwAz2-xBvQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/a_QBQa1It8qYok-Zownmfw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "High Korea: Under the Influence - Season 1 Episode 5 (2026)",
+        "slug": "high-korea-under-influence-season-1-episode-5-2026",
+        "source": "https://tv1.nontondrama.vip/high-korea-under-influence-season-1-episode-5-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/WDY1lY8Fyrmn-O0d9--K5A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/KCw1b3A9hOUv8ycCNHByTQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/CUsc9jbuzAJvYxbZ54KnyA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -459,21 +519,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/CBcwT0cxakrpZGwGNq1PFg",
+        "url": "https://videonode.de/iframe3/p2p/WDY1lY8Fyrmn-O0d9--K5A",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/-c93bhCGi_Sv912kuV-5GQ",
+        "url": "https://videonode.de/iframe3/cast/KCw1b3A9hOUv8ycCNHByTQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/UHrday9ls1aTXHOlOezzoQ",
+        "url": "https://videonode.de/iframe3/hydrax/CUsc9jbuzAJvYxbZ54KnyA",
         "default": false
       }
     ],
