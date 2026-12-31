@@ -44722,8 +44722,8 @@
     "tahun": "2024",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2024/08/film-bad-monkey-2024-lk21-d21.jpg",
     "rating": "10.0",
-    "durasi": "14 eps · S.2",
-    "episodes_count": 14,
+    "durasi": "15 eps · S.2",
+    "episodes_count": 15,
     "seasons_count": 2,
     "genre": [
       "Drama",
@@ -45132,6 +45132,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 5,
+        "title": "Bad Monkey - Season 2 Episode 5 (2024)",
+        "slug": "bad-monkey-season-2-episode-5-2024",
+        "source": "https://tv1.nontondrama.vip/bad-monkey-season-2-episode-5-2024",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/MJfXJDre7Byk6qLiJN_AGw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/8J9Q9GIOgS3h9918sdmnpQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/moVb4m9I2g54z0SkC5gglg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -45139,21 +45169,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/fkpQhWtqr6U0HHpKctbIYA",
+        "url": "https://videonode.de/iframe3/p2p/MJfXJDre7Byk6qLiJN_AGw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/fUP21j9CfkFwJwJr_MOADQ",
+        "url": "https://videonode.de/iframe3/cast/8J9Q9GIOgS3h9918sdmnpQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Fs-HWkeY7AKiPf6tFC1Ogg",
+        "url": "https://videonode.de/iframe3/hydrax/moVb4m9I2g54z0SkC5gglg",
         "default": false
       }
     ],
