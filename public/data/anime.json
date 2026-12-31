@@ -307,8 +307,8 @@
     "thumbnail": "https://samehadaku.casa/wp-content/uploads/2026/12/bx217433-VXjZRnGfZLE6.jpg",
     "rating": null,
     "votes": null,
-    "durasi": "48 eps",
-    "episodes_count": 48,
+    "durasi": "49 eps",
+    "episodes_count": 49,
     "genre": [
       "Fantasy"
     ],
@@ -3227,6 +3227,70 @@
         ]
       },
       {
+        "episode": null,
+        "title": "Monster Strike: Mera×Death Episode NaN",
+        "slug": "monster-strike-meraxdeath-episode-NaN",
+        "source": "https://samehadaku.casa/monster-strike-meraxdeath-episode-1-2/",
+        "date": "",
+        "released_at": "2026-12-31T08:00:30.696Z",
+        "players": [
+          {
+            "no": 1,
+            "server": "vip-hd",
+            "label": "VIP HD",
+            "url": "https://sametv.online/embed/b210e0b3503b5ec96029b8a1ba48f890/1798620479114",
+            "default": true,
+            "post": "56328",
+            "nume": "1"
+          },
+          {
+            "no": 2,
+            "server": "vip-x265",
+            "label": "VIP x265",
+            "url": "https://sametv.online/embed/0a438b6fe1f7a06d545cb318ccd457d0/1798625108034",
+            "default": false,
+            "post": "56328",
+            "nume": "2"
+          },
+          {
+            "no": 3,
+            "server": "vip-streaming",
+            "label": "VIP STREAMING",
+            "url": "https://filedon.co/embed/ceGUpiXu5u",
+            "default": false,
+            "post": "56328",
+            "nume": "4"
+          },
+          {
+            "no": 4,
+            "server": "mega",
+            "label": "Mega 480p",
+            "url": "https://mega.nz/embed/FGVGnLBT#33syyU0K49ygpyCFUpiryKi_5Vwl13dpJqjNaxlvO9c",
+            "default": false,
+            "post": "56328",
+            "nume": "5"
+          },
+          {
+            "no": 5,
+            "server": "mega",
+            "label": "Mega 720p",
+            "url": "https://mega.nz/embed/1VcQTKoY#iovGRw0Yz8SBQwwnSoB2vntMTQ49vxW_QXo8pInDNbE",
+            "default": false,
+            "post": "56328",
+            "nume": "6"
+          },
+          {
+            "no": 6,
+            "server": "mega",
+            "label": "Mega 1080p",
+            "url": "https://mega.nz/embed/YHUzjJoL#GaBUGXT6hqZ6eDxPCirEeTIfWphMOL-m0oI2JorRvug",
+            "default": false,
+            "post": "56328",
+            "nume": "7"
+          }
+        ]
+      },
+      {
         "episode": 1,
         "title": "Monster Strike: Mera×Death Episode 1-2",
         "slug": "monster-strike-meraxdeath-episode-1-2",
@@ -3277,7 +3341,7 @@
         "slug": "monster-strike-meraxdeath-episode-NaN",
         "source": "https://samehadaku.casa/monster-strike-meraxdeath-episode-1-2/",
         "date": "",
-        "released_at": "2026-12-31T08:00:30.696Z",
+        "released_at": "2026-12-31T08:30:29.867Z",
         "players": [
           {
             "no": 1,
@@ -1493421,8 +1493485,8 @@
     "thumbnail": "https://backapi.oploverz.ac/uploads/posters/6d3fa95e-c48b-4adc-9247-481f0b95cd96.jpg",
     "rating": "7.7",
     "votes": "",
-    "durasi": "146 eps",
-    "episodes_count": 146,
+    "durasi": "159 eps",
+    "episodes_count": 159,
     "genre": [
       "Action",
       "Fantasy",
@@ -1493437,7 +1493501,7 @@
     "related": [],
     "slug": "dragon-ball-kai-2014",
     "source": "https://oploverz.diy/series/dragon-ball-kai-2014",
-    "oploverz_source": "https://oploverz.diy/series/dragon-ball-kai-2014",
+    "oploverz_source": "https://oploverz.xin/series/dragon-ball-kai-2014",
     "season_label": "Spring 2014",
     "episodes": [
       {
@@ -1495204,6 +1495268,240 @@
             "server": "oploverz",
             "label": "Oploverz Filedon 720p",
             "url": "https://filedon.co/embed/PWSXMsmwP2",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 86,
+        "title": "Dragon Ball Kai Episode 86",
+        "slug": "dragon-ball-kai-2014-episode-86",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/86",
+        "date": "",
+        "released_at": "2026-12-28T19:04:25.107Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/view/Ys3AX0gWHy",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 87,
+        "title": "Dragon Ball Kai Episode 87",
+        "slug": "dragon-ball-kai-2014-episode-87",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/87",
+        "date": "",
+        "released_at": "2026-12-28T19:05:16.162Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/view/4o8XQtzscu",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 88,
+        "title": "Dragon Ball Kai Episode 88",
+        "slug": "dragon-ball-kai-2014-episode-88",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/88",
+        "date": "",
+        "released_at": "2026-12-28T19:05:55.574Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/view/BferO0prrL",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 89,
+        "title": "Dragon Ball Kai Episode 89",
+        "slug": "dragon-ball-kai-2014-episode-89",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/89",
+        "date": "",
+        "released_at": "2026-12-28T19:06:24.933Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/view/G5BD8mHXbu",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 90,
+        "title": "Dragon Ball Kai Episode 90",
+        "slug": "dragon-ball-kai-2014-episode-90",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/90",
+        "date": "",
+        "released_at": "2026-12-28T19:06:53.661Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/view/KVK6ql75wS",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 91,
+        "title": "Dragon Ball Kai Episode 91",
+        "slug": "dragon-ball-kai-2014-episode-91",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/91",
+        "date": "",
+        "released_at": "2026-12-31T07:15:38.029Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/K4ftuaqgIZ",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 92,
+        "title": "Dragon Ball Kai Episode 92",
+        "slug": "dragon-ball-kai-2014-episode-92",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/92",
+        "date": "",
+        "released_at": "2026-12-31T07:15:55.069Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/eNfkMhnY9R",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 93,
+        "title": "Dragon Ball Kai Episode 93",
+        "slug": "dragon-ball-kai-2014-episode-93",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/93",
+        "date": "",
+        "released_at": "2026-12-31T07:22:25.601Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/PUCJypDI7y",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 94,
+        "title": "Dragon Ball Kai Episode 94",
+        "slug": "dragon-ball-kai-2014-episode-94",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/94",
+        "date": "",
+        "released_at": "2026-12-31T07:30:58.733Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/RdaCpyDuRc",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 95,
+        "title": "Dragon Ball Kai Episode 95",
+        "slug": "dragon-ball-kai-2014-episode-95",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/95",
+        "date": "",
+        "released_at": "2026-12-31T08:23:51.676Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/9FybibX1Jd",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 96,
+        "title": "Dragon Ball Kai Episode 96",
+        "slug": "dragon-ball-kai-2014-episode-96",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/96",
+        "date": "",
+        "released_at": "2026-12-31T08:26:13.547Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/bBwYNwKaIL",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 97,
+        "title": "Dragon Ball Kai Episode 97",
+        "slug": "dragon-ball-kai-2014-episode-97",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/97",
+        "date": "",
+        "released_at": "2026-12-31T08:26:31.932Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/3jmGHldsI6",
+            "default": true,
+            "source": "oploverz",
+            "no": 1
+          }
+        ]
+      },
+      {
+        "episode": 98,
+        "title": "Dragon Ball Kai Episode 98",
+        "slug": "dragon-ball-kai-2014-episode-98",
+        "source": "https://oploverz.xin/series/dragon-ball-kai-2014/episode/98",
+        "date": "",
+        "released_at": "2026-12-31T08:26:46.082Z",
+        "players": [
+          {
+            "server": "oploverz",
+            "label": "Oploverz Filedon",
+            "url": "https://filedon.co/embed/txDnxvXieS",
             "default": true,
             "source": "oploverz",
             "no": 1
