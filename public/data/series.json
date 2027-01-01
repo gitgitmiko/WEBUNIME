@@ -141,8 +141,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sentencing-2026-lk21.jpg",
     "rating": "9.5",
-    "durasi": "22 eps · S.1",
-    "episodes_count": 22,
+    "durasi": "25 eps · S.1",
+    "episodes_count": 25,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -792,16 +792,113 @@
         "players": [
           {
             "no": 1,
-            "server": "cast",
-            "label": "GANTI PLAYER CAST",
-            "url": "https://videonode.de/iframe3/cast/W03XbNcx-AScJ9x8beSLWA",
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/V5ujtAoao09a7rEs8ZWT4g",
             "default": true
           },
           {
             "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/W03XbNcx-AScJ9x8beSLWA",
+            "default": false
+          },
+          {
+            "no": 3,
             "server": "hydrax",
             "label": "GANTI PLAYER HYDRAX",
             "url": "https://videonode.de/iframe3/hydrax/DEYTGkAceveLO-AW26uG3w",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 23,
+        "title": "Sentencing - Season 1 Episode 23 (2026)",
+        "slug": "sentencing-season-1-episode-23-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-23-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/5JGYluVTg24l_5BzXSh8rA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/v0pIGQlgidSppHcXsraBMw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/jlDiH8urzTSFckkrkTs-Zw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 24,
+        "title": "Sentencing - Season 1 Episode 24 (2026)",
+        "slug": "sentencing-season-1-episode-24-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-24-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/aNaEdosStDLTMg0v6sCrsg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/nSKLhFFkowH56E0ojmLfbQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/8owUVu74ci5eviZbYyaAhQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 25,
+        "title": "Sentencing - Season 1 Episode 25 (2026)",
+        "slug": "sentencing-season-1-episode-25-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-25-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/A8Xz7jU-FjJhmbjAgh9Xtg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/79pRvRytE_axd24URqFBNw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/eTaD8AsQyYEG31Gpl0XrOw",
             "default": false
           }
         ]
@@ -810,16 +907,23 @@
     "players": [
       {
         "no": 1,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/W03XbNcx-AScJ9x8beSLWA",
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/A8Xz7jU-FjJhmbjAgh9Xtg",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/79pRvRytE_axd24URqFBNw",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/DEYTGkAceveLO-AW26uG3w",
+        "url": "https://videonode.de/iframe3/hydrax/eTaD8AsQyYEG31Gpl0XrOw",
         "default": false
       }
     ],
