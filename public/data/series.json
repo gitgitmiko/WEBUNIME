@@ -6,8 +6,8 @@
     "tahun": "2017",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-package-2017-lk21.jpg",
     "rating": "6.3",
-    "durasi": "4 eps · S.1",
-    "episodes_count": 4,
+    "durasi": "6 eps · S.1",
+    "episodes_count": 6,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -136,6 +136,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "The Package - Season 1 Episode 5 (2017)",
+        "slug": "package-season-1-episode-5-2017",
+        "source": "https://tv1.nontondrama.vip/package-season-1-episode-5-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/lGkBZJi0WWvW7gltfrSYDw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/3vRhoL12w1LI7CcaZ2j0sw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/iAqKVNcakaxi1_AXeMyRzQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "The Package - Season 1 Episode 6 (2017)",
+        "slug": "package-season-1-episode-6-2017",
+        "source": "https://tv1.nontondrama.vip/package-season-1-episode-6-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/JUjpsG0yVmkGx1EpU_gTtg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/weSMGzFjuyyutbhV1_9tGw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/eSCYhDMewVyUDXoMDYGCAQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -143,21 +203,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Ds9c0JOmW1i4jYYfkFn0ag",
+        "url": "https://videonode.de/iframe3/p2p/JUjpsG0yVmkGx1EpU_gTtg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/GH1JRZ5aFRm4A9Ywt7to-Q",
+        "url": "https://videonode.de/iframe3/cast/weSMGzFjuyyutbhV1_9tGw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/Qdrrjls1PFopqX1JFo_dPQ",
+        "url": "https://videonode.de/iframe3/hydrax/eSCYhDMewVyUDXoMDYGCAQ",
         "default": false
       }
     ],
