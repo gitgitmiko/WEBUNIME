@@ -6,8 +6,8 @@
     "tahun": "2016",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2027/01/film-criminal-minds-beyond-borders-2016-lk21.jpg",
     "rating": "6.2",
-    "durasi": "5 eps · S.1",
-    "episodes_count": 5,
+    "durasi": "7 eps · S.1",
+    "episodes_count": 7,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -147,16 +147,83 @@
         "players": [
           {
             "no": 1,
-            "server": "cast",
-            "label": "GANTI PLAYER CAST",
-            "url": "https://videonode.de/iframe3/cast/PSmVT_jTZzfx7lhIWZJOdg",
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/oB0insK1WOus3QpqgjyAYg",
             "default": true
           },
           {
             "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/PSmVT_jTZzfx7lhIWZJOdg",
+            "default": false
+          },
+          {
+            "no": 3,
             "server": "hydrax",
             "label": "GANTI PLAYER HYDRAX",
             "url": "https://videonode.de/iframe3/hydrax/PYEEyxfZAjbyCxZ1BcNp3Q",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "Criminal Minds: Beyond Borders - Season 1 Episode 6 (2016)",
+        "slug": "criminal-minds-beyond-borders-season-1-episode-6-2016",
+        "source": "https://tv1.nontondrama.vip/criminal-minds-beyond-borders-season-1-episode-6-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/nD2joe3UF1u8WopkUPN23w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/O-mnm3TQt1qwctsdyup8IQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/gSbrJ-hHlARXMj48G6WyFA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Criminal Minds: Beyond Borders - Season 1 Episode 7 (2016)",
+        "slug": "criminal-minds-beyond-borders-season-1-episode-7-2016",
+        "source": "https://tv1.nontondrama.vip/criminal-minds-beyond-borders-season-1-episode-7-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/2irht8JYiF_XJPJz0MeAeA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/sURv1-lxhMr8r8x8_QKBUw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/UroinW0ub0m7UaZcEf_Neg",
             "default": false
           }
         ]
@@ -165,16 +232,23 @@
     "players": [
       {
         "no": 1,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/PSmVT_jTZzfx7lhIWZJOdg",
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/2irht8JYiF_XJPJz0MeAeA",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/sURv1-lxhMr8r8x8_QKBUw",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/PYEEyxfZAjbyCxZ1BcNp3Q",
+        "url": "https://videonode.de/iframe3/hydrax/UroinW0ub0m7UaZcEf_Neg",
         "default": false
       }
     ],
@@ -352,8 +426,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-guangzhou-age-2026-lk21.jpg",
     "rating": "8.5",
-    "durasi": "19 eps · S.1",
-    "episodes_count": 19,
+    "durasi": "22 eps · S.1",
+    "episodes_count": 22,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -932,6 +1006,96 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 20,
+        "title": "The Guangzhou Age - Season 1 Episode 20 (2026)",
+        "slug": "guangzhou-age-season-1-episode-20-2026",
+        "source": "https://tv1.nontondrama.vip/guangzhou-age-season-1-episode-20-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/tAJGmcg83I7j-UzY5zQ-Sg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/w2KV1yHhYkvTGUqR02D3wQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/VTLSQNRuBfhDkjOxUDgj-g",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 21,
+        "title": "The Guangzhou Age - Season 1 Episode 21 (2026)",
+        "slug": "guangzhou-age-season-1-episode-21-2026",
+        "source": "https://tv1.nontondrama.vip/guangzhou-age-season-1-episode-21-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ZY3rfKrSXxDCt1NqK2T2Qg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/2CJfmO3UWZJKoGtGN1B-lw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/yOuY_Xe-ovTAHDsdjBjE5w",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 22,
+        "title": "The Guangzhou Age - Season 1 Episode 22 (2026)",
+        "slug": "guangzhou-age-season-1-episode-22-2026",
+        "source": "https://tv1.nontondrama.vip/guangzhou-age-season-1-episode-22-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/rqPNPtSmkoBkKRTfLU8BIA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/nEeCljlnF0OWP1ixcfu8Zw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Mx8nkkY0-muC2qXgBmWuLw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -939,21 +1103,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/Ac9YaviDIVmD_YVzwXs3mw",
+        "url": "https://videonode.de/iframe3/p2p/rqPNPtSmkoBkKRTfLU8BIA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/9wEXrgYpkPrNPLAA2MJv0A",
+        "url": "https://videonode.de/iframe3/cast/nEeCljlnF0OWP1ixcfu8Zw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/c6sbWsV5Nf9YWpMOnQrOAw",
+        "url": "https://videonode.de/iframe3/hydrax/Mx8nkkY0-muC2qXgBmWuLw",
         "default": false
       }
     ],
