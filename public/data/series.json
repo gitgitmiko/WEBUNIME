@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2027/01/film-soldiers-glory-2026-lk21.jpg",
     "rating": "0.0",
-    "durasi": "5 eps · S.1",
-    "episodes_count": 5,
+    "durasi": "6 eps · S.1",
+    "episodes_count": 6,
     "seasons_count": 1,
     "genre": [
       "Action",
@@ -47,6 +47,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 6,
+        "title": "Soldiers of Glory - Season 1 Episode 6 (2026)",
+        "slug": "soldiers-glory-season-1-episode-6-2026",
+        "source": "https://tv1.nontondrama.vip/soldiers-glory-season-1-episode-6-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/oBiLvfpKxib9odRWVFNhRA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Zua9ZPdHUmIBprcvBi8u9Q",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/892AHEsspg1brlLmblxfbg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -54,26 +84,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/zYYJAWrIbc3ZWZ3OYS49Ng",
+        "url": "https://videonode.de/iframe3/p2p/oBiLvfpKxib9odRWVFNhRA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/BNOmFoIfLZ38b0x0l1Qvzw",
+        "url": "https://videonode.de/iframe3/cast/Zua9ZPdHUmIBprcvBi8u9Q",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/jXuz-s_HdIyWEe-znbAh3g",
+        "url": "https://videonode.de/iframe3/hydrax/892AHEsspg1brlLmblxfbg",
         "default": false
       }
     ],
-    "id": 854,
-    "is_new": true
+    "id": 854
   },
   {
     "type": "series",
@@ -82,8 +111,8 @@
     "tahun": "2016",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2027/01/film-criminal-minds-beyond-borders-2016-lk21.jpg",
     "rating": "6.2",
-    "durasi": "13 eps · S.2",
-    "episodes_count": 13,
+    "durasi": "15 eps · S.2",
+    "episodes_count": 15,
     "seasons_count": 1,
     "genre": [
       "Crime",
@@ -476,6 +505,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 2,
+        "episode": 1,
+        "title": "Criminal Minds: Beyond Borders - Season 2 Episode 1 (2016)",
+        "slug": "criminal-minds-beyond-borders-season-2-episode-1-2016",
+        "source": "https://tv1.nontondrama.vip/criminal-minds-beyond-borders-season-2-episode-1-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/IA6Y7YyoEA6KQlv6IMeOgg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/EaPacviFziVsCpILj0Ib2w",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/5t59pazEMqZ8LaKpX96sXw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episode": 2,
+        "title": "Criminal Minds: Beyond Borders - Season 2 Episode 2 (2016)",
+        "slug": "criminal-minds-beyond-borders-season-2-episode-2-2016",
+        "source": "https://tv1.nontondrama.vip/criminal-minds-beyond-borders-season-2-episode-2-2016",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/TG7v-Y63Z7u2zuXwUm4Hew",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Izp0JSyZ-K4YUP2_4BK0ew",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Fs9QA3dQJLfDqe1rw2CT0w",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -483,14 +572,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/9fVaXfSpzJqJ14FZboCfGQ",
+        "url": "https://videonode.de/iframe3/p2p/TG7v-Y63Z7u2zuXwUm4Hew",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/Izp0JSyZ-K4YUP2_4BK0ew",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/-8Lys5oYUpCkDNNnwiee_w",
+        "url": "https://videonode.de/iframe3/hydrax/Fs9QA3dQJLfDqe1rw2CT0w",
         "default": false
       }
     ],
