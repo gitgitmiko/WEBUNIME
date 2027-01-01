@@ -1,6 +1,141 @@
 [
   {
     "type": "series",
+    "nama": "The Package",
+    "judul": "The Package (2017)",
+    "tahun": "2017",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-package-2017-lk21.jpg",
+    "rating": "6.3",
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
+    "seasons_count": 1,
+    "genre": [
+      "Drama"
+    ],
+    "sinopsis": "Sekelompok orang yang tidak saling kenal bertemu dalam sebuah tur wisata di Prancis, namun pada akhirnya mereka justru lebih banyak mengenal satu sama lain daripada tempat-tempat wisata yang mereka kunjungi.\n\nSutradara: Jeon Chang-geun\n\nBintang Film: Lee Yeon-hee, Jung Yong-hwa, Choi Woo-shik, Ha Si-eun, Ryu Seung-soo\n\nNegara: France, South Korea\n\nVotes: 18",
+    "slug": "package-2017",
+    "source": "https://tv1.nontondrama.vip/package-2017",
+    "list_source": "https://tv14.lk21official.cc/package-2017",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "The Package - Season 1 Episode 1 (2017)",
+        "slug": "package-season-1-episode-1-2017",
+        "source": "https://tv1.nontondrama.vip/package-season-1-episode-1-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/ZXJXEp7gnLRqAxsnBUsjTw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/huzAHDeAXkxT7ZHEMzsJHA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/AtyJ0EoIVGFAfwEBPQ7CIQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "The Package - Season 1 Episode 2 (2017)",
+        "slug": "package-season-1-episode-2-2017",
+        "source": "https://tv1.nontondrama.vip/package-season-1-episode-2-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/pe60qsg0DUgMEBB0KPi5Rw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/daVh_o1fSwVWGOR9iL1c-g",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/Ez8KLDhQIkbI0w_NqKpTNA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "The Package - Season 1 Episode 3 (2017)",
+        "slug": "package-season-1-episode-3-2017",
+        "source": "https://tv1.nontondrama.vip/package-season-1-episode-3-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/GRXv9LsB1cDgsJ_9bfWluQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/yNNO8JETfh06I21eNy1_Yg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/z7EnNGPesjWsNsybxqoyeA",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/GRXv9LsB1cDgsJ_9bfWluQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/yNNO8JETfh06I21eNy1_Yg",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/z7EnNGPesjWsNsybxqoyeA",
+        "default": false
+      }
+    ],
+    "id": 855,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Soldiers of Glory",
     "judul": "Soldiers of Glory (2026)",
     "tahun": "2026",
