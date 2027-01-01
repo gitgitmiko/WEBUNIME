@@ -576,8 +576,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-guangzhou-age-2026-lk21.jpg",
     "rating": "8.5",
-    "durasi": "28 eps · S.1",
-    "episodes_count": 28,
+    "durasi": "30 eps · S.1",
+    "episodes_count": 30,
     "seasons_count": 1,
     "genre": [
       "Drama"
@@ -1406,16 +1406,83 @@
         "players": [
           {
             "no": 1,
-            "server": "cast",
-            "label": "GANTI PLAYER CAST",
-            "url": "https://videonode.de/iframe3/cast/e-45lfl5Jfynu2AR9iQW8A",
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/zw9icmcyXZ2leHi1JeZ13A",
             "default": true
           },
           {
             "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/e-45lfl5Jfynu2AR9iQW8A",
+            "default": false
+          },
+          {
+            "no": 3,
             "server": "hydrax",
             "label": "GANTI PLAYER HYDRAX",
             "url": "https://videonode.de/iframe3/hydrax/_xQQcjApKfjXL3A_n00Hlg",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 29,
+        "title": "The Guangzhou Age - Season 1 Episode 29 (2026)",
+        "slug": "guangzhou-age-season-1-episode-29-2026",
+        "source": "https://tv1.nontondrama.vip/guangzhou-age-season-1-episode-29-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/Bf4025cJJGqhzgi0xq7coA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/gDKORcY8vf1FTlI2zjzLkQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/hZoRloo_g0JjZayJW4XhYw",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 30,
+        "title": "The Guangzhou Age - Season 1 Episode 30 (2026)",
+        "slug": "guangzhou-age-season-1-episode-30-2026",
+        "source": "https://tv1.nontondrama.vip/guangzhou-age-season-1-episode-30-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/-_9FExVo_qrFwEDzymcItg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/J065u0VOjZ4vlTJcU_2jAQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/bnguOHVXlJGDsJPjsK80KQ",
             "default": false
           }
         ]
@@ -1424,16 +1491,23 @@
     "players": [
       {
         "no": 1,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/e-45lfl5Jfynu2AR9iQW8A",
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/-_9FExVo_qrFwEDzymcItg",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/J065u0VOjZ4vlTJcU_2jAQ",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/_xQQcjApKfjXL3A_n00Hlg",
+        "url": "https://videonode.de/iframe3/hydrax/bnguOHVXlJGDsJPjsK80KQ",
         "default": false
       }
     ],
