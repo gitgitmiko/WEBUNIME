@@ -6,8 +6,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2027/01/film-we-live-nanjing-2026-lk21.jpg",
     "rating": "8.7",
-    "durasi": "1 eps · S.1",
-    "episodes_count": 1,
+    "durasi": "2 eps · S.1",
+    "episodes_count": 2,
     "seasons_count": 1,
     "genre": [
       "Fantasy",
@@ -47,6 +47,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "We Live in Nanjing - Season 1 Episode 2 (2026)",
+        "slug": "we-live-nanjing-season-1-episode-2-2026",
+        "source": "https://tv1.nontondrama.vip/we-live-nanjing-season-1-episode-2-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/3x76jwPA2ZYFhUn8t6-l3w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/xg3n1pBhXHUxvLq74icQeA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/IpKd7xOUxcYac-h34ptXMA",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -54,26 +84,25 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/_mhj04LlFV086JKKQqurXQ",
+        "url": "https://videonode.de/iframe3/p2p/3x76jwPA2ZYFhUn8t6-l3w",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/izVdYFtb-lHIolo4VIcihA",
+        "url": "https://videonode.de/iframe3/cast/xg3n1pBhXHUxvLq74icQeA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/HRcwnFITKwDTSYxzC3wx3Q",
+        "url": "https://videonode.de/iframe3/hydrax/IpKd7xOUxcYac-h34ptXMA",
         "default": false
       }
     ],
-    "id": 849,
-    "is_new": true
+    "id": 849
   },
   {
     "type": "series",
