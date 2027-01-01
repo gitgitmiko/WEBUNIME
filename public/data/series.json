@@ -1,13 +1,89 @@
 [
   {
     "type": "series",
+    "nama": "We Live in Nanjing",
+    "judul": "We Live in Nanjing (2026)",
+    "tahun": "2026",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2027/01/film-we-live-nanjing-2026-lk21.jpg",
+    "rating": "8.7",
+    "durasi": "1 eps · S.1",
+    "episodes_count": 1,
+    "seasons_count": 1,
+    "genre": [
+      "Fantasy",
+      "Sci-fi"
+    ],
+    "sinopsis": "Pada tahun 2045, Nanjing adalah kota pasca-kiamat yang telah diambil alih kembali oleh alam liar. Banxia menggunakan radio gelombang pendek 725 untuk mencari penyintas lainnya. Pada tahun 2024, seorang siswi SMA bernama Bai Yang secara tak terduga menangkap sinyalnya dan menyadari bahwa Banxia berasal dari masa depan. Melalui komunikasi lintas waktu, mereka menghadapi berbagai tantangan untuk bertahan hidup di tengah kiamat.\n\nSutradara: Li Weiran\n\nBintang Film: Zhang Zifeng, Ma Jiaqi, William Feng, Cao Bingkun, Wu Shile\n\nNegara: China\n\nVotes: 3",
+    "slug": "we-live-nanjing-2026",
+    "source": "https://tv1.nontondrama.vip/we-live-nanjing-2026",
+    "list_source": "https://tv14.lk21official.cc/we-live-nanjing-2026",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "We Live in Nanjing - Season 1 Episode 1 (2026)",
+        "slug": "we-live-nanjing-season-1-episode-1-2026",
+        "source": "https://tv1.nontondrama.vip/we-live-nanjing-season-1-episode-1-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/_mhj04LlFV086JKKQqurXQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/izVdYFtb-lHIolo4VIcihA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/HRcwnFITKwDTSYxzC3wx3Q",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/_mhj04LlFV086JKKQqurXQ",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/izVdYFtb-lHIolo4VIcihA",
+        "default": false
+      },
+      {
+        "no": 3,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/HRcwnFITKwDTSYxzC3wx3Q",
+        "default": false
+      }
+    ],
+    "id": 849,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "Sentencing",
     "judul": "Sentencing (2026)",
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sentencing-2026-lk21.jpg",
     "rating": "9.5",
-    "durasi": "10 eps · S.1",
-    "episodes_count": 10,
+    "durasi": "12 eps · S.1",
+    "episodes_count": 12,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -317,6 +393,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 11,
+        "title": "Sentencing - Season 1 Episode 11 (2026)",
+        "slug": "sentencing-season-1-episode-11-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-11-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/XC4VSyFJ9tjX6nt4pMMKzw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/0NQgyPDScXaoLkbKEMhERA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/EtuNb0FPM5LmWkZCW9hDtA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 12,
+        "title": "Sentencing - Season 1 Episode 12 (2026)",
+        "slug": "sentencing-season-1-episode-12-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-12-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/nrC2PrizjaCDzuYAffgJSw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/jN84Vta2P_ZonghHQlw-Qg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ybE3QnQ-A4CqUQB7m9XctQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -324,21 +460,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/0VWTYaJqw_2DAn4Lqsox7g",
+        "url": "https://videonode.de/iframe3/p2p/nrC2PrizjaCDzuYAffgJSw",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/C9uF7O6oomeQjaYT_QMg7Q",
+        "url": "https://videonode.de/iframe3/cast/jN84Vta2P_ZonghHQlw-Qg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/cmawpR3yo0VtDZbvkZHwcg",
+        "url": "https://videonode.de/iframe3/hydrax/ybE3QnQ-A4CqUQB7m9XctQ",
         "default": false
       }
     ],
