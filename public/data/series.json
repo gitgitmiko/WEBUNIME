@@ -1,6 +1,127 @@
 [
   {
     "type": "series",
+    "nama": "Tidying Up with Marie Kondo",
+    "judul": "Tidying Up with Marie Kondo (2019)",
+    "tahun": "2019",
+    "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tidying-up-marie-kondo-2019-lk21.jpg",
+    "rating": "6.6",
+    "durasi": "3 eps · S.1",
+    "episodes_count": 3,
+    "seasons_count": 1,
+    "genre": [
+      "Reality-TV"
+    ],
+    "sinopsis": "Dalam serangkaian transformasi rumah yang menginspirasi, pakar penataan rumah terkenal di dunia, Marie Kondo, membantu klien-kliennya menyingkirkan barang-barang yang tidak perlu — dan memilih kebahagiaan.\n\nBintang Film: Marie Kondo, Marie Iida\n\nNegara: United States\n\nVotes: 69",
+    "slug": "tidying-up-marie-kondo-2019",
+    "source": "https://tv1.nontondrama.vip/tidying-up-marie-kondo-2019",
+    "list_source": "https://tv14.lk21official.cc/tidying-up-marie-kondo-2019",
+    "episodes": [
+      {
+        "season": 1,
+        "episode": 1,
+        "title": "Tidying Up with Marie Kondo - Season 1 Episode 1 (2019)",
+        "slug": "tidying-up-marie-kondo-season-1-episode-1-2019",
+        "source": "https://tv1.nontondrama.vip/tidying-up-marie-kondo-season-1-episode-1-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/rhUysRP1sEMgQIX0uj7UxA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/JQHaUUTBvb_V6dMau33dUA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/d5eyTPtvsebLxeE2q58yLQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 2,
+        "title": "Tidying Up with Marie Kondo - Season 1 Episode 2 (2019)",
+        "slug": "tidying-up-marie-kondo-season-1-episode-2-2019",
+        "source": "https://tv1.nontondrama.vip/tidying-up-marie-kondo-season-1-episode-2-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/UNC5KlA4_4vUsaFR1vKGWg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/At8CColy35B8bmMA17fQQQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/So3jY25aW8u7rUArmA6Z1w",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 3,
+        "title": "Tidying Up with Marie Kondo - Season 1 Episode 3 (2019)",
+        "slug": "tidying-up-marie-kondo-season-1-episode-3-2019",
+        "source": "https://tv1.nontondrama.vip/tidying-up-marie-kondo-season-1-episode-3-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/xCOvsla4cH8s3J1sDG401A",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/e33lA7_BaT3RIFC1JHN78Q",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "no": 1,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/xCOvsla4cH8s3J1sDG401A",
+        "default": true
+      },
+      {
+        "no": 2,
+        "server": "hydrax",
+        "label": "GANTI PLAYER HYDRAX",
+        "url": "https://videonode.de/iframe3/hydrax/e33lA7_BaT3RIFC1JHN78Q",
+        "default": false
+      }
+    ],
+    "id": 850,
+    "is_new": true
+  },
+  {
+    "type": "series",
     "nama": "We Live in Nanjing",
     "judul": "We Live in Nanjing (2026)",
     "tahun": "2026",
@@ -171,8 +292,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-sentencing-2026-lk21.jpg",
     "rating": "9.5",
-    "durasi": "29 eps · S.1",
-    "episodes_count": 29,
+    "durasi": "30 eps · S.1",
+    "episodes_count": 30,
     "seasons_count": 1,
     "genre": [
       "Drama",
@@ -1052,6 +1173,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 30,
+        "title": "Sentencing - Season 1 Episode 30 (2026)",
+        "slug": "sentencing-season-1-episode-30-2026",
+        "source": "https://tv1.nontondrama.vip/sentencing-season-1-episode-30-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/auloXhmWXdhcTFUiuh12DQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/pRYWn_FrbetTGEpkgKVI1A",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/-mGLNpkpqgsx6kTLqcK-gg",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1059,21 +1210,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/wWlJLXYQI-doJ1dLe9pvMA",
+        "url": "https://videonode.de/iframe3/p2p/auloXhmWXdhcTFUiuh12DQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/HbVCU9YB9_cjSK1zubJqOw",
+        "url": "https://videonode.de/iframe3/cast/pRYWn_FrbetTGEpkgKVI1A",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/VGcsDIKTN4cots1GCNhr0w",
+        "url": "https://videonode.de/iframe3/hydrax/-mGLNpkpqgsx6kTLqcK-gg",
         "default": false
       }
     ],
