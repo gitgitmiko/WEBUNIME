@@ -6,8 +6,8 @@
     "tahun": "2017",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-man-who-sets-table-2017-lk21.jpg",
     "rating": "6.5",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "8 eps · S.1",
+    "episodes_count": 8,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -197,6 +197,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Man Who Sets The Table - Season 1 Episode 7 (2017)",
+        "slug": "man-who-sets-table-season-1-episode-7-2017",
+        "source": "https://tv1.nontondrama.vip/man-who-sets-table-season-1-episode-7-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/zW4rkDeG4akG04TU-qFSHw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/IzWhd_bZ-MDCXhDz7NzStw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/LEQWpy7vBorHG0JmkSlEgA",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 8,
+        "title": "Man Who Sets The Table - Season 1 Episode 8 (2017)",
+        "slug": "man-who-sets-table-season-1-episode-8-2017",
+        "source": "https://tv1.nontondrama.vip/man-who-sets-table-season-1-episode-8-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/DXyuxLoFs-2vfSSU1JXIwg",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/LfrzGnCGF0P7csifyfEpcA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/rN19pfVjVVTYTi2NpGgbhw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -204,21 +264,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/cRi8Je_DygHfDpfxlQY5AQ",
+        "url": "https://videonode.de/iframe3/p2p/DXyuxLoFs-2vfSSU1JXIwg",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/gSU-ZTKLMDUGPpAaIxWtyw",
+        "url": "https://videonode.de/iframe3/cast/LfrzGnCGF0P7csifyfEpcA",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/h8Z4s3au4i9z_m57JMdNjw",
+        "url": "https://videonode.de/iframe3/hydrax/rN19pfVjVVTYTi2NpGgbhw",
         "default": false
       }
     ],
