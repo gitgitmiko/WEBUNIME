@@ -6,8 +6,8 @@
     "tahun": "2019",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-tidying-up-marie-kondo-2019-lk21.jpg",
     "rating": "6.6",
-    "durasi": "3 eps · S.1",
-    "episodes_count": 3,
+    "durasi": "5 eps · S.1",
+    "episodes_count": 5,
     "seasons_count": 1,
     "genre": [
       "Reality-TV"
@@ -86,16 +86,83 @@
         "players": [
           {
             "no": 1,
-            "server": "cast",
-            "label": "GANTI PLAYER CAST",
-            "url": "https://videonode.de/iframe3/cast/xCOvsla4cH8s3J1sDG401A",
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/-sxCGXEeUqLWYtH6091oHA",
             "default": true
           },
           {
             "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/xCOvsla4cH8s3J1sDG401A",
+            "default": false
+          },
+          {
+            "no": 3,
             "server": "hydrax",
             "label": "GANTI PLAYER HYDRAX",
             "url": "https://videonode.de/iframe3/hydrax/e33lA7_BaT3RIFC1JHN78Q",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 4,
+        "title": "Tidying Up with Marie Kondo - Season 1 Episode 4 (2019)",
+        "slug": "tidying-up-marie-kondo-season-1-episode-4-2019",
+        "source": "https://tv1.nontondrama.vip/tidying-up-marie-kondo-season-1-episode-4-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/l32__rEdZnh-1aH_gc5D3w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/Qyt9tcIvP6HFMCGqFf_uMg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/tE2JfNqh6ZGofnrXKTstFQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 5,
+        "title": "Tidying Up with Marie Kondo - Season 1 Episode 5 (2019)",
+        "slug": "tidying-up-marie-kondo-season-1-episode-5-2019",
+        "source": "https://tv1.nontondrama.vip/tidying-up-marie-kondo-season-1-episode-5-2019",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/X0D2nZAZSrmALw_7igl59w",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/imXJl7ZZaOUxKC4aqawgfw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ccFyHbiY9mpXkRVaqFO8xA",
             "default": false
           }
         ]
@@ -104,21 +171,27 @@
     "players": [
       {
         "no": 1,
-        "server": "cast",
-        "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/xCOvsla4cH8s3J1sDG401A",
+        "server": "p2p",
+        "label": "GANTI PLAYER P2P",
+        "url": "https://videonode.de/iframe3/p2p/X0D2nZAZSrmALw_7igl59w",
         "default": true
       },
       {
         "no": 2,
+        "server": "cast",
+        "label": "GANTI PLAYER CAST",
+        "url": "https://videonode.de/iframe3/cast/imXJl7ZZaOUxKC4aqawgfw",
+        "default": false
+      },
+      {
+        "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/e33lA7_BaT3RIFC1JHN78Q",
+        "url": "https://videonode.de/iframe3/hydrax/ccFyHbiY9mpXkRVaqFO8xA",
         "default": false
       }
     ],
-    "id": 850,
-    "is_new": true
+    "id": 850
   },
   {
     "type": "series",
