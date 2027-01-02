@@ -293,8 +293,8 @@
     "tahun": "2017",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-man-who-sets-table-2017-lk21.jpg",
     "rating": "6.5",
-    "durasi": "45 eps · S.1",
-    "episodes_count": 45,
+    "durasi": "46 eps · S.1",
+    "episodes_count": 46,
     "seasons_count": 1,
     "genre": [
       "Comedy",
@@ -1654,6 +1654,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 46,
+        "title": "Man Who Sets The Table - Season 1 Episode 46 (2017)",
+        "slug": "man-who-sets-table-season-1-episode-46-2017",
+        "source": "https://tv1.nontondrama.vip/man-who-sets-table-season-1-episode-46-2017",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/yLRpiDYbLMtYsTKE6oAnlA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/WUPm9P5dnps64m9n91mptw",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/3zW4lsADqp8vw6jBmwDaig",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -1661,21 +1691,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/CScpJV9QvCUqXaX0u2rAWw",
+        "url": "https://videonode.de/iframe3/p2p/yLRpiDYbLMtYsTKE6oAnlA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/sy4DoMbnaAy2lw7Vvz0eoQ",
+        "url": "https://videonode.de/iframe3/cast/WUPm9P5dnps64m9n91mptw",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/SR_Kkz8sn8JnUdrVkjCJhQ",
+        "url": "https://videonode.de/iframe3/hydrax/3zW4lsADqp8vw6jBmwDaig",
         "default": false
       }
     ],
