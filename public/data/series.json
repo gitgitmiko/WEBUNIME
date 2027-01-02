@@ -9886,8 +9886,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/12/film-us-wonderland-2026-lk21.jpg",
     "rating": "5.2",
-    "durasi": "11 eps · S.1",
-    "episodes_count": 11,
+    "durasi": "12 eps · S.1",
+    "episodes_count": 12,
     "seasons_count": 1,
     "genre": [
       "Mystery"
@@ -10226,6 +10226,36 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 12,
+        "title": "Us in Wonderland - Season 1 Episode 12 (2026)",
+        "slug": "us-wonderland-season-1-episode-12-2026",
+        "source": "https://tv1.nontondrama.vip/us-wonderland-season-1-episode-12-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/3q4p4n1l3YMkI9WyarFMgA",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/CwkTJdggLAM4n0hfxSQHLQ",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/-pldAOmCMEoGkRUgvXlzsw",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -10233,21 +10263,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/d6wq23ZApe0iCxtoYQ3KFA",
+        "url": "https://videonode.de/iframe3/p2p/3q4p4n1l3YMkI9WyarFMgA",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/H-XsCae7RzbJMXa3R4C02w",
+        "url": "https://videonode.de/iframe3/cast/CwkTJdggLAM4n0hfxSQHLQ",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/hwIZzUdXquYLqSjDJBJ1pA",
+        "url": "https://videonode.de/iframe3/hydrax/-pldAOmCMEoGkRUgvXlzsw",
         "default": false
       }
     ],
