@@ -325,11 +325,35 @@
       },
       {
         "server": "anoboy",
+        "label": "Anoboy YUP 720p",
+        "url": "https://www.yourupload.com/embed/D4o8U4FmN8sU",
+        "default": false,
+        "source": "anoboy",
+        "no": 12
+      },
+      {
+        "server": "anoboy",
+        "label": "Anoboy YUP 480p",
+        "url": "https://www.yourupload.com/embed/IR61108f5bgI",
+        "default": false,
+        "source": "anoboy",
+        "no": 13
+      },
+      {
+        "server": "anoboy",
         "label": "Anoboy YUP 360p",
         "url": "https://www.yourupload.com/embed/Wp31gs71W21u",
         "default": false,
         "source": "anoboy",
-        "no": 12
+        "no": 14
+      },
+      {
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/Y1c8J6172f08",
+        "default": false,
+        "source": "anoboy",
+        "no": 15
       }
     ],
     "id": 3,
@@ -6891,6 +6915,14 @@
         "default": false,
         "source": "anoboy",
         "no": 6
+      },
+      {
+        "server": "anoboy",
+        "label": "Anoboy YUP 240p",
+        "url": "https://www.yourupload.com/embed/62N46E0c76RU",
+        "default": false,
+        "source": "anoboy",
+        "no": 7
       }
     ],
     "id": 38
@@ -7040,11 +7072,19 @@
       },
       {
         "server": "anoboy",
+        "label": "Anoboy YUP 360p",
+        "url": "https://www.yourupload.com/embed/WNUQO1oj0A4p",
+        "default": false,
+        "source": "anoboy",
+        "no": 8
+      },
+      {
+        "server": "anoboy",
         "label": "Anoboy YUP 240p",
         "url": "https://www.yourupload.com/embed/847eg6CRSRrI",
         "default": false,
         "source": "anoboy",
-        "no": 8
+        "no": 9
       }
     ],
     "id": 40,
