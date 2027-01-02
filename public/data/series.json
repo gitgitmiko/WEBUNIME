@@ -120320,8 +120320,8 @@
     "tahun": "2026",
     "thumbnail": "https://poster.assetsy.de/wp-content/uploads/2026/11/film-awkwafina-unlikely-cook-2026-lk21.jpg",
     "rating": "7.4",
-    "durasi": "6 eps · S.1",
-    "episodes_count": 6,
+    "durasi": "8 eps · S.1",
+    "episodes_count": 8,
     "seasons_count": 1,
     "genre": [
       "Documentary",
@@ -120511,6 +120511,66 @@
             "default": false
           }
         ]
+      },
+      {
+        "season": 1,
+        "episode": 7,
+        "title": "Awkwafina: The Unlikely Cook - Season 1 Episode 7 (2026)",
+        "slug": "awkwafina-unlikely-cook-season-1-episode-7-2026",
+        "source": "https://tv1.nontondrama.vip/awkwafina-unlikely-cook-season-1-episode-7-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/6gJgDXVi6mj4xS6Qiz0siw",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/ETbkkh6yu_g8bhibyUl0eA",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/ZwWZrzZWDFS_OU6eG3y-cQ",
+            "default": false
+          }
+        ]
+      },
+      {
+        "season": 1,
+        "episode": 8,
+        "title": "Awkwafina: The Unlikely Cook - Season 1 Episode 8 (2026)",
+        "slug": "awkwafina-unlikely-cook-season-1-episode-8-2026",
+        "source": "https://tv1.nontondrama.vip/awkwafina-unlikely-cook-season-1-episode-8-2026",
+        "players": [
+          {
+            "no": 1,
+            "server": "p2p",
+            "label": "GANTI PLAYER P2P",
+            "url": "https://videonode.de/iframe3/p2p/tG0RLAbsS2ct2TNsHZAFJQ",
+            "default": true
+          },
+          {
+            "no": 2,
+            "server": "cast",
+            "label": "GANTI PLAYER CAST",
+            "url": "https://videonode.de/iframe3/cast/nO9IYUJaly-zLzpSZuYdQg",
+            "default": false
+          },
+          {
+            "no": 3,
+            "server": "hydrax",
+            "label": "GANTI PLAYER HYDRAX",
+            "url": "https://videonode.de/iframe3/hydrax/BJeWfpR_STvf5mieAABnCQ",
+            "default": false
+          }
+        ]
       }
     ],
     "players": [
@@ -120518,21 +120578,21 @@
         "no": 1,
         "server": "p2p",
         "label": "GANTI PLAYER P2P",
-        "url": "https://videonode.de/iframe3/p2p/j4Xh76bU6D-_Jhw9vnRtXA",
+        "url": "https://videonode.de/iframe3/p2p/tG0RLAbsS2ct2TNsHZAFJQ",
         "default": true
       },
       {
         "no": 2,
         "server": "cast",
         "label": "GANTI PLAYER CAST",
-        "url": "https://videonode.de/iframe3/cast/yUvkAaomfI5JP8G6km_w8g",
+        "url": "https://videonode.de/iframe3/cast/nO9IYUJaly-zLzpSZuYdQg",
         "default": false
       },
       {
         "no": 3,
         "server": "hydrax",
         "label": "GANTI PLAYER HYDRAX",
-        "url": "https://videonode.de/iframe3/hydrax/-VBqlnUnLDKkCdyIJcsFyw",
+        "url": "https://videonode.de/iframe3/hydrax/BJeWfpR_STvf5mieAABnCQ",
         "default": false
       }
     ],
